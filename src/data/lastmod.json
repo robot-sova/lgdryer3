@@ -7,10 +7,6 @@
     "hash": "5016f22b5e00693a",
     "lastmod": "2026-10-10"
   },
-  "/amana-dryer-repair/": {
-    "hash": "6e83835ca24dcd4c",
-    "lastmod": "2026-10-10"
-  },
   "/amana-washer-repair/": {
     "hash": "dae97172312b42a9",
     "lastmod": "2026-10-10"
@@ -23,26 +19,6 @@
     "hash": "805076cd62a089f0",
     "lastmod": "2026-10-10"
   },
-  "/areas/lg-dryer-repair-anaheim/": {
-    "hash": "e5d08c2f21bbd411",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-bel-air/": {
-    "hash": "0054ffe1c060dd22",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-beverly-hills/": {
-    "hash": "25e99e858956f238",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-brentwood/": {
-    "hash": "e820a3a7a713c4f7",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-burbank/": {
-    "hash": "0dc1f8c4db0da92e",
-    "lastmod": "2026-10-10"
-  },
   "/areas/lg-dryer-repair-calabasas/": {
     "hash": "0a5671e840b28ad2",
     "lastmod": "2026-10-10"
@@ -51,48 +27,8 @@
     "hash": "3884ece4394ce19c",
     "lastmod": "2026-10-10"
   },
-  "/areas/lg-dryer-repair-costa-mesa/": {
-    "hash": "ad940ce5a76d2e26",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-culver-city/": {
-    "hash": "81984675ea7fc893",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-dana-point/": {
-    "hash": "35e73ad292eb28eb",
-    "lastmod": "2026-10-10"
-  },
   "/areas/lg-dryer-repair-fullerton/": {
     "hash": "c298e0fff3f5f1e3",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-glendale/": {
-    "hash": "206eac09885c061d",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-huntington-beach/": {
-    "hash": "621ee757e2cd6e4f",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-irvine/": {
-    "hash": "ecbba74053f41e8c",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-ladera-ranch/": {
-    "hash": "a9533fecde95b2e0",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-laguna-beach/": {
-    "hash": "2619a5c7f3fe9a46",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-laguna-niguel/": {
-    "hash": "6c9aab9c0aeac8dd",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-lake-forest/": {
-    "hash": "637c286e8ab6b2c2",
     "lastmod": "2026-10-10"
   },
   "/areas/lg-dryer-repair-long-beach/": {
@@ -103,136 +39,40 @@
     "hash": "5b4fd66d14309678",
     "lastmod": "2026-10-10"
   },
-  "/areas/lg-dryer-repair-malibu/": {
-    "hash": "a23e5d92c13a25b9",
-    "lastmod": "2026-10-10"
-  },
   "/areas/lg-dryer-repair-manhattan-beach/": {
     "hash": "51874dfa976fc276",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-marina-del-rey/": {
-    "hash": "7f1eb0140bec5d54",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-mission-viejo/": {
-    "hash": "fe238d3d68bf6c21",
     "lastmod": "2026-10-10"
   },
   "/areas/lg-dryer-repair-moorpark/": {
     "hash": "08ea999cf26bc4cc",
     "lastmod": "2026-10-10"
   },
-  "/areas/lg-dryer-repair-newbury-park/": {
-    "hash": "ddb2619ce8432c85",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-newport-beach/": {
-    "hash": "ffb88faf5007ab83",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-orange-ca/": {
-    "hash": "eb3eedb3cef3294d",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-oxnard/": {
-    "hash": "fa7e5170b39ae8ba",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-pacific-palisades/": {
-    "hash": "8685a618b9644cec",
-    "lastmod": "2026-10-10"
-  },
   "/areas/lg-dryer-repair-pasadena/": {
     "hash": "c483046809c406bb",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-playa-del-rey/": {
-    "hash": "e6c7aceb6da32e9b",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-rancho-santa-margarita/": {
-    "hash": "bf16c92b97916bfd",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-santa-monica/": {
-    "hash": "04cdcf2d05a6f3fd",
     "lastmod": "2026-10-10"
   },
   "/areas/lg-dryer-repair-sherman-oaks/": {
     "hash": "4f74625a4c598c65",
     "lastmod": "2026-10-10"
   },
-  "/areas/lg-dryer-repair-simi-valley/": {
-    "hash": "bb0190515034664d",
-    "lastmod": "2026-10-10"
-  },
   "/areas/lg-dryer-repair-studio-city/": {
     "hash": "d44c3393c8f68c52",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-thousand-oaks/": {
-    "hash": "bba4d909f97709fc",
     "lastmod": "2026-10-10"
   },
   "/areas/lg-dryer-repair-torrance/": {
     "hash": "d4aa1346b7d9767f",
     "lastmod": "2026-10-10"
   },
-  "/areas/lg-dryer-repair-tustin/": {
-    "hash": "9932c13c39be02d7",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-ventura/": {
-    "hash": "cd4858cb607d2883",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-west-hollywood/": {
-    "hash": "1a316caeb62770d2",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-westlake-village/": {
-    "hash": "81b45805d5114b86",
-    "lastmod": "2026-10-10"
-  },
   "/areas/lg-dryer-repair-woodland-hills/": {
     "hash": "320d9e95dad4053c",
-    "lastmod": "2026-10-10"
-  },
-  "/areas/lg-dryer-repair-yorba-linda/": {
-    "hash": "77947dfdf5aeeade",
-    "lastmod": "2026-10-10"
-  },
-  "/asko-dryer-repair/": {
-    "hash": "420743667d55e3fa",
-    "lastmod": "2026-10-10"
-  },
-  "/asko-washer-repair/": {
-    "hash": "c869c247e82a5674",
-    "lastmod": "2026-10-10"
-  },
-  "/beko-dryer-repair/": {
-    "hash": "c338159f5f5db8c4",
-    "lastmod": "2026-10-10"
-  },
-  "/beko-washer-repair/": {
-    "hash": "905bfd4a5befbe10",
     "lastmod": "2026-10-10"
   },
   "/blomberg-dryer-repair/": {
     "hash": "32c6b156211cb26a",
     "lastmod": "2026-10-10"
   },
-  "/blomberg-washer-repair/": {
-    "hash": "4347ffdab2bc3dd3",
-    "lastmod": "2026-10-10"
-  },
   "/book/": {
     "hash": "940e727fad4ae9f4",
-    "lastmod": "2026-10-10"
-  },
-  "/bosch-dryer-repair/": {
-    "hash": "6a9d1011e81cfff2",
     "lastmod": "2026-10-10"
   },
   "/bosch-washer-repair/": {
@@ -255,80 +95,16 @@
     "hash": "3a3f8384bb3bc837",
     "lastmod": "2026-10-10"
   },
-  "/dryer-repair/riverside-county/": {
-    "hash": "eb489971fb157368",
-    "lastmod": "2026-10-10"
-  },
-  "/dryer-repair/riverside-county/riverside/": {
-    "hash": "3dfbf1a59b7d2689",
-    "lastmod": "2026-10-10"
-  },
-  "/dryer-repair/riverside-county/temecula/": {
-    "hash": "e627c2c55f5861a2",
-    "lastmod": "2026-10-10"
-  },
-  "/dryer-repair/san-bernardino-county/": {
-    "hash": "9694cf740ad87e9e",
-    "lastmod": "2026-10-10"
-  },
-  "/dryer-repair/san-bernardino-county/rancho-cucamonga/": {
-    "hash": "d4d91f1296f75197",
-    "lastmod": "2026-10-10"
-  },
-  "/dryer-repair/san-diego-county/": {
-    "hash": "d2d5b8890681202c",
-    "lastmod": "2026-10-10"
-  },
-  "/dryer-repair/san-diego-county/escondido/": {
-    "hash": "31a422149855d5cc",
-    "lastmod": "2026-10-10"
-  },
-  "/dryer-repair/santa-barbara-county/": {
-    "hash": "23fb53405478b69a",
-    "lastmod": "2026-10-10"
-  },
   "/dryer-repair/ventura-county/": {
     "hash": "87c2ab4e3c10cee7",
-    "lastmod": "2026-10-10"
-  },
-  "/electrolux-dryer-repair/": {
-    "hash": "5a5d4b9f02072ce5",
     "lastmod": "2026-10-10"
   },
   "/electrolux-washer-repair/": {
     "hash": "38077e60ac1f1676",
     "lastmod": "2026-10-10"
   },
-  "/fisher-paykel-dryer-repair/": {
-    "hash": "8af2ceb2b61c3028",
-    "lastmod": "2026-10-10"
-  },
-  "/fisher-paykel-washer-repair/": {
-    "hash": "d5877d62e000c211",
-    "lastmod": "2026-10-10"
-  },
-  "/frigidaire-dryer-repair/": {
-    "hash": "b34e216f73cfd264",
-    "lastmod": "2026-10-10"
-  },
   "/frigidaire-washer-repair/": {
     "hash": "92fb60c080a0fae1",
-    "lastmod": "2026-10-10"
-  },
-  "/ge-dryer-repair/": {
-    "hash": "2de546b8b0ca3c1b",
-    "lastmod": "2026-10-10"
-  },
-  "/ge-washer-repair/": {
-    "hash": "b96f0a6274351c2f",
-    "lastmod": "2026-10-10"
-  },
-  "/haier-dryer-repair/": {
-    "hash": "0b6379c23272b2c5",
-    "lastmod": "2026-10-10"
-  },
-  "/haier-washer-repair/": {
-    "hash": "53c95283bef58a04",
     "lastmod": "2026-10-10"
   },
   "/help/": {
@@ -351,20 +127,8 @@
     "hash": "51cb663357d4ac9a",
     "lastmod": "2026-10-04"
   },
-  "/hotpoint-dryer-repair/": {
-    "hash": "1871d57df3ab2c82",
-    "lastmod": "2026-10-10"
-  },
-  "/hotpoint-washer-repair/": {
-    "hash": "6e2d25f6e512be40",
-    "lastmod": "2026-10-10"
-  },
   "/how-it-works/": {
     "hash": "af47558808f38006",
-    "lastmod": "2026-10-10"
-  },
-  "/kenmore-dryer-repair/": {
-    "hash": "3f219d7512c88172",
     "lastmod": "2026-10-10"
   },
   "/kenmore-washer-repair/": {
@@ -389,18 +153,6 @@
   },
   "/maytag-washer-repair/": {
     "hash": "b645916aa910ce68",
-    "lastmod": "2026-10-10"
-  },
-  "/midea-dryer-repair/": {
-    "hash": "516de9480befdc46",
-    "lastmod": "2026-10-10"
-  },
-  "/midea-washer-repair/": {
-    "hash": "5c1b7da8557633b6",
-    "lastmod": "2026-10-10"
-  },
-  "/miele-dryer-repair/": {
-    "hash": "e10886d45142ccec",
     "lastmod": "2026-10-10"
   },
   "/miele-washer-repair/": {
@@ -551,14 +303,6 @@
     "hash": "946aeb3241454e2a",
     "lastmod": "2026-10-10"
   },
-  "/speed-queen-dryer-repair/": {
-    "hash": "a89404f3b03c2d0b",
-    "lastmod": "2026-10-10"
-  },
-  "/speed-queen-washer-repair/": {
-    "hash": "e9859c1e53f5731a",
-    "lastmod": "2026-10-10"
-  },
   "/symptoms/": {
     "hash": "2391e00beb77060a",
     "lastmod": "2026-10-10"
@@ -599,56 +343,12 @@
     "hash": "9b59eb4f6b67847b",
     "lastmod": "2026-10-10"
   },
-  "/washer-repair/los-angeles-county/long-beach/": {
-    "hash": "a9090e49d89798e9",
-    "lastmod": "2026-10-10"
-  },
   "/washer-repair/los-angeles-county/pasadena/": {
     "hash": "4f6fa162bb5aaceb",
     "lastmod": "2026-10-10"
   },
   "/washer-repair/orange-county/": {
     "hash": "35b6e2d137c50f4a",
-    "lastmod": "2026-10-10"
-  },
-  "/washer-repair/orange-county/anaheim/": {
-    "hash": "cb5ed6548a1056e7",
-    "lastmod": "2026-10-10"
-  },
-  "/washer-repair/orange-county/irvine/": {
-    "hash": "ac6dea6eca253950",
-    "lastmod": "2026-10-10"
-  },
-  "/washer-repair/riverside-county/": {
-    "hash": "8bc215a049212ff9",
-    "lastmod": "2026-10-10"
-  },
-  "/washer-repair/riverside-county/riverside/": {
-    "hash": "f2ea0bdfd97d6443",
-    "lastmod": "2026-10-10"
-  },
-  "/washer-repair/riverside-county/temecula/": {
-    "hash": "5cd8743d003ca595",
-    "lastmod": "2026-10-10"
-  },
-  "/washer-repair/san-bernardino-county/": {
-    "hash": "7803dd1622251c4a",
-    "lastmod": "2026-10-10"
-  },
-  "/washer-repair/san-bernardino-county/rancho-cucamonga/": {
-    "hash": "449833bd3823f2e1",
-    "lastmod": "2026-10-10"
-  },
-  "/washer-repair/san-diego-county/": {
-    "hash": "7a6f106fda38c94a",
-    "lastmod": "2026-10-10"
-  },
-  "/washer-repair/san-diego-county/escondido/": {
-    "hash": "2382e5249f845db3",
-    "lastmod": "2026-10-10"
-  },
-  "/washer-repair/santa-barbara-county/": {
-    "hash": "3a6794bf2c445ca7",
     "lastmod": "2026-10-10"
   },
   "/washer-repair/ventura-county/": {
