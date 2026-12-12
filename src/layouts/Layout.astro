@@ -1,5 +1,7 @@
 ---
 import noindexList from '../data/noindex.json';
+import RecentJobs from '../components/RecentJobs.astro';
+import { liftsNoindex } from '../data/siteCases.js';
 interface Props {
   title?: string;
   description?: string;
@@ -13,7 +15,8 @@ interface Props {
 const { title = 'LG Dryer Repair Los Angeles | Same Day Service', description = 'Professional LG dryer repair in Los Angeles. Same-day service, certified technicians. Call (323) 990-7550.', heroImg, hubHeroImg, hubHeroAlt, hubHeroCaption, ogImage } = Astro.props;
 // Thin template pages kept out of the index (src/data/noindex.json, 2026-11-28). The same list
 // drops them from the sitemap in astro.config.mjs.
-const noindex = (noindexList.paths as string[]).includes(Astro.url.pathname);
+// A listed page comes back once it shows real jobs (src/data/siteCases.js liftsNoindex, 2026-12-12).
+const noindex = (noindexList.paths as string[]).includes(Astro.url.pathname) && !liftsNoindex(Astro.url.pathname);
 const resolvedOgImage = ogImage ? `https://washeranddryer.repair${ogImage}` : 'https://washeranddryer.repair/images/home-hero.webp';
 
 const repairLinks = [
@@ -437,6 +440,7 @@ const venturaCounty = [
 
   <main>
     <slot />
+    <RecentJobs />
   </main>
 
   <footer class="footer">

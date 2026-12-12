@@ -7,12 +7,13 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/site-cases-manifest.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "generate-types": "wrangler types",
     "lastmod": "node scripts/gen-lastmod.mjs",
-    "lastmod:check": "node scripts/gen-lastmod.mjs --check"
+    "lastmod:check": "node scripts/gen-lastmod.mjs --check",
+    "site-cases": "node scripts/fetch-site-cases.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.2",

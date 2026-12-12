@@ -1,0 +1,51 @@
+# Nightly refresh of the "Recent jobs" block: real washer and dryer repair cards from Fixar CRM
+# (old jobs from the photo library and closed Fixar jobs). Fetches the feed, stores cards and
+# photos, rebuilds lastmod dates, and pushes only when something changed; the push to main
+# triggers the Cloudflare Pages build.
+name: site-cases
+
+on:
+  schedule:
+    - cron: '50 10 * * *' # 02:50 PST / 03:50 PDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-cases
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --no-audit --no-fund
+
+      - name: Fetch cards
+        run: node scripts/fetch-site-cases.mjs
+
+      # Pages that got cards changed: their sitemap <lastmod> moves (scripts/gen-lastmod.mjs).
+      - name: Build and update lastmod
+        run: npm run build && npm run lastmod
+
+      - name: Commit and push if changed
+        run: |
+          git add -A src/data/site-cases.json src/data/lastmod.json public/images/jobs
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "washeranddryer-site-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(site-cases): nightly refresh of recent jobs"
+          git pull --rebase origin main
+          git push origin HEAD:main

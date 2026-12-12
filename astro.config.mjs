@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readFileSync, existsSync } from 'node:fs';
+import { liftsNoindex } from './src/data/siteCases.js';
 
 // <lastmod> per page from src/data/lastmod.json — written by scripts/gen-lastmod.mjs from the
 // built page's visible content, so a date moves only when the page really changed.
@@ -19,7 +20,8 @@ export default defineConfig({
   trailingSlash: 'always',
   integrations: [
     sitemap({
-      filter: (page) => !noindex.has(new URL(page).pathname),
+      // A listed page with real jobs on it is back in — same rule as Layout.astro (src/data/siteCases.js).
+      filter: (page) => { const p = new URL(page).pathname; return !noindex.has(p) || liftsNoindex(p); },
       serialize(item) {
         const entry = lastmod[new URL(item.url).pathname];
         if (entry) item.lastmod = entry.lastmod;

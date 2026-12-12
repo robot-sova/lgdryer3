@@ -1,0 +1,88 @@
+---
+// "Recent jobs": real repair cards from Fixar CRM. Which page gets which cards is decided in
+// src/data/siteCases.js; rendered once, from Layout.astro, for every page. Nothing for the page —
+// nothing renders. Each card root carries data-case-id — scripts/site-cases-manifest.mjs reads it
+// from dist/ to tell Fixar which page shows which card. Don't remove the attribute.
+import { casesForPath, caseTitle, headingForPath } from '../data/siteCases.js';
+
+const path = Astro.url.pathname;
+const cards = casesForPath(path);
+const heading = headingForPath(path);
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const monthOf = (ymd: string) => {
+  const [y, m] = ymd.split('-').map(Number);
+  return `${MONTHS[m - 1]} ${y}`;
+};
+const OUTCOME: Record<string, { label: string; cls: string }> = {
+  repaired: { label: 'Repaired', cls: 'ok' },
+  'part-ordered': { label: 'Part ordered', cls: 'wait' },
+  diagnosed: { label: 'Diagnosed', cls: 'info' },
+};
+---
+
+{cards.length > 0 && (
+  <section class="recent-jobs" aria-label="Recent jobs">
+    <div class="container">
+      <h2 class="recent-jobs-heading">{heading}</h2>
+      <p class="recent-jobs-intro">Real service calls, written up from the technician's notes. No names, no addresses, no prices.</p>
+      <div class="recent-jobs-grid">
+        {cards.map((c) => {
+          const o = OUTCOME[c.outcome] ?? OUTCOME.diagnosed;
+          const place = c.city ? `${c.city}, ${c.state || 'CA'}` : null;
+          return (
+            <article class="recent-job" data-case-id={c.id}>
+              {c.photos?.[0] && (
+                <img
+                  class="recent-job-photo"
+                  src={c.photos[0]}
+                  alt={`${caseTitle(c)}${c.model ? ' ' + c.model : ''} on a service call${c.city ? ' in ' + c.city : ''}`}
+                  loading="lazy"
+                  decoding="async"
+                  width="480"
+                  height="360"
+                />
+              )}
+              <div class="recent-job-body">
+                <div class="recent-job-meta">
+                  <span>{monthOf(c.date)}{place && <> &middot; {place}</>}</span>
+                  <span class={`recent-job-chip ${o.cls}`}>{o.label}</span>
+                </div>
+                <h3 class="recent-job-title">
+                  {caseTitle(c)}
+                  {c.model && <span class="recent-job-model">Model {c.model}</span>}
+                </h3>
+                <dl class="recent-job-lines">
+                  <dt>Reported</dt><dd>{c.symptom}</dd>
+                  <dt>Found</dt><dd>{c.finding}</dd>
+                  <dt>{c.outcome === 'repaired' ? 'Done' : 'Next'}</dt><dd>{c.work}</dd>
+                </dl>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+)}
+
+<style>
+  .recent-jobs { padding: 36px 0 44px; }
+  .recent-jobs-heading { margin: 0 0 6px; }
+  .recent-jobs-intro { font-size: 14px; color: #8a96a8; margin: 0 0 20px; }
+  .recent-jobs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+  .recent-job { display: flex; flex-direction: column; background: #0d1a2e; border: 1px solid #1a2b45; border-radius: 12px; overflow: hidden; }
+  .recent-job-photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: #0b1220; }
+  .recent-job-body { padding: 16px 18px 18px; }
+  .recent-job-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px 10px; font-size: 12px; color: #8a96a8; margin-bottom: 8px; }
+  .recent-job-chip { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; border: 1px solid #1e2a3a; color: #c8d0dc; white-space: nowrap; }
+  .recent-job-chip.ok { border-color: #2f7a4f; color: #7fd6a0; }
+  .recent-job-chip.wait { border-color: #7a5a2f; color: #f0c27f; }
+  .recent-job-chip.info { border-color: #2f4f7a; color: #6ab0ff; }
+  .recent-job-title { font-size: 1.05rem; margin: 0 0 10px; color: #ffffff; }
+  .recent-job-model { display: block; margin-top: 2px; font-weight: 400; color: #8a96a8; font-size: 0.8rem; }
+  .recent-job-lines { margin: 0; font-size: 14px; line-height: 1.5; }
+  .recent-job-lines dt { font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #6ab0ff; margin-top: 8px; }
+  .recent-job-lines dt:first-child { margin-top: 0; }
+  .recent-job-lines dd { margin: 2px 0 0; color: #c8d0dc; }
+</style>
