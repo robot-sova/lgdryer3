@@ -1,1 +1,3563 @@
-[]
+[
+  {
+    "id": "6dc41ec1cdc750ecddd9",
+    "date": "2026-12-12",
+    "published": "2026-12-12",
+    "brand": "ALLIANCE",
+    "model": "ADG3LRGS111TW01",
+    "equipment": "Gas Dryer",
+    "city": "Alta Loma",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer will not start.",
+    "finding": "The timer and roller were found to be faulty, and the timer part is no longer available with no replacement.",
+    "work": "We recommended replacing the dryer timer and roller, but the required timer part is discontinued with no replacement available.",
+    "photos": [
+      "/images/jobs/6dc41ec1-0.jpg"
+    ]
+  },
+  {
+    "id": "c444e8bf359771a6861d",
+    "date": "2026-12-11",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GUD24GSSM1WW",
+    "equipment": "Gas Dryer",
+    "city": "Fillmore",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not working.",
+    "finding": "Found heavy lint buildup inside the drum area and a faulty flame sensor.",
+    "work": "Cleaned out the accumulated lint and replaced the flame sensor.",
+    "photos": [
+      "/images/jobs/c444e8bf-0.jpg"
+    ]
+  },
+  {
+    "id": "b702f13c95c3fec32b4c",
+    "date": "2026-12-08",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MGD9700SB0",
+    "equipment": "Gas Dryer",
+    "city": "Rubidoux",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer would not start drying and displayed a sensor fault message.",
+    "finding": "Worn motor pulley, idler pulley arm, and drum roller inside the dryer cabinet.",
+    "work": "Replaced the motor pulley, idler pulley arm, and drum roller.",
+    "photos": [
+      "/images/jobs/b702f13c-0.jpg"
+    ]
+  },
+  {
+    "id": "a32141bed313f01d0b5b",
+    "date": "2026-12-07",
+    "published": "2026-12-12",
+    "brand": "WHIRLPOOL",
+    "model": "WTW8127LC0",
+    "equipment": "Top-Load Washer",
+    "city": "Canyon Country",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Lid would not open on its own and the washer would not run or start any cycle.",
+    "finding": "Display showed an F8E6 code and the drain pump needed replacement.",
+    "work": "Replaced the washer drain pump.",
+    "photos": [
+      "/images/jobs/a32141be-0.jpg"
+    ]
+  },
+  {
+    "id": "fe05ec6c27c22af166d0",
+    "date": "2026-12-07",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating and clothes were not drying.",
+    "finding": "The heating element assembly was burnt and corroded.",
+    "work": "Replaced the heating element assembly.",
+    "photos": [
+      "/images/jobs/fe05ec6c-0.jpg"
+    ]
+  },
+  {
+    "id": "1c293d966ea98903401f",
+    "date": "2026-12-06",
+    "published": "2026-12-12",
+    "brand": "SAMSUNG",
+    "model": "WV60A9900AV/A5",
+    "equipment": "Top-Load Washer",
+    "city": "Mesa Verde",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Upper washer will not run and displays an error to close the protective cover and restart.",
+    "finding": "The inner protective cover was shut but the machine still read it as open, pointing to a failed switch built into the cover.",
+    "work": "We recommended replacing the protective cover assembly.",
+    "photos": [
+      "/images/jobs/1c293d96-0.jpg"
+    ]
+  },
+  {
+    "id": "cbff64ad63e4f63edefa",
+    "date": "2026-12-04",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Washer Dryer Combo",
+    "city": "Rancho Mission Viejo",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer-dryer combo was not draining and displayed an error code.",
+    "finding": "The drain pump had failed.",
+    "work": "Replaced the drain pump and drain hose assembly.",
+    "photos": [
+      "/images/jobs/cbff64ad-0.jpg"
+    ]
+  },
+  {
+    "id": "91ab50e474cb40a717b7",
+    "date": "2026-12-03",
+    "published": "2026-12-12",
+    "brand": "WHIRLPOOL",
+    "model": "WGD95HEXL0",
+    "equipment": "Gas Dryer",
+    "city": "San Bernardino",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer stopped working after a power outage, displaying an error code and not turning on.",
+    "finding": "Worn drive belt, idler pulley and roller were causing the dryer to fail.",
+    "work": "Replaced the drive belt, idler pulley and roller.",
+    "photos": [
+      "/images/jobs/91ab50e4-0.jpg"
+    ]
+  },
+  {
+    "id": "901faac38129e57e292e",
+    "date": "2026-11-30",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "DLGX9001V",
+    "equipment": "Gas Dryer",
+    "city": "Orange",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer started squeaking with the noise getting louder, customer suspected a failing drive belt.",
+    "finding": "The drum roller was worn out.",
+    "work": "Replaced the worn drum roller and performed maintenance on the dryer.",
+    "photos": [
+      "/images/jobs/901faac3-0.jpg"
+    ]
+  },
+  {
+    "id": "7a6e65fc834d77ef5c3b",
+    "date": "2026-11-28",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "DLG1102W",
+    "equipment": "Gas Dryer",
+    "city": "Hemet",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Loud screeching, grinding, and scraping noise once the dryer started spinning, with the drum hard to turn by hand and sometimes catching or sticking.",
+    "finding": "The drum roller was worn out, causing the drum to bind and scrape during operation.",
+    "work": "Replaced the worn drum roller.",
+    "photos": [
+      "/images/jobs/7a6e65fc-0.jpg"
+    ]
+  },
+  {
+    "id": "7dab19e89124b04fed7a",
+    "date": "2026-11-28",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Curupa Valley",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The dryer tumbled and ran but the heater was not producing heat, so clothes were not drying.",
+    "finding": "The ignition system was not functioning, preventing the heater from igniting.",
+    "work": "We repaired the dryer's ignition system to restore heating function.",
+    "photos": []
+  },
+  {
+    "id": "7f00a0deb259422b2870",
+    "date": "2026-11-28",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Huntington Beach",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not draining.",
+    "finding": "The drain pump had failed.",
+    "work": "Replaced the drain pump.",
+    "photos": []
+  },
+  {
+    "id": "ff4fee0473ca0a335670",
+    "date": "2026-11-28",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Cerritos",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer stopped working overnight and the lint filter did not fit properly.",
+    "finding": "No specific cause was identified during the visit.",
+    "work": "Performed full maintenance and cleaning of the dryer.",
+    "photos": [
+      "/images/jobs/ff4fee04-0.jpg"
+    ]
+  },
+  {
+    "id": "63277f1c81d5b9c18b81",
+    "date": "2026-11-25",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Washer Dryer Combo",
+    "city": "North Central",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "The washing machine's display screen would not turn on.",
+    "finding": "The washer user interface display board needed to be replaced.",
+    "work": "We recommended replacing the washer user interface display board.",
+    "photos": [
+      "/images/jobs/63277f1c-0.jpg"
+    ]
+  },
+  {
+    "id": "49d0acf35b65437ae811",
+    "date": "2026-11-24",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "CAE2745F01",
+    "equipment": "Top-Load Washer",
+    "city": "Burbank",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Coin-operated washer and dryer were not working, with a jammed coin slot.",
+    "finding": "The coin acceptor on both machines was jammed and the cycle pricing needed adjustment.",
+    "work": "Disassembled the coin acceptor and adjusted the cycle price on both the washer and dryer.",
+    "photos": [
+      "/images/jobs/49d0acf3-0.jpg"
+    ]
+  },
+  {
+    "id": "9e987783cf2e194e426f",
+    "date": "2026-11-24",
+    "published": "2026-12-12",
+    "brand": "Speed Queen",
+    "model": "LWN432SP115W",
+    "equipment": "Top-Load Washer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer stopped working after a prior fire on the unit.",
+    "finding": "The lid switch was broken.",
+    "work": "Repaired the wire harness by bypassing the lid switch.",
+    "photos": [
+      "/images/jobs/9e987783-0.jpg"
+    ]
+  },
+  {
+    "id": "fd5977974adf57bf7cfd",
+    "date": "2026-11-23",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Corona",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was making screeching noises during operation.",
+    "finding": "Worn drum rollers were causing the noise.",
+    "work": "Replaced the drum rollers and performed maintenance on the dryer.",
+    "photos": [
+      "/images/jobs/fd597797-0.jpg"
+    ]
+  },
+  {
+    "id": "3edaf1b76bd3a6107381",
+    "date": "2026-11-21",
+    "published": "2026-12-12",
+    "brand": "WHIRLPOOL",
+    "model": "WTW4815EW1",
+    "equipment": "Top-Load Washer",
+    "city": "Riverside",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer made a loud squeak between cycle steps and clothes stayed very wet, not spinning fully.",
+    "finding": "The shifter assembly was worn and not engaging properly, preventing full spin.",
+    "work": "Replaced the shifter assembly.",
+    "photos": []
+  },
+  {
+    "id": "52abf9298fd17100b53d",
+    "date": "2026-11-19",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "DLGX6701B",
+    "equipment": "Gas Dryer",
+    "city": "La Cañada Flintridge",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating.",
+    "finding": "Thermostat issue identified as the cause of no heat.",
+    "work": "Replaced the thermostat.",
+    "photos": [
+      "/images/jobs/52abf929-0.jpg"
+    ]
+  },
+  {
+    "id": "6d8b9c8741c1267f1340",
+    "date": "2026-11-19",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GFD55GSSN1WW",
+    "equipment": "Gas Dryer",
+    "city": "La Habra",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer runs but does not dry clothes, blowing only air, and requires repeated restarting.",
+    "finding": "The igniter and gas valve coil were found to be faulty.",
+    "work": "We recommended replacing the igniter and the gas valve coil.",
+    "photos": [
+      "/images/jobs/6d8b9c87-0.jpg"
+    ]
+  },
+  {
+    "id": "3cb95d5e6548903f2e17",
+    "date": "2026-11-18",
+    "published": "2026-12-12",
+    "brand": "Speed Queen",
+    "model": "SDG109WF",
+    "equipment": "Gas Dryer",
+    "city": "Sherman Oaks",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Laundry was coming out too damp, which the tenant traced to the washer not wringing out enough water before drying.",
+    "finding": "The dryer lint trap, drum seal area, and surrounding vent parts were heavily clogged with built-up lint and debris.",
+    "work": "Performed maintenance service on the dryer and replaced the drive belt.",
+    "photos": [
+      "/images/jobs/3cb95d5e-0.jpg"
+    ]
+  },
+  {
+    "id": "93c2481aa19fc85422b3",
+    "date": "2026-11-18",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MVWB950YW0",
+    "equipment": "Top-Load Washer",
+    "city": "Dana Point",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Spin cycle was not working and the washer was not extracting water.",
+    "finding": "The tub shaft and rear bearing assembly had failed.",
+    "work": "Replaced the tub shaft and bearing kit, including rear bearings, seal, shaft, and hardware.",
+    "photos": [
+      "/images/jobs/93c2481a-0.jpg"
+    ]
+  },
+  {
+    "id": "f3b74befe0274e595823",
+    "date": "2026-11-17",
+    "published": "2026-12-12",
+    "brand": "Speed Queen",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Redlands",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer not spinning.",
+    "finding": "The timer was broken.",
+    "work": "Replaced the washer timer.",
+    "photos": []
+  },
+  {
+    "id": "61cbb2c97027afcec396",
+    "date": "2026-11-16",
+    "published": "2026-12-12",
+    "brand": "Speed Queen",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Hacienda Heights",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer was not working and displaying an error.",
+    "finding": "Testing pointed to a failed inverter drive board.",
+    "work": "We recommended replacing the inverter drive board, including rewiring, control programming, error clearing and a full test cycle.",
+    "photos": [
+      "/images/jobs/61cbb2c9-0.jpg"
+    ]
+  },
+  {
+    "id": "fdadc8a8c5557732f717",
+    "date": "2026-11-15",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer displayed error 5C and would not work.",
+    "finding": "Drain pump system was not functioning correctly.",
+    "work": "Repaired the drain pump system.",
+    "photos": []
+  },
+  {
+    "id": "7cd2366d7c3d30ce29b3",
+    "date": "2026-11-12",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Del Rey",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer stopped spinning and was making loud noises.",
+    "finding": "The drum bearing was broken, causing the noise during operation.",
+    "work": "We recommended replacing the bearing, but the repair cost was not feasible for the customer to proceed.",
+    "photos": [
+      "/images/jobs/7cd2366d-0.jpg"
+    ]
+  },
+  {
+    "id": "bd432d34e8f278a9763c",
+    "date": "2026-11-11",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Placentia",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not draining and not reaching high-speed spin; it had previously leaked water from under the basket when using hot water.",
+    "finding": "The drain pump and water valve were determined to be causing the drainage and spin problems.",
+    "work": "Replaced the drain pump and repaired the water valve.",
+    "photos": []
+  },
+  {
+    "id": "e0b2d961e96904cdabaa",
+    "date": "2026-11-10",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Temple City",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was vibrating more violently than usual and making a rattling sound.",
+    "finding": "Worn roller wheels and drum belt, with heavy lint buildup throughout the interior.",
+    "work": "Replaced the drum belt and roller wheels and performed a deep cleaning of the dryer interior.",
+    "photos": [
+      "/images/jobs/e0b2d961-0.jpg"
+    ]
+  },
+  {
+    "id": "f63dea494042b2d79d2a",
+    "date": "2026-11-10",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "San Bernandino",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Customer reported a dent near the bleach dispenser with rust around it, causing the plastic soap dispenser to no longer hold properly.",
+    "finding": "Rust had eaten through the top panel near the bleach dispenser, leaving a corroded hole and damaged dispenser area.",
+    "work": "We recommended replacing the washer top panel.",
+    "photos": [
+      "/images/jobs/f63dea49-0.jpg"
+    ]
+  },
+  {
+    "id": "220f5ffe37f540afc4f8",
+    "date": "2026-11-09",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "DLG3701V",
+    "equipment": "Gas Dryer",
+    "city": "South Arroyo",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not working.",
+    "finding": "The dryer required internal parts replacement to operate correctly.",
+    "work": "Installed a repair kit to restore the dryer to working condition.",
+    "photos": [
+      "/images/jobs/220f5ffe-0.jpg"
+    ]
+  },
+  {
+    "id": "e70aa972d3d623f73a1f",
+    "date": "2026-11-09",
+    "published": "2026-12-12",
+    "brand": "Speed Queen",
+    "model": "AWN43RSN115TW01",
+    "equipment": "Top-Load Washer",
+    "city": "La Sierra South",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Lid lock was broken.",
+    "finding": "The lid lock and catch were damaged and not functioning.",
+    "work": "Replaced the lid lock and catch assembly.",
+    "photos": [
+      "/images/jobs/e70aa972-0.jpg"
+    ]
+  },
+  {
+    "id": "5427958021a0aeef9e0b",
+    "date": "2026-11-08",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported the dryer was noisy while running, possibly due to the belt.",
+    "finding": "The drive belt and idler pulley were worn, affecting belt tension and drum rotation.",
+    "work": "Replaced the drive belt and idler pulley, cleaned lint and debris from the cabinet, motor area, and blower housing, then tested drum rotation, heating, and airflow.",
+    "photos": [
+      "/images/jobs/54279580-0.jpg"
+    ]
+  },
+  {
+    "id": "3455d3fc49f37a39487b",
+    "date": "2026-11-07",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "110.76862500",
+    "equipment": "Electric Dryer",
+    "city": "Ontario",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not working and not heating.",
+    "finding": "The thermal fuse had failed, cutting off power to the heating circuit.",
+    "work": "Replaced the dryer's thermal fuse.",
+    "photos": [
+      "/images/jobs/3455d3fc-0.jpg"
+    ]
+  },
+  {
+    "id": "28db4e1c35ac790cb55c",
+    "date": "2026-11-05",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Pico Rivera",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Customer reported the washer was leaking.",
+    "finding": "Mineral buildup and residue were visible around the tub seam and hose connections consistent with a leak.",
+    "work": "We recommended replacing the door switch, tub seal, and drum hose.",
+    "photos": [
+      "/images/jobs/28db4e1c-0.jpg"
+    ]
+  },
+  {
+    "id": "a2f33751f9b3c7ed40a4",
+    "date": "2026-11-02",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "LGR4634JQ1",
+    "equipment": "Gas Dryer",
+    "city": "Fontana",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating and the timer would not stop the dryer at the end of the cycle.",
+    "finding": "Drum support rollers were worn and the gas burner assembly showed heavy buildup.",
+    "work": "Replaced the worn drum rollers and serviced the gas burner assembly.",
+    "photos": [
+      "/images/jobs/a2f33751-0.jpg"
+    ]
+  },
+  {
+    "id": "92e1adcb72aed9df56ab",
+    "date": "2026-10-31",
+    "published": "2026-12-12",
+    "brand": "DEXTER",
+    "model": "DN0800ND-10E01A-WWKKG-USX",
+    "equipment": "Gas Dryer",
+    "city": "Downtown Village",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "The dryer was not working properly.",
+    "finding": "The motor belt tensioner and drum belt tensioner were both missing, causing the drum belt to slip and become glazed so the drum did not turn properly under load.",
+    "work": "We recommended installing both belt tensioners, replacing the drum belt, setting belt tension, and testing the drum under full load.",
+    "photos": [
+      "/images/jobs/92e1adcb-0.jpg"
+    ]
+  },
+  {
+    "id": "2b63c2f28b153d13094c",
+    "date": "2026-10-30",
+    "published": "2026-12-12",
+    "brand": "Bosh",
+    "model": "WFMCA8440_C15",
+    "equipment": "Front-Load Washer",
+    "city": "Agoura Hills",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer not working; door seal needed repair.",
+    "finding": "The door gasket and retaining clamps were worn and required replacement to restore a watertight seal.",
+    "work": "Disassembled the washer to access the door gasket, removed the old gasket and both retaining clamps, cleaned the mounting surfaces, installed a new gasket and clamps, reassembled the unit, and tested for leaks.",
+    "photos": [
+      "/images/jobs/2b63c2f2-0.jpg"
+    ]
+  },
+  {
+    "id": "0dd049e0ea794777531b",
+    "date": "2026-10-28",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer stopped working and produced a burning smell.",
+    "finding": "Heavy lint buildup and charring inside the drum compartment with a damaged wire harness and worn drum roller.",
+    "work": "Replaced the drum roller, repaired the damaged wire harness, and performed a cleaning of the built-up lint and debris.",
+    "photos": [
+      "/images/jobs/0dd049e0-0.jpg"
+    ]
+  },
+  {
+    "id": "38320a9f44dd44d22c7d",
+    "date": "2026-10-28",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Washer Dryer Combo",
+    "city": "Central La",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported the unit was not working.",
+    "finding": "The high limit thermostat had failed.",
+    "work": "Replaced the high limit thermostat.",
+    "photos": []
+  },
+  {
+    "id": "bb6bb25126e4dd34ed1d",
+    "date": "2026-10-28",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Washer Dryer Combo",
+    "city": "Central La",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The dryer was not working.",
+    "finding": "The control board needed to be replaced.",
+    "work": "We removed the faulty control board and installed a new one, then tested the unit for proper operation.",
+    "photos": []
+  },
+  {
+    "id": "090e0e5f47232d2f94d2",
+    "date": "2026-10-27",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Cypress",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not working and not spinning, customer suspected a worn belt.",
+    "finding": "The drum drive belt, support rollers, and idler pulley were worn and preventing the drum from turning.",
+    "work": "Replaced the drum drive belt, drum support rollers, and idler pulley, then reassembled the dryer and tested for proper drum rotation and quiet operation.",
+    "photos": [
+      "/images/jobs/090e0e5f-0.jpg"
+    ]
+  },
+  {
+    "id": "83b6da51376a6411ccf1",
+    "date": "2026-10-25",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "thinq",
+    "equipment": "Front-Load Washer",
+    "city": "Mid-City",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Washer stopped working and was leaking water.",
+    "finding": "The door boot was damaged and needed replacement.",
+    "work": "We recommended replacing the door boot.",
+    "photos": [
+      "/images/jobs/83b6da51-0.jpg"
+    ]
+  },
+  {
+    "id": "d1abf110504eb1620bac",
+    "date": "2026-10-22",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MVWC565FW1",
+    "equipment": "Top-Load Washer",
+    "city": "El Rancho",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not draining or spinning, customer suspected a clog.",
+    "finding": "Suspension rods were worn and needed replacement.",
+    "work": "Replaced the suspension rods with new parts.",
+    "photos": [
+      "/images/jobs/d1abf110-0.jpg"
+    ]
+  },
+  {
+    "id": "b87d5b87c914f98f685e",
+    "date": "2026-10-21",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "LSG7806AAE",
+    "equipment": "Stacked Washer Dryer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Unit was not working and the control knob appeared to be broken.",
+    "finding": "The washer timer had failed and the dryer needed maintenance.",
+    "work": "Replaced the washer timer and performed maintenance on the dryer.",
+    "photos": [
+      "/images/jobs/b87d5b87-0.jpg"
+    ]
+  },
+  {
+    "id": "6532d5d604eb790b9024",
+    "date": "2026-10-20",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "110.92962102",
+    "equipment": "Stacked Washer Dryer",
+    "city": "Downtown",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The customer reported the washer not draining and the dryer vent possibly disconnected while pulling the unit out.",
+    "finding": "The dryer vent channel was damaged and needed replacement.",
+    "work": "We replaced the dryer vent channel.",
+    "photos": [
+      "/images/jobs/6532d5d6-0.jpg"
+    ]
+  },
+  {
+    "id": "ce29821fea848e2bb37c",
+    "date": "2026-10-20",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "DLGX7801WE",
+    "equipment": "Gas Dryer",
+    "city": "El Rancho",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer not drying clothes.",
+    "finding": "Temperature checks at the vent and drum showed the safety system needed repair.",
+    "work": "Repaired the safety system components in the dryer's heat assembly.",
+    "photos": [
+      "/images/jobs/ce29821f-0.jpg"
+    ]
+  },
+  {
+    "id": "eecc4cd2acd932a28cc2",
+    "date": "2026-10-20",
+    "published": "2026-12-12",
+    "brand": "Speed Queen",
+    "model": "AWS44NW",
+    "equipment": "Top-Load Washer",
+    "city": "Altadena",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer fills with water but does not advance through the wash cycle.",
+    "finding": "The mechanical cycle timer assembly was defective.",
+    "work": "Replaced the cycle timer assembly, checked and secured wiring connections, then tested wash, rinse, drain, and spin cycles on all programs.",
+    "photos": [
+      "/images/jobs/eecc4cd2-0.jpg"
+    ]
+  },
+  {
+    "id": "1d50fa7a9ac11166570a",
+    "date": "2026-10-19",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "DV42H5200GPA3",
+    "equipment": "Gas Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported the dryer had been making loud noises for a while.",
+    "finding": "The idler pulley was worn.",
+    "work": "Replaced the idler pulley and performed maintenance on the dryer.",
+    "photos": [
+      "/images/jobs/1d50fa7a-0.jpg"
+    ]
+  },
+  {
+    "id": "c19b26c6699cd5525c1e",
+    "date": "2026-10-19",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "WGD8500DC1",
+    "equipment": "Gas Dryer",
+    "city": "Corona",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported the dryer belt was likely broken.",
+    "finding": "The idler pulley arm needed replacement.",
+    "work": "Replaced the idler pulley arm and performed maintenance on the dryer.",
+    "photos": [
+      "/images/jobs/c19b26c6-0.jpg"
+    ]
+  },
+  {
+    "id": "812c2d1c1b84e870c6b1",
+    "date": "2026-10-15",
+    "published": "2026-12-12",
+    "brand": "UNIMAC",
+    "model": "UT075N0TB1G1",
+    "equipment": "Gas Dryer",
+    "city": "Downtown Village",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer stopped heating at times during drying cycles.",
+    "finding": "No heating issue was found during the visit, but the drum belt was worn out; on follow-up the burner ignited unstably once warmed up, pointing to a failing spark plug (igniter electrode).",
+    "work": "We recommended replacing the drum belt and setting belt tension, then testing the drum under full load, along with replacing the spark plug and testing ignition and heating through a full hot cycle.",
+    "photos": [
+      "/images/jobs/812c2d1c-0.jpg"
+    ]
+  },
+  {
+    "id": "8574c01377089f1a72de",
+    "date": "2026-10-15",
+    "published": "2026-12-12",
+    "brand": "UNIMAC",
+    "model": "UT075N0TP",
+    "equipment": "Gas Dryer",
+    "city": "Downtown Village",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer not working, with the drum out of position and a worn drive belt.",
+    "finding": "Found heavy lint buildup around the drum and drive components, with the belt worn and the drum misaligned.",
+    "work": "We recommended a drive system repair, including adjusting the drum position and replacing the belt.",
+    "photos": [
+      "/images/jobs/8574c013-0.jpg"
+    ]
+  },
+  {
+    "id": "9174fee49b88ee219321",
+    "date": "2026-10-15",
+    "published": "2026-12-12",
+    "brand": "Electrolux",
+    "model": "EFMG627UTT1",
+    "equipment": "Gas Dryer",
+    "city": "Rancho Cucamonga",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer displayed an F1 error code.",
+    "finding": "The thermostat needed replacement.",
+    "work": "Replaced the thermostat.",
+    "photos": [
+      "/images/jobs/9174fee4-0.jpg"
+    ]
+  },
+  {
+    "id": "74ad4969bc14d2c1175e",
+    "date": "2026-10-14",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "110.20232711",
+    "equipment": "Top-Load Washer",
+    "city": "Norwalk",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer was not working.",
+    "finding": "Technician found the agitator parts kit needed replacement.",
+    "work": "We recommended replacing the agitator kit.",
+    "photos": [
+      "/images/jobs/74ad4969-0.jpg"
+    ]
+  },
+  {
+    "id": "a51150d8dd9013271dc4",
+    "date": "2026-10-14",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MVW7232HC3",
+    "equipment": "Top-Load Washer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer goes into soak mode after finishing a cycle and fills completely with water.",
+    "finding": "The main control board was defective, causing the washer to fill with water and buttons to activate on their own as soon as it was powered on.",
+    "work": "Replaced the main control board.",
+    "photos": [
+      "/images/jobs/a51150d8-0.jpg"
+    ]
+  },
+  {
+    "id": "79565eeec20729f1c075",
+    "date": "2026-10-13",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "DV316LESXAA",
+    "equipment": "Electric Dryer",
+    "city": "Huntington Beach",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer will not start; the dial works but the start button does not respond.",
+    "finding": "The power board has failed and is discontinued; the roller kit and drive belt also need replacement.",
+    "work": "We recommended replacing the power board along with the roller kit and drive belt.",
+    "photos": [
+      "/images/jobs/79565eee-0.jpg"
+    ]
+  },
+  {
+    "id": "ab6bda03db5b37ae0ee0",
+    "date": "2026-10-13",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "WA50R5400AV",
+    "equipment": "Top-Load Washer",
+    "city": "North Redlands",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "During the spin cycle the tub moved back and forth instead of spinning.",
+    "finding": "The suspension rods were worn and needed replacement.",
+    "work": "Replaced the suspension rods.",
+    "photos": [
+      "/images/jobs/ab6bda03-0.jpg"
+    ]
+  },
+  {
+    "id": "3363260800d03e664ce6",
+    "date": "2026-10-12",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Dryer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer stopped working, with something apparently stuck in the motor.",
+    "finding": "Something lodged in the motor was preventing operation, and the motor itself needs replacement.",
+    "work": "We recommended replacing the motor.",
+    "photos": [
+      "/images/jobs/33632608-0.jpg"
+    ]
+  },
+  {
+    "id": "cfe4263dd413bb2c4297",
+    "date": "2026-10-12",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "WGD9470WL2",
+    "equipment": "Electric Dryer",
+    "city": "Riverside",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer heard a squeaking sound while the dryer was running.",
+    "finding": "The idler pulley arm assembly was worn.",
+    "work": "Replaced the idler pulley arm assembly.",
+    "photos": [
+      "/images/jobs/cfe4263d-0.jpg"
+    ]
+  },
+  {
+    "id": "d4629ca1a596484c2d9a",
+    "date": "2026-10-12",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Washer",
+    "city": "Wildomar",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Customer reported the washer leaking water sometimes.",
+    "finding": "Technician identified a washer suspension issue related to the leak.",
+    "work": "Parts were ordered to repair the washer suspension.",
+    "photos": [
+      "/images/jobs/d4629ca1-0.jpg"
+    ]
+  },
+  {
+    "id": "eceb39066e741eefb291",
+    "date": "2026-10-12",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "PFQ97HSPV1DS",
+    "equipment": "Front-Load Washer",
+    "city": "Pomona",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer not working.",
+    "finding": "The main control board was glitching and needed replacement.",
+    "work": "We recommended replacing the main control board.",
+    "photos": []
+  },
+  {
+    "id": "6bdb1cc85e15fadb31ce",
+    "date": "2026-10-09",
+    "published": "2026-12-12",
+    "brand": "Frigidaire",
+    "model": null,
+    "equipment": "Stacked Washer Dryer",
+    "city": "Central La",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "The washer was not working.",
+    "finding": "The drain pump needed to be replaced.",
+    "work": "We recommended replacing the drain pump.",
+    "photos": [
+      "/images/jobs/6bdb1cc8-0.jpg"
+    ]
+  },
+  {
+    "id": "afe67938637f943a3a48",
+    "date": "2026-10-09",
+    "published": "2026-12-12",
+    "brand": "Alliance Laundry Systems",
+    "model": "LTEE5ASP175TW01",
+    "equipment": "Stacked Washer Dryer",
+    "city": "Central La",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The dryer made squeaky noises while running and was not drying towels.",
+    "finding": "The technician determined the dryer needed a cleaning and parts service to address the noise and drying problem.",
+    "work": "Performed a repair kit replacement along with unit cleaning and general maintenance on the dryer.",
+    "photos": [
+      "/images/jobs/afe67938-0.jpg"
+    ]
+  },
+  {
+    "id": "c63df7b089599af966d3",
+    "date": "2026-10-09",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "DLG3171W",
+    "equipment": "Gas Dryer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer would not stay on when the door was closed.",
+    "finding": "The door seal was worn, allowing the door switch circuit to lose contact.",
+    "work": "We recommended dryer maintenance and replacing the door seal.",
+    "photos": [
+      "/images/jobs/c63df7b0-0.jpg"
+    ]
+  },
+  {
+    "id": "9d09bfabab186759473f",
+    "date": "2026-10-08",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "WGD8000DW1",
+    "equipment": "Gas Dryer",
+    "city": "Ontario",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer making squeaking noises during operation; companion washer frequently goes out of balance.",
+    "finding": "Worn idler pulley arm assembly in the dryer and worn suspension rods in the washer.",
+    "work": "Replaced the dryer idler pulley arm assembly and performed maintenance; restored the washer suspension rods and performed maintenance.",
+    "photos": [
+      "/images/jobs/9d09bfab-0.jpg"
+    ]
+  },
+  {
+    "id": "e882f34cb9e11b5ed017",
+    "date": "2026-10-07",
+    "published": "2026-12-12",
+    "brand": "WHIRLPOOL",
+    "model": "LER4634EQ2",
+    "equipment": "Electric Dryer",
+    "city": "Cypress",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer runs but makes a rattling noise.",
+    "finding": "Worn roller kit, tension pulley, and sliders.",
+    "work": "We recommended replacing the roller kit, tension pulley, and sliders.",
+    "photos": []
+  },
+  {
+    "id": "0737a758d164f216324b",
+    "date": "2026-10-05",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "WA52M7750AVA4",
+    "equipment": "Top-Load Washer",
+    "city": "Pasadena",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer was not working.",
+    "finding": "The washer door was damaged and needed replacement.",
+    "work": "We recommended replacing the washer door.",
+    "photos": [
+      "/images/jobs/0737a758-0.jpg"
+    ]
+  },
+  {
+    "id": "aead5c6dd3490c7d6237",
+    "date": "2026-10-05",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GUD27GESN0WW",
+    "equipment": "Gas Dryer",
+    "city": "Ontario",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer is not drying clothes.",
+    "finding": "The drive belt is ripped and visible when the door is opened.",
+    "work": "We recommended replacing the drive belt.",
+    "photos": []
+  },
+  {
+    "id": "0494d2e26b1ca40046f9",
+    "date": "2026-10-01",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "110",
+    "equipment": "Electric Dryer",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "The dryer was not drying clothes properly.",
+    "finding": "The heating system was found to be the problem.",
+    "work": "We recommended repairing the heating system, along with performing maintenance on the unit and cleaning the air vent.",
+    "photos": [
+      "/images/jobs/0494d2e2-0.jpg"
+    ]
+  },
+  {
+    "id": "aa7f7f4bb12e1ff525ef",
+    "date": "2026-10-01",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "417.92042101",
+    "equipment": "Electric Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported the dryer was making noise during operation.",
+    "finding": "Worn drum support rollers, drum bearing, and belt were causing the noise and buildup inside the dryer.",
+    "work": "Replaced the belt, drum support rollers, and bearing, then performed a deep cleaning of the dryer.",
+    "photos": [
+      "/images/jobs/aa7f7f4b-0.jpg"
+    ]
+  },
+  {
+    "id": "0c814ce8a89e8dd0062d",
+    "date": "2026-09-30",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "WFW9151YW00",
+    "equipment": "Front-Load Washer",
+    "city": "Central La",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer displayed an LF error and would not run.",
+    "finding": "Diagnostic testing showed no stored error codes.",
+    "work": "We recommended performing routine maintenance on the washer.",
+    "photos": [
+      "/images/jobs/0c814ce8-0.jpg"
+    ]
+  },
+  {
+    "id": "5f61869aff496a6b776b",
+    "date": "2026-09-28",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "WT7400CW",
+    "equipment": "Top-Load Washer",
+    "city": "Sedco Hills",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer stopped working and displayed an E6 error code.",
+    "finding": "Rodent damage had chewed through wiring inside the machine, causing the fault.",
+    "work": "We recommended repairing the chewed wiring.",
+    "photos": [
+      "/images/jobs/5f61869a-0.jpg"
+    ]
+  },
+  {
+    "id": "22100753627a8b3379fe",
+    "date": "2026-09-24",
+    "published": "2026-12-12",
+    "brand": "GIRBAU",
+    "model": "EH06011021115001",
+    "equipment": "Front-Load Washer",
+    "city": "Temecula",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer not working, displaying 503 and 900 error codes.",
+    "finding": "The door locker was broken.",
+    "work": "Replaced the door locker.",
+    "photos": []
+  },
+  {
+    "id": "9089dc40a6189e322a9d",
+    "date": "2026-09-23",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MEDB755DW3",
+    "equipment": "Electric Dryer",
+    "city": "Rancho Cucamonga",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer not working; customer reported worn bearings on the drum roller.",
+    "finding": "Drum roller and pulley needed replacement.",
+    "work": "Replaced the drum roller and pulley.",
+    "photos": [
+      "/images/jobs/9089dc40-0.jpg"
+    ]
+  },
+  {
+    "id": "bf8f9b56319dc683aa73",
+    "date": "2026-09-23",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "DV45K6500GWAA3",
+    "equipment": "Gas Dryer",
+    "city": "Muscupiabe",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The dryer was not operating properly.",
+    "finding": "The main control board had failed and needed replacement.",
+    "work": "Replaced the main control board and performed general maintenance on the dryer.",
+    "photos": [
+      "/images/jobs/bf8f9b56-0.jpg"
+    ]
+  },
+  {
+    "id": "61cbeec60b7093259a9b",
+    "date": "2026-09-22",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "WF45R6300AWUS",
+    "equipment": "Front-Load Washer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The washer was not draining.",
+    "finding": "The drain pump filter was clogged with coins and debris and the drain pump had failed.",
+    "work": "Replaced the drain pump and cleared the debris from the pump filter housing.",
+    "photos": [
+      "/images/jobs/61cbeec6-0.jpg"
+    ]
+  },
+  {
+    "id": "b93cd0b22c1ca3bbbc50",
+    "date": "2026-09-22",
+    "published": "2026-12-12",
+    "brand": "Bromic",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Eastside",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not working and not heating.",
+    "finding": "The drain pump needed replacement.",
+    "work": "Replaced the washer drain pump.",
+    "photos": [
+      "/images/jobs/b93cd0b2-0.jpg"
+    ]
+  },
+  {
+    "id": "450e7f78c468fe6e0538",
+    "date": "2026-09-19",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GFW550SSN5WW",
+    "equipment": "Front-Load Washer",
+    "city": "Chino",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Door will not open, though the washer spins normally.",
+    "finding": "The main control board and door locker are broken and need replacement.",
+    "work": "We recommended replacing the main control board and door locker.",
+    "photos": []
+  },
+  {
+    "id": "7ab17b0929f0400c560e",
+    "date": "2026-09-18",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MVWB835DW0",
+    "equipment": "Top-Load Washer",
+    "city": "Colton",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer not spinning at full speed, leaving clothes still wet after the cycle.",
+    "finding": "Heavy rust and lint buildup were found on the drive rotor assembly.",
+    "work": "We recommended cleaning and servicing the rotor assembly to restore normal spin speed.",
+    "photos": [
+      "/images/jobs/7ab17b09-0.jpg"
+    ]
+  },
+  {
+    "id": "d5bbc950c81e98b91551",
+    "date": "2026-09-18",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "110.62722100",
+    "equipment": "Electric Dryer",
+    "city": "Colton",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "The dryer stopped working.",
+    "finding": "Heavy lint and debris buildup around the motor and interior panel.",
+    "work": "We recommended cleaning the lint buildup and inspecting the motor area further.",
+    "photos": [
+      "/images/jobs/d5bbc950-0.jpg"
+    ]
+  },
+  {
+    "id": "e9909fb0736984f437dd",
+    "date": "2026-09-18",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "110.73932102",
+    "equipment": "Gas Dryer",
+    "city": "Santa Ana",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating and not blowing air.",
+    "finding": "Heavy lint buildup around the blower, gas valve, and safety components, with a worn drive belt.",
+    "work": "Performed a deep cleaning of the internals, replaced the drive belt, and addressed the safety system.",
+    "photos": [
+      "/images/jobs/e9909fb0-0.jpg"
+    ]
+  },
+  {
+    "id": "769d5c1b56c4d8160fec",
+    "date": "2026-09-15",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GUD24GSSM1WW",
+    "equipment": "Stacked Washer Dryer",
+    "city": "Hollywood Hills West",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The customer reported the washer side of the unit was not draining properly.",
+    "finding": "The technician found a problem with the drain system that needed repair.",
+    "work": "The drain system was repaired, including cleaning and servicing the drain pump assembly.",
+    "photos": [
+      "/images/jobs/769d5c1b-0.jpg"
+    ]
+  },
+  {
+    "id": "120c822738c1430d5a73",
+    "date": "2026-09-13",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GTW460ASJ2WW",
+    "equipment": "Top-Load Washer",
+    "city": "San Bernardino",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer lid was not opening and the machine was not working.",
+    "finding": "The lid lock assembly was broken.",
+    "work": "We recommended replacing the lid lock.",
+    "photos": [
+      "/images/jobs/120c8227-0.jpg"
+    ]
+  },
+  {
+    "id": "48b9b9cb71768d4d9776",
+    "date": "2026-09-11",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "WA45N3050AWA4",
+    "equipment": "Top-Load Washer",
+    "city": "West Covina",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer made a loud rumbling noise during the spin cycle and clothes did not spin.",
+    "finding": "The suspension rods were worn out.",
+    "work": "Replaced the worn suspension rods.",
+    "photos": [
+      "/images/jobs/48b9b9cb-0.jpg"
+    ]
+  },
+  {
+    "id": "324dcf48ce7c4490d41b",
+    "date": "2026-09-10",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "110.95862401",
+    "equipment": "Electric Dryer",
+    "city": "Feldheym",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer was not turning on.",
+    "finding": "The cause of the no-power condition was not determined during the visit.",
+    "work": "We recommended further diagnosis to identify why the dryer will not turn on.",
+    "photos": [
+      "/images/jobs/324dcf48-0.jpg"
+    ]
+  },
+  {
+    "id": "397280db5090615f1588",
+    "date": "2026-09-10",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "DV42H5000GWA3",
+    "equipment": "Electric Dryer",
+    "city": "South Redlands",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "A wire lead was torn while the dryer was being pulled apart.",
+    "finding": "The wire harness connector had a torn lead and may need replacement.",
+    "work": "We recommended replacing the wire harness.",
+    "photos": [
+      "/images/jobs/397280db-0.jpg"
+    ]
+  },
+  {
+    "id": "9d4e3f21942e88f7a3c0",
+    "date": "2026-09-09",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MDG5500AWW",
+    "equipment": "Gas Dryer",
+    "city": "Thousand Oaks",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was running but not heating.",
+    "finding": "Igniter was defective and not operating, so the burner was not igniting.",
+    "work": "Replaced the igniter to restore proper heating operation.",
+    "photos": [
+      "/images/jobs/9d4e3f21-0.jpg"
+    ]
+  },
+  {
+    "id": "08848a514fb09fe59d80",
+    "date": "2026-09-08",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "HTW240ASK6WS",
+    "equipment": "Top-Load Washer",
+    "city": "Ontario",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "The washer was not completing cycles normally.",
+    "finding": "The shifter was found broken.",
+    "work": "We recommended replacing the shifter.",
+    "photos": [
+      "/images/jobs/08848a51-0.jpg"
+    ]
+  },
+  {
+    "id": "a94e509edcca5ee83886",
+    "date": "2026-09-08",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Hacienda Heights",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Not reported.",
+    "finding": "The drain pump needed replacement.",
+    "work": "Replaced the drain pump.",
+    "photos": [
+      "/images/jobs/a94e509e-0.jpg"
+    ]
+  },
+  {
+    "id": "c798f16aa1baa874e1da",
+    "date": "2026-09-08",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Pico Rivera",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Dryer was not operating correctly.",
+    "finding": "Technician identified a faulty control board.",
+    "work": "Ordered a replacement control board for installation.",
+    "photos": [
+      "/images/jobs/c798f16a-0.jpg"
+    ]
+  },
+  {
+    "id": "543c294a98a32d891697",
+    "date": "2026-09-07",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "DV40J3000EWA2",
+    "equipment": "Electric Dryer",
+    "city": "Ontario",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating.",
+    "finding": "The heating element had failed.",
+    "work": "Replaced the heating element using a dryer repair kit.",
+    "photos": [
+      "/images/jobs/543c294a-0.jpg"
+    ]
+  },
+  {
+    "id": "3f3e5a9f572970933f85",
+    "date": "2026-09-04",
+    "published": "2026-12-12",
+    "brand": "GIRBAU",
+    "model": "EH06011021115001",
+    "equipment": "Top-Load Washer",
+    "city": "Temecula",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Commercial washer was not getting enough water and displayed a water supply error code.",
+    "finding": "The inlet cold water valve was broken.",
+    "work": "We recommended replacing the inlet cold water valve.",
+    "photos": [
+      "/images/jobs/3f3e5a9f-0.jpg"
+    ]
+  },
+  {
+    "id": "65d61fbbfa1064ad8914",
+    "date": "2026-09-03",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "WF45K6500AVA2",
+    "equipment": "Front-Load Washer",
+    "city": "Lake Elsinore",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer displayed a DC3 error code.",
+    "finding": "The AddWasher door locker was broken.",
+    "work": "We recommended replacing the AddWasher door locker.",
+    "photos": [
+      "/images/jobs/65d61fbb-0.jpg"
+    ]
+  },
+  {
+    "id": "7b9cc756aa2cdda9c088",
+    "date": "2026-09-03",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "DVG55M9600VA3",
+    "equipment": "Gas Dryer",
+    "city": "Eastvale",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Customer reported unusual noise and believed something inside the dryer was still broken.",
+    "finding": "Found physical damage to the cabinet near the motor and blower assembly, with the blower wheel bent and severely unbalanced, causing vibration and noise.",
+    "work": "We recommended replacing the blower wheel to eliminate the vibration and noise.",
+    "photos": [
+      "/images/jobs/7b9cc756-0.jpg"
+    ]
+  },
+  {
+    "id": "e63eee351a322fc666bf",
+    "date": "2026-09-03",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MGDC215EW2",
+    "equipment": "Electric Dryer",
+    "city": "Hacienda Heights",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Customer noticed a black ring marking inside the dryer drum.",
+    "finding": "The drum felt seal was worn and leaving residue, with worn rollers, idler pulley, and belt also contributing.",
+    "work": "We recommended replacing the felt seal, rollers, idler pulley, and belt, along with cleaning the drum area.",
+    "photos": [
+      "/images/jobs/e63eee35-0.jpg"
+    ]
+  },
+  {
+    "id": "0a355278deffcd21e38c",
+    "date": "2026-09-02",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "DLG7301WE",
+    "equipment": "Gas Dryer",
+    "city": "Rialto",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "The drum was not turning.",
+    "finding": "The cycling thermostat was broken and one drum roller was worn and needed replacement.",
+    "work": "We recommended replacing the cycling thermostat and the worn drum roller.",
+    "photos": [
+      "/images/jobs/0a355278-0.jpg"
+    ]
+  },
+  {
+    "id": "191ba2572c1fc31df2f8",
+    "date": "2026-09-02",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "WFC682CLW0",
+    "equipment": "Washer Dryer Combo",
+    "city": "Redlands",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Customer reported lint getting trapped in the washer/dryer.",
+    "finding": "Lint buildup was found caught in the door boot/seal area.",
+    "work": "We recommended cleaning out the lint trapped in the door seal area.",
+    "photos": [
+      "/images/jobs/191ba257-0.jpg"
+    ]
+  },
+  {
+    "id": "96aee8b099f9f6e3f220",
+    "date": "2026-08-30",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer would not completely drain and had no spin cycle; customer suspected a clog.",
+    "finding": "The drain pump and control board were found to be faulty.",
+    "work": "We recommended replacing the drain pump and control board.",
+    "photos": [
+      "/images/jobs/96aee8b0-0.jpg"
+    ]
+  },
+  {
+    "id": "f9df8edba6b4d37df8bf",
+    "date": "2026-08-30",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MVW7232HW0",
+    "equipment": "Top-Load Washer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Customer reported a problem with the washer.",
+    "finding": "Found heavy corrosion and buildup on the agitator shaft/coupling area at the base of the tub.",
+    "work": "We recommended replacing the corroded part.",
+    "photos": [
+      "/images/jobs/f9df8edb-0.jpg"
+    ]
+  },
+  {
+    "id": "404fc3a9567c37fc0904",
+    "date": "2026-08-29",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Montebello",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Dryer makes noise during operation.",
+    "finding": "Worn drive belt found during inspection.",
+    "work": "Ordered a replacement drive belt for installation.",
+    "photos": [
+      "/images/jobs/404fc3a9-0.jpg"
+    ]
+  },
+  {
+    "id": "dbf4369d89a2dfbcb38b",
+    "date": "2026-08-25",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "San Dimas",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer not working and needed a dryer vent installed.",
+    "finding": "The dryer lacked a proper vent connection to the gas supply and exhaust duct.",
+    "work": "Installed a flexible gas connector and exhaust vent duct for the dryer.",
+    "photos": [
+      "/images/jobs/dbf4369d-0.jpg"
+    ]
+  },
+  {
+    "id": "18a483d1ca49c5bb2a9d",
+    "date": "2026-08-24",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Chino",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer stopped working again after a belt replacement, with knocking noise from the side during operation.",
+    "finding": "Found a malfunctioning water-level pressure sensor on the main control board, worn suspension rods causing the tub to shake during spin, and a worn, noisy transmission.",
+    "work": "We recommended replacing the main control board, the suspension rod assembly, and the transmission.",
+    "photos": [
+      "/images/jobs/18a483d1-0.jpg"
+    ]
+  },
+  {
+    "id": "a16239ec5fdc68d86a4e",
+    "date": "2026-08-16",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "WTW4800XQ1",
+    "equipment": "Top-Load Washer",
+    "city": "Canyon Country",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer stopped working and water gushed out from the bottom while filling.",
+    "finding": "The cause of the leak was not identified during the visit.",
+    "work": "We recommended further inspection to find the source of the leak before any repair is performed.",
+    "photos": [
+      "/images/jobs/a16239ec-0.jpg"
+    ]
+  },
+  {
+    "id": "55b2f97531968e9ff0d3",
+    "date": "2026-08-11",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Rosemead",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Customer requested service for the washer.",
+    "finding": "Found debris in the water inlet screen and a worn drive belt and pulley.",
+    "work": "We recommended cleaning the inlet screen and replacing the worn drive belt and pulley.",
+    "photos": [
+      "/images/jobs/55b2f975-0.jpg"
+    ]
+  },
+  {
+    "id": "86f9f0fed011a56947fb",
+    "date": "2026-08-11",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "253123411",
+    "equipment": "Top-Load Washer",
+    "city": "San Bernardino",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "The washer was not running its cycle.",
+    "finding": "The drain pump had been replaced with a non-original unit, and the control board had failed.",
+    "work": "We recommended replacing the control board.",
+    "photos": [
+      "/images/jobs/86f9f0fe-0.jpg"
+    ]
+  },
+  {
+    "id": "a4b6d997032056187cee",
+    "date": "2026-08-06",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Riverside",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer was not working and making noise.",
+    "finding": "Technician opened the dryer and inspected the internal components, including the blower housing and heating assembly.",
+    "work": "We opened the dryer and examined the internal parts to locate the cause of the noise.",
+    "photos": [
+      "/images/jobs/a4b6d997-0.jpg"
+    ]
+  },
+  {
+    "id": "a27278c689ec7dac68f4",
+    "date": "2026-08-04",
+    "published": "2026-12-12",
+    "brand": "Amana",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Pomona",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Customer reported excess soap suds coming from the washer.",
+    "finding": "Found the soap dispenser hose needed to be replaced.",
+    "work": "We recommended replacing the soap dispenser hose, with the part to be installed onsite.",
+    "photos": [
+      "/images/jobs/a27278c6-0.jpg"
+    ]
+  },
+  {
+    "id": "fddd6f2bcfc85fbb27e7",
+    "date": "2026-07-26",
+    "published": "2026-12-12",
+    "brand": "Amana",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Gardena",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The washer was not operating correctly.",
+    "finding": "The technician found the drain pump and control board had failed.",
+    "work": "Replaced the washer pump and control board with new parts.",
+    "photos": [
+      "/images/jobs/fddd6f2b-0.jpg"
+    ]
+  },
+  {
+    "id": "19dfa2cd5e27acf516b1",
+    "date": "2026-07-23",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GTDP200GF3WS",
+    "equipment": "Electric Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Drum not turning.",
+    "finding": "Dryer was not turning due to an internal fault in the drum drive system.",
+    "work": "Repaired the drum drive system to restore normal turning.",
+    "photos": [
+      "/images/jobs/19dfa2cd-0.jpg"
+    ]
+  },
+  {
+    "id": "1b1661eda2e60dc7e567",
+    "date": "2026-07-23",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Duarte",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Washer was leaking water.",
+    "finding": "Found a broken counterweight/suspension component on the tub assembly.",
+    "work": "Ordered the replacement part to repair the washer.",
+    "photos": [
+      "/images/jobs/1b1661ed-0.jpg"
+    ]
+  },
+  {
+    "id": "a295ca108327b0a0bac8",
+    "date": "2026-07-20",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Azusa",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not working.",
+    "finding": "Technician found a fault that displayed a Cb error code on the control panel.",
+    "work": "Replaced a washer part and tested the unit, confirming the display showed normal operation.",
+    "photos": [
+      "/images/jobs/a295ca10-0.jpg"
+    ]
+  },
+  {
+    "id": "0fdd754d4774cadbcd52",
+    "date": "2026-07-17",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "La Puente",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was making noise during operation.",
+    "finding": "Found a worn motor coupling and damaged drive components causing the noise.",
+    "work": "Replaced the motor coupling and related parts.",
+    "photos": [
+      "/images/jobs/0fdd754d-0.jpg"
+    ]
+  },
+  {
+    "id": "d51c487e82ca2a6932d0",
+    "date": "2026-07-17",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Diamond Bar",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was leaking water.",
+    "finding": "Found a hole worn through the drain hose fitting.",
+    "work": "Replaced the drain hose.",
+    "photos": [
+      "/images/jobs/d51c487e-0.jpg"
+    ]
+  },
+  {
+    "id": "58bb65617d7a07d2d6c2",
+    "date": "2026-07-16",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "LSQ9549LG2",
+    "equipment": "Top-Load Washer",
+    "city": "El Monte",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not operating correctly.",
+    "finding": "Found worn internal transmission components with rust and wear visible inside the drive mechanism.",
+    "work": "Repaired the washer drive assembly.",
+    "photos": [
+      "/images/jobs/58bb6561-0.jpg"
+    ]
+  },
+  {
+    "id": "3e5fa4ba8b8dbb528fde",
+    "date": "2026-07-15",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Long Beach",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer not heating.",
+    "finding": "Measured temperature inside the drum to confirm the heat source was not working properly.",
+    "work": "Disassembled the dryer drum and serviced the unit to restore heating function.",
+    "photos": [
+      "/images/jobs/3e5fa4ba-0.jpg"
+    ]
+  },
+  {
+    "id": "fa3613b5e1ccd48eed64",
+    "date": "2026-07-11",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "LG8800PQ0",
+    "equipment": "Gas Dryer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer not working.",
+    "finding": "Heavy lint buildup clogging the blower housing, exhaust vent, and surrounding components.",
+    "work": "Disassembled the dryer and cleaned out the lint from the blower wheel, vent duct, and motor area.",
+    "photos": [
+      "/images/jobs/fa3613b5-0.jpg"
+    ]
+  },
+  {
+    "id": "20565955cb40e97d134e",
+    "date": "2026-07-08",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "La Mirada",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer not drying clothes.",
+    "finding": "Heavy lint buildup on the heating element and surrounding components restricting airflow.",
+    "work": "Disassembled the dryer and cleaned the lint buildup from the heating element and drum area.",
+    "photos": [
+      "/images/jobs/20565955-0.jpg"
+    ]
+  },
+  {
+    "id": "bd27292ee4f85d631b77",
+    "date": "2026-07-08",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "110.72032511",
+    "equipment": "Electric Dryer",
+    "city": "Pico Rivera",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not producing heat.",
+    "finding": "The heating element had failed.",
+    "work": "Replaced the heating element.",
+    "photos": [
+      "/images/jobs/bd27292e-0.jpg"
+    ]
+  },
+  {
+    "id": "052bbf7c8986ef1e5370",
+    "date": "2026-07-06",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Monrovia",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not operating correctly.",
+    "finding": "The main control board had failed.",
+    "work": "Replaced the main control board.",
+    "photos": [
+      "/images/jobs/052bbf7c-0.jpg"
+    ]
+  },
+  {
+    "id": "96f75f265eafe9e91c93",
+    "date": "2026-07-03",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "LSQ8243HQ0",
+    "equipment": "Top-Load Washer",
+    "city": "Santa Fe Springs",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not spinning.",
+    "finding": "The washer required a replacement part to restore spin function.",
+    "work": "Ordered and installed a replacement part to restore spinning operation.",
+    "photos": [
+      "/images/jobs/96f75f26-0.jpg"
+    ]
+  },
+  {
+    "id": "c74ef5f42eee1a890630",
+    "date": "2026-07-03",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "La Habra",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not producing heat during drying cycles.",
+    "finding": "Technician found the gas igniter was not functioning properly, preventing the burner from lighting.",
+    "work": "Replaced the faulty gas igniter and tested the unit, confirming proper ignition and heat output.",
+    "photos": [
+      "/images/jobs/c74ef5f4-0.jpg"
+    ]
+  },
+  {
+    "id": "608aea2ba621fc35a6a5",
+    "date": "2026-07-02",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": null,
+    "equipment": "Washer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer not working.",
+    "finding": "The drain pump was failed.",
+    "work": "Replaced the drain pump.",
+    "photos": [
+      "/images/jobs/608aea2b-0.jpg"
+    ]
+  },
+  {
+    "id": "ba81d30c031f9220321b",
+    "date": "2026-07-02",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Rosemead",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer not working.",
+    "finding": "Burned wiring and connector found near the heating element area, and the control board was faulty.",
+    "work": "Ordered and replaced the interface control board.",
+    "photos": [
+      "/images/jobs/ba81d30c-0.jpg"
+    ]
+  },
+  {
+    "id": "973cdffb5f1803c06644",
+    "date": "2026-06-30",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "West Covina",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Washer displayed an iE error code and was not filling with water.",
+    "finding": "Diagnosis pointed to a main control board issue preventing water fill.",
+    "work": "A replacement main control board was ordered for installation.",
+    "photos": [
+      "/images/jobs/973cdffb-0.jpg"
+    ]
+  },
+  {
+    "id": "f2924a68d472ea32a912",
+    "date": "2026-06-29",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "WTW4950DW0",
+    "equipment": "Top-Load Washer",
+    "city": "El Monte",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer not cleaning the clothes.",
+    "finding": "Found corrosion and buildup on the agitator drive hub and splines.",
+    "work": "We recommended replacing the corroded agitator drive components.",
+    "photos": [
+      "/images/jobs/f2924a68-0.jpg"
+    ]
+  },
+  {
+    "id": "50aa468020ff5f41af9a",
+    "date": "2026-06-27",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "WA50R5200AW/US",
+    "equipment": "Top-Load Washer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer was vibrating during use.",
+    "finding": "Technician suspected a worn rod component was causing the vibration.",
+    "work": "We recommended replacing the suspect rod component.",
+    "photos": [
+      "/images/jobs/50aa4680-0.jpg"
+    ]
+  },
+  {
+    "id": "1df4e26f2c8bd0785d0a",
+    "date": "2026-06-23",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "110.45081 404",
+    "equipment": "Gas Dryer",
+    "city": "Hacienda Heights",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer wasn't drying clothes fully.",
+    "finding": "Technician checked the dryer's heat output and airflow to identify the cause of insufficient drying.",
+    "work": "We inspected and tested the dryer's heating and venting components.",
+    "photos": [
+      "/images/jobs/1df4e26f-0.jpg"
+    ]
+  },
+  {
+    "id": "4b1b7c3e0fd1b54ce470",
+    "date": "2026-06-23",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GTD42GASJ3WW",
+    "equipment": "Gas Dryer",
+    "city": "Pico Rivera",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer making noise.",
+    "finding": "Technician inspected the dryer interior and drum support area during teardown.",
+    "work": "We inspected the dryer and performed service on the internal components.",
+    "photos": [
+      "/images/jobs/4b1b7c3e-0.jpg"
+    ]
+  },
+  {
+    "id": "c412655b800d8791a7a1",
+    "date": "2026-06-19",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MVW7230HW0",
+    "equipment": "Top-Load Washer",
+    "city": "Hacienda Heights",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not working.",
+    "finding": "The door latch assembly was broken and needed to be replaced.",
+    "work": "Replaced the door latch assembly on the washer.",
+    "photos": [
+      "/images/jobs/c412655b-0.jpg"
+    ]
+  },
+  {
+    "id": "fbb11405655e6298e5df",
+    "date": "2026-06-19",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Altadena",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not working.",
+    "finding": "Internal wiring connector at the motor stator needed replacement parts.",
+    "work": "Replaced the small wiring connector parts at the motor stator and tested the unit through a cycle to confirm it completed normally.",
+    "photos": [
+      "/images/jobs/fbb11405-0.jpg"
+    ]
+  },
+  {
+    "id": "2f5de372e5f2eed89df4",
+    "date": "2026-06-16",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported excessive noise and the washer was not operating properly.",
+    "finding": "Found a failed drain pump and excessive drum play caused by failed tub bearings, which had damaged the outer tub assembly.",
+    "work": "Replaced the drain pump and replaced the outer tub assembly.",
+    "photos": [
+      "/images/jobs/2f5de372-0.jpg"
+    ]
+  },
+  {
+    "id": "402c40b242772fd6345c",
+    "date": "2026-06-16",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Norwalk",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Customer reported mold growing inside the washer.",
+    "finding": "Mold and buildup found on the door gasket and inside the drum.",
+    "work": "A replacement door gasket was ordered to address the moldy seal.",
+    "photos": [
+      "/images/jobs/402c40b2-0.jpg"
+    ]
+  },
+  {
+    "id": "a6641a4d59ec238bcd14",
+    "date": "2026-06-14",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Stacked Washer Dryer",
+    "city": "La Puente",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not draining.",
+    "finding": "Found rust and buildup around the washer drum boot and drain area.",
+    "work": "Cleaned the rusted and clogged drain area around the drum boot to restore drainage.",
+    "photos": [
+      "/images/jobs/a6641a4d-0.jpg"
+    ]
+  },
+  {
+    "id": "7539be2617df7e2034ec",
+    "date": "2026-06-13",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer not draining.",
+    "finding": "Water and laundry remained in the drum after the cycle, confirming a drain issue.",
+    "work": "Job scheduled to diagnose and repair the drain problem.",
+    "photos": [
+      "/images/jobs/7539be26-0.jpg"
+    ]
+  },
+  {
+    "id": "8b23765c28a36b552efc",
+    "date": "2026-06-13",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": "MDG9520BWW",
+    "equipment": "Gas Dryer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Customer reported the dryer was not working.",
+    "finding": "Testing showed the gas valve coil circuit was open, preventing the burner from igniting.",
+    "work": "Ordered a replacement gas valve coil kit for installation.",
+    "photos": [
+      "/images/jobs/8b23765c-0.jpg"
+    ]
+  },
+  {
+    "id": "cf61149d33dda46f220d",
+    "date": "2026-06-11",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Washer",
+    "city": "West Covina",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not operating properly.",
+    "finding": "The control board was found to be faulty.",
+    "work": "Replaced the control board.",
+    "photos": [
+      "/images/jobs/cf61149d-0.jpg"
+    ]
+  },
+  {
+    "id": "e80780db3c90f2d8738d",
+    "date": "2026-06-10",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Washer Dryer Combo",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "The dryer was not operating correctly.",
+    "finding": "Testing with a multimeter showed a fault on the main control board.",
+    "work": "We recommended replacing the main circuit board.",
+    "photos": [
+      "/images/jobs/e80780db-0.jpg"
+    ]
+  },
+  {
+    "id": "9cadac4c7127b5b62353",
+    "date": "2026-06-09",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Arcadia",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was making noise.",
+    "finding": "Technician found worn drum support rollers and related drum parts needing replacement.",
+    "work": "Disassembled the dryer and replaced the drum rollers and related hardware.",
+    "photos": [
+      "/images/jobs/9cadac4c-0.jpg"
+    ]
+  },
+  {
+    "id": "dda513ab2664a257dfb5",
+    "date": "2026-06-09",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Dryer",
+    "city": "Baldwin Park",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was noisy during operation.",
+    "finding": "The idler pulley’s rubber tire was cracked and worn through.",
+    "work": "Replaced the worn idler pulley with a new one.",
+    "photos": [
+      "/images/jobs/dda513ab-0.jpg"
+    ]
+  },
+  {
+    "id": "4b0e2effca420d35e9cb",
+    "date": "2026-06-08",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "La Puente",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "No specific symptom was described for this washer.",
+    "finding": "The water level pressure switch was found to be faulty.",
+    "work": "We recommended replacing the washer's water level pressure switch.",
+    "photos": [
+      "/images/jobs/4b0e2eff-0.jpg"
+    ]
+  },
+  {
+    "id": "cfb5f171460991c6c572",
+    "date": "2026-06-05",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "San Pedro",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer went completely dead overnight with no display and no drum light, while the washer on the same outlet kept working.",
+    "finding": "Found burnt, corroded components on the control board near the heater circuit.",
+    "work": "Inspected the control board and identified the damaged board components causing the no-power condition.",
+    "photos": [
+      "/images/jobs/cfb5f171-0.jpg"
+    ]
+  },
+  {
+    "id": "5f121395e9bfb19688de",
+    "date": "2026-06-01",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Stacked Washer Dryer",
+    "city": "Irvine",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported black marks appearing on laundry from a 10-year-old washer.",
+    "finding": "Marks were traced to a worn component inside the washer drum area.",
+    "work": "Repaired the washer to stop the black marks from transferring onto laundry.",
+    "photos": [
+      "/images/jobs/5f121395-0.jpg"
+    ]
+  },
+  {
+    "id": "1723439f8582d698fa52",
+    "date": "2026-05-28",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Azusa",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer was not operating correctly.",
+    "finding": "Internal contactors and timer mechanism were exposed for inspection.",
+    "work": "We opened the control panel to inspect the wiring, contactors, and timer.",
+    "photos": [
+      "/images/jobs/1723439f-0.jpg"
+    ]
+  },
+  {
+    "id": "6fde529ad8f246caa51f",
+    "date": "2026-05-28",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Montebello",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer stopped working.",
+    "finding": "The vibration sensor, control board, and water valve were found to need replacement.",
+    "work": "Replaced the vibration sensor, control board, and water valve.",
+    "photos": [
+      "/images/jobs/6fde529a-0.jpg"
+    ]
+  },
+  {
+    "id": "da598996efee98dc753f",
+    "date": "2026-05-27",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Hacienda Heights",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer was not operating correctly.",
+    "finding": "Testing with a meter showed abnormal voltage readings at a component connector, indicating a faulty part.",
+    "work": "We diagnosed the issue through electrical testing of the component.",
+    "photos": [
+      "/images/jobs/da598996-0.jpg"
+    ]
+  },
+  {
+    "id": "3c4a88d615cf932a488c",
+    "date": "2026-05-26",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Rolling Hills",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Washer was not washing.",
+    "finding": "The washer was not agitating; the timer needed replacement.",
+    "work": "We recommended replacing the timer. The part was on order.",
+    "photos": [
+      "/images/jobs/3c4a88d6-0.jpg"
+    ]
+  },
+  {
+    "id": "4e3c13c50f420d937fd6",
+    "date": "2026-05-26",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer powers on but the drum does not spin.",
+    "finding": "Power was reaching the unit but the drum would not turn.",
+    "work": "We diagnosed the no-spin condition on the dryer.",
+    "photos": [
+      "/images/jobs/4e3c13c5-0.jpg"
+    ]
+  },
+  {
+    "id": "14f9d0c4e04d82a7147f",
+    "date": "2026-05-23",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Torrance",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not operating correctly.",
+    "finding": "Found a corroded, worn motor and a damaged lid latch assembly.",
+    "work": "Replaced the worn motor and the lid latch assembly.",
+    "photos": [
+      "/images/jobs/14f9d0c4-0.jpg"
+    ]
+  },
+  {
+    "id": "65d709b483f4df9f3a02",
+    "date": "2026-05-21",
+    "published": "2026-12-12",
+    "brand": "Speed Queen",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Gardena",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating properly and took too long to dry clothes.",
+    "finding": "Gas coils and vent pipe were worn and restricting proper heating performance.",
+    "work": "Replaced the gas coils and the vent pipe.",
+    "photos": [
+      "/images/jobs/65d709b4-0.jpg"
+    ]
+  },
+  {
+    "id": "742934e7e85ce5977e23",
+    "date": "2026-05-19",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Santa Ana",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer would not start a cycle.",
+    "finding": "The dryer was confirmed to be heating and running once started, with the control panel operating normally.",
+    "work": "Tested the unit and verified cycle start and heat output using a temperature probe.",
+    "photos": [
+      "/images/jobs/742934e7-0.jpg"
+    ]
+  },
+  {
+    "id": "590864cbe244e7d0dfd5",
+    "date": "2026-05-18",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "The timer dial was not working.",
+    "finding": "The dial mechanism was faulty and needed replacement.",
+    "work": "We recommended replacing the dial assembly; the customer declined due to cost.",
+    "photos": [
+      "/images/jobs/590864cb-0.jpg"
+    ]
+  },
+  {
+    "id": "3df8b375091dfdd26add",
+    "date": "2026-05-15",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Baldwin Park",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was brought in for repair.",
+    "finding": "Found heavy rust and corrosion buildup on the agitator shaft and surrounding components.",
+    "work": "Cleaned and repaired the affected washer parts.",
+    "photos": [
+      "/images/jobs/3df8b375-0.jpg"
+    ]
+  },
+  {
+    "id": "7c928fe27177dc34d5ff",
+    "date": "2026-05-15",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer drum was not turning.",
+    "finding": "Technician found a failed drive component inside the dryer requiring a maintenance kit.",
+    "work": "Replaced the drum drive parts using a maintenance kit and tested the unit.",
+    "photos": [
+      "/images/jobs/7c928fe2-0.jpg"
+    ]
+  },
+  {
+    "id": "e4b8c4776c3c0a7130e5",
+    "date": "2026-05-11",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "La Puente",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer would not finish its cycle.",
+    "finding": "Technician traced the issue to the motor assembly.",
+    "work": "Replaced the washer motor.",
+    "photos": [
+      "/images/jobs/e4b8c477-0.jpg"
+    ]
+  },
+  {
+    "id": "a3bd40fb198e64739f3c",
+    "date": "2026-05-09",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was making noise during operation.",
+    "finding": "Lint and debris buildup around the blower wheel and rear drum components consistent with wear.",
+    "work": "Cleaned out lint and debris from the blower housing and drum area and serviced the affected components.",
+    "photos": [
+      "/images/jobs/a3bd40fb-0.jpg"
+    ]
+  },
+  {
+    "id": "b376b4f0a428400dc8ae",
+    "date": "2026-05-09",
+    "published": "2026-12-12",
+    "brand": "Roper",
+    "model": "RGD4516PW0",
+    "equipment": "Gas Dryer",
+    "city": "Inglewood",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer makes noise during operation.",
+    "finding": "Noisy drum caused by worn drum support kit.",
+    "work": "We recommended replacing the drum support kit.",
+    "photos": [
+      "/images/jobs/b376b4f0-0.jpg"
+    ]
+  },
+  {
+    "id": "db0a07313991b874c40b",
+    "date": "2026-05-06",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Long Beach",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer was washing clothes but leaving them very soggy at the end of the cycle.",
+    "finding": "Spin was not working due to a program failure, requiring shift actuator replacement and control board reprogramming.",
+    "work": "We recommended replacing the shift actuator and reprogramming the control board.",
+    "photos": [
+      "/images/jobs/db0a0731-0.jpg"
+    ]
+  },
+  {
+    "id": "ffb7e9e868ba187b2ab6",
+    "date": "2026-05-05",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "La Mirada",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Washer was leaking water.",
+    "finding": "Found the detergent dispenser housing cracked and deteriorated, allowing water to leak out.",
+    "work": "Ordered a replacement dispenser housing and related parts to repair the leak.",
+    "photos": [
+      "/images/jobs/ffb7e9e8-0.jpg"
+    ]
+  },
+  {
+    "id": "6b8da70e6fa7861a924c",
+    "date": "2026-05-02",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Baldwin Park",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer drum got stuck and would not turn.",
+    "finding": "The drum support rollers and related drum hardware were worn, preventing the drum from turning freely.",
+    "work": "Replaced the dryer drum repair kit components to restore free drum rotation.",
+    "photos": [
+      "/images/jobs/6b8da70e-0.jpg"
+    ]
+  },
+  {
+    "id": "bb5baf1098116d86d2e9",
+    "date": "2026-04-30",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "El Monte",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating.",
+    "finding": "Heavy lint buildup around the igniter and burner assembly area.",
+    "work": "Cleaned lint buildup and serviced the burner and igniter area to restore heating function.",
+    "photos": [
+      "/images/jobs/bb5baf10-0.jpg"
+    ]
+  },
+  {
+    "id": "71855834884bb317ee70",
+    "date": "2026-04-29",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Pico Rivera",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Leaking from the soap dispenser area and through the rubber door seal.",
+    "finding": "Found buildup and residue inside the detergent dispenser housing and surrounding rubber, consistent with the reported leak.",
+    "work": "We recommended repair of the dispenser and seal area.",
+    "photos": [
+      "/images/jobs/71855834-0.jpg"
+    ]
+  },
+  {
+    "id": "aa10b100d1da59d58a38",
+    "date": "2026-04-29",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Stacked Washer Dryer",
+    "city": "Alhambra",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Commercial dryer was making a loud noise.",
+    "finding": "The blower/fan motor assembly was worn and causing the noise.",
+    "work": "Removed and replaced the blower fan motor assembly.",
+    "photos": [
+      "/images/jobs/aa10b100-0.jpg"
+    ]
+  },
+  {
+    "id": "53388dd4c5fed7113ac0",
+    "date": "2026-04-28",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "La Habra",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer wanted the old Kenmore dryer removed and a new Maytag dryer installed.",
+    "finding": "Old Kenmore gas dryer was in place and needed to be disconnected and removed to make way for the replacement unit.",
+    "work": "Uninstalled and disposed of the old Kenmore dryer, then installed the new Maytag dryer and tested operation.",
+    "photos": [
+      "/images/jobs/53388dd4-0.jpg"
+    ]
+  },
+  {
+    "id": "7a94ae0d9f16f1609788",
+    "date": "2026-04-28",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Temple City",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Dryer was not working properly.",
+    "finding": "Technician found the drive motor had failed.",
+    "work": "Ordered a replacement drive motor for installation.",
+    "photos": [
+      "/images/jobs/7a94ae0d-0.jpg"
+    ]
+  },
+  {
+    "id": "00646b4efcf33497092b",
+    "date": "2026-04-25",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "DLGX3701W",
+    "equipment": "Gas Dryer",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer makes a lot of noise during operation.",
+    "finding": "Worn drum support rollers were causing the noise.",
+    "work": "We recommended replacing the drum support kit.",
+    "photos": [
+      "/images/jobs/00646b4e-0.jpg"
+    ]
+  },
+  {
+    "id": "ba5acafe824015a9ffd0",
+    "date": "2026-04-24",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Washer",
+    "city": "La Habra",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washing machine was clogged and not draining properly.",
+    "finding": "Found the drain filter housing packed with lint, debris, and tangled fibers blocking water flow.",
+    "work": "Removed and cleared the clogged filter/drain component of accumulated debris and reinstalled it.",
+    "photos": [
+      "/images/jobs/ba5acafe-0.jpg"
+    ]
+  },
+  {
+    "id": "40322311663f76a25a65",
+    "date": "2026-04-23",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Manhattan Beach",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer was not spinning or draining properly.",
+    "finding": "Drain was working, but the door lock assembly was found to be faulty and difficult to source for this model.",
+    "work": "We recommended replacing the door lock assembly.",
+    "photos": [
+      "/images/jobs/40322311-0.jpg"
+    ]
+  },
+  {
+    "id": "e633a829f5afa00b3223",
+    "date": "2026-04-23",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not working properly.",
+    "finding": "Internal drum support rollers were worn, with scorch marks visible inside the drum area.",
+    "work": "Replaced the worn drum rollers and tested dryer temperature after reassembly.",
+    "photos": [
+      "/images/jobs/e633a829-0.jpg"
+    ]
+  },
+  {
+    "id": "42f47f87eb39679d1a72",
+    "date": "2026-04-21",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Pico Rivera",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Dryer makes noise.",
+    "finding": "Worn drive components including the idler pulley, rollers, and belt system were found during inspection.",
+    "work": "Parts were ordered to replace the idler pulley and rollers, fix the belt system, and clean the unit.",
+    "photos": [
+      "/images/jobs/42f47f87-0.jpg"
+    ]
+  },
+  {
+    "id": "70176d311c3c3dcb355f",
+    "date": "2026-04-21",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Stacked Washer Dryer",
+    "city": "Montebello",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was making noise during operation.",
+    "finding": "Worn drum support rollers at the rear of the drum.",
+    "work": "Replaced the drum roller kit and reassembled the dryer.",
+    "photos": [
+      "/images/jobs/70176d31-0.jpg"
+    ]
+  },
+  {
+    "id": "77b179b70d7318651980",
+    "date": "2026-04-21",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GUD27GSPM1DG",
+    "equipment": "Stacked Washer Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer would not spin, leaving clothes soaked after the cycle.",
+    "finding": "The drive motor and clutch assembly at the base of the tub showed heavy wear and buildup, preventing proper spin action.",
+    "work": "Replaced the worn clutch assembly on the washer drive system.",
+    "photos": [
+      "/images/jobs/77b179b7-0.jpg"
+    ]
+  },
+  {
+    "id": "4a362ca32a39e0ea9452",
+    "date": "2026-04-20",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not drying or running properly.",
+    "finding": "Worn drive belt and glide bearings, with heavy lint buildup inside the cabinet.",
+    "work": "Replaced the drive belt and glide bearings and performed a deep cleaning of the dryer interior.",
+    "photos": [
+      "/images/jobs/4a362ca3-0.jpg"
+    ]
+  },
+  {
+    "id": "0ece48a28a5f3b11a33e",
+    "date": "2026-04-17",
+    "published": "2026-12-12",
+    "brand": "Dexter",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Hollywood",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer was not operating correctly.",
+    "finding": "The variable frequency drive controlling the drum motor was displaying a fault code.",
+    "work": "We diagnosed a fault on the drive unit and inspected the motor and drive belt system.",
+    "photos": [
+      "/images/jobs/0ece48a2-0.jpg"
+    ]
+  },
+  {
+    "id": "c3ac1746753dda2da5a6",
+    "date": "2026-04-17",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "El Monte",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Newly installed washer was not operating correctly.",
+    "finding": "Shipping bolt assemblies had not been removed from the back of the washer.",
+    "work": "Removed all four shipping bolts and brackets from the rear panel to free the drum for normal operation.",
+    "photos": [
+      "/images/jobs/c3ac1746-0.jpg"
+    ]
+  },
+  {
+    "id": "fd1d2e322735cdfad8af",
+    "date": "2026-04-16",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Temple City",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not drying properly.",
+    "finding": "Found heavy lint buildup clogging the exhaust duct and blower housing.",
+    "work": "Removed and cleaned the lint-clogged duct and blower housing.",
+    "photos": [
+      "/images/jobs/fd1d2e32-0.jpg"
+    ]
+  },
+  {
+    "id": "1f60b0a4089fe48942f8",
+    "date": "2026-04-15",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Pico Rivera",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not washing clothes properly and was making noise during operation.",
+    "finding": "Technician found the washplate assembly worn and damaged, affecting normal wash action.",
+    "work": "Ordered and replaced the washplate on the washer.",
+    "photos": [
+      "/images/jobs/1f60b0a4-0.jpg"
+    ]
+  },
+  {
+    "id": "6956f7733a47145ed5ec",
+    "date": "2026-04-14",
+    "published": "2026-12-12",
+    "brand": "Speed Queen",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer would not spin.",
+    "finding": "The drive belt had failed and needed replacement.",
+    "work": "Replaced the washer drive belt.",
+    "photos": [
+      "/images/jobs/6956f773-0.jpg"
+    ]
+  },
+  {
+    "id": "0a8353dca8ca7b60b94b",
+    "date": "2026-04-13",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "LSP9355BW0",
+    "equipment": "Top-Load Washer",
+    "city": "Los Angeles",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported a problem with the washer's operation.",
+    "finding": "Found a cracked suspension/support component on the washer's base assembly, built up with debris and grime.",
+    "work": "Replaced the broken suspension part on the washer base assembly.",
+    "photos": [
+      "/images/jobs/0a8353dc-0.jpg"
+    ]
+  },
+  {
+    "id": "3e578c2a02d8b2a84053",
+    "date": "2026-04-13",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": "WTW5000DW2",
+    "equipment": "Top-Load Washer",
+    "city": "Covina",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was off-balance and banging during cycles.",
+    "finding": "The suspension rods supporting the tub were worn out, allowing the tub to bang during operation.",
+    "work": "Replaced the suspension rod and spring assemblies on the washer.",
+    "photos": [
+      "/images/jobs/3e578c2a-0.jpg"
+    ]
+  },
+  {
+    "id": "821c6f0dbcba64a531ac",
+    "date": "2026-04-11",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "El Monte",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not completing cycles normally.",
+    "finding": "The door lid lock/latch assembly had failed.",
+    "work": "Replaced the door lock latch switch assembly.",
+    "photos": [
+      "/images/jobs/821c6f0d-0.jpg"
+    ]
+  },
+  {
+    "id": "f08a62835f7592d054b7",
+    "date": "2026-04-11",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating.",
+    "finding": "Temperature readings taken at the drum and exhaust vent showed the unit was producing heat during testing.",
+    "work": "Repairs were completed to restore proper heating function.",
+    "photos": [
+      "/images/jobs/f08a6283-0.jpg"
+    ]
+  },
+  {
+    "id": "bc05ed91013523895fbf",
+    "date": "2026-04-10",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Washer",
+    "city": "Hacienda Heights",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The washer was not balancing correctly during cycles.",
+    "finding": "Testing identified a faulty capacitor component in the washer.",
+    "work": "We replaced the capacitor and completed the balance repair.",
+    "photos": [
+      "/images/jobs/bc05ed91-0.jpg"
+    ]
+  },
+  {
+    "id": "8cb9a8737ed1a930639c",
+    "date": "2026-04-09",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Pico Rivera",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer did not turn on.",
+    "finding": "A switch-type component with wiring had failed.",
+    "work": "Replaced the faulty switch component and confirmed the dryer powered on and heated.",
+    "photos": [
+      "/images/jobs/8cb9a873-0.jpg"
+    ]
+  },
+  {
+    "id": "c87df2e3dcbb3f2aa735",
+    "date": "2026-04-09",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer stopped working.",
+    "finding": "The drain pump had failed.",
+    "work": "Replaced the drain pump with a new unit.",
+    "photos": [
+      "/images/jobs/c87df2e3-0.jpg"
+    ]
+  },
+  {
+    "id": "d9badd9acb85e7e7b818",
+    "date": "2026-04-09",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "West Covina",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not turning on.",
+    "finding": "Internal components were disassembled for inspection and a replacement part was sourced.",
+    "work": "Repairs were completed on the dryer, including replacing the needed part.",
+    "photos": [
+      "/images/jobs/d9badd9a-0.jpg"
+    ]
+  },
+  {
+    "id": "0831dc79f60e1665c0af",
+    "date": "2026-04-07",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Stacked Washer Dryer",
+    "city": "Long Beach",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The washer was not draining.",
+    "finding": "The drain pump had failed.",
+    "work": "Replaced the drain pump.",
+    "photos": [
+      "/images/jobs/0831dc79-0.jpg"
+    ]
+  },
+  {
+    "id": "6da51b80270a7b94526d",
+    "date": "2026-04-06",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Norwalk",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating properly.",
+    "finding": "A component behind the rear panel had failed, and temperature readings inside the drum confirmed the heating problem.",
+    "work": "Replaced the faulty part behind the rear panel and tested drum temperature to confirm proper heating.",
+    "photos": [
+      "/images/jobs/6da51b80-0.jpg"
+    ]
+  },
+  {
+    "id": "2feade361bbd00a903b9",
+    "date": "2026-04-03",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "West Covina",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not filling or operating correctly.",
+    "finding": "Technician found a fault in the water inlet valve system.",
+    "work": "Repaired the water inlet valve system to restore normal fill operation.",
+    "photos": [
+      "/images/jobs/2feade36-0.jpg"
+    ]
+  },
+  {
+    "id": "1869b421c01bab507f4c",
+    "date": "2026-04-02",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GTD65GBSRWS",
+    "equipment": "Gas Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Glass on the dryer door was broken.",
+    "finding": "The door glass was shattered and needed a replacement door assembly.",
+    "work": "Ordered a replacement dryer door assembly and installed it once received.",
+    "photos": [
+      "/images/jobs/1869b421-0.jpg"
+    ]
+  },
+  {
+    "id": "bdd647752102a7826104",
+    "date": "2026-04-01",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "El Monte",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported mold buildup in the washer.",
+    "finding": "Mold had developed inside the washer and needed removal, requiring replacement parts.",
+    "work": "Removed mold-affected components and installed replacement parts.",
+    "photos": [
+      "/images/jobs/bdd64775-0.jpg"
+    ]
+  },
+  {
+    "id": "3b710ab2006c52f2a4b1",
+    "date": "2026-03-27",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "West Covina",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not operating correctly.",
+    "finding": "Technician found a worn door boot seal and a circuit board issue requiring disassembly to access.",
+    "work": "Removed the front panel and door boot, replaced the affected components, and reassembled the washer.",
+    "photos": [
+      "/images/jobs/3b710ab2-0.jpg"
+    ]
+  },
+  {
+    "id": "311ecb095f0be65bd441",
+    "date": "2026-03-26",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Carson",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The dryer door would not close.",
+    "finding": "The door lock was stuck.",
+    "work": "Replaced the door lock.",
+    "photos": [
+      "/images/jobs/311ecb09-0.jpg"
+    ]
+  },
+  {
+    "id": "501c5efb45d1920d26ee",
+    "date": "2026-03-26",
+    "published": "2026-12-12",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "South Pasadena",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Dryer does not start a cycle.",
+    "finding": "An older dryer that needed replacement parts to get it starting again.",
+    "work": "Parts were ordered to repair the dryer.",
+    "photos": [
+      "/images/jobs/501c5efb-0.jpg"
+    ]
+  },
+  {
+    "id": "dde82926c80e150aeb85",
+    "date": "2026-03-23",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "West Covina",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was making noise during operation.",
+    "finding": "Technician found worn components after opening the dryer front and drum area, requiring replacement parts.",
+    "work": "Ordered parts, waited for them to arrive, then completed the repair.",
+    "photos": [
+      "/images/jobs/dde82926-0.jpg"
+    ]
+  },
+  {
+    "id": "c207ac695c4bce7596e3",
+    "date": "2026-03-19",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "WA52A5500AV",
+    "equipment": "Top-Load Washer",
+    "city": "El Monte",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported the washer door would not lock during cycles.",
+    "finding": "Technician found the door lock switch had failed.",
+    "work": "Replaced the washer door lock switch.",
+    "photos": [
+      "/images/jobs/c207ac69-0.jpg"
+    ]
+  },
+  {
+    "id": "d5a679e6b4653abf36be",
+    "date": "2026-03-14",
+    "published": "2026-12-12",
+    "brand": "Frigidaire",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "La Puente",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not operating correctly.",
+    "finding": "The drive motor was heavily corroded and rusted around its wiring connector.",
+    "work": "Replaced the corroded drive motor.",
+    "photos": [
+      "/images/jobs/d5a679e6-0.jpg"
+    ]
+  },
+  {
+    "id": "d39f013ba3e345c313dc",
+    "date": "2026-03-13",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Long Beach",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating.",
+    "finding": "Found a faulty heating component in the gas burner assembly.",
+    "work": "Repaired the heating system components on the gas dryer.",
+    "photos": [
+      "/images/jobs/d39f013b-0.jpg"
+    ]
+  },
+  {
+    "id": "12158e30ba06445449c5",
+    "date": "2026-03-12",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": "WA52A5500AV",
+    "equipment": "Top-Load Washer",
+    "city": "El Monte",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported the washer would not start or complete a wash cycle.",
+    "finding": "Technician found a faulty door lock switch preventing the washer from operating.",
+    "work": "Replaced the door lock switch and tested the washer for proper operation.",
+    "photos": [
+      "/images/jobs/12158e30-0.jpg"
+    ]
+  },
+  {
+    "id": "433e198e6f2bffed4b20",
+    "date": "2026-03-09",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Baldwin Park",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not operating correctly.",
+    "finding": "Suspension rod dampers were worn and needed replacement.",
+    "work": "Replaced the suspension rod assemblies on the washer tub.",
+    "photos": [
+      "/images/jobs/433e198e-0.jpg"
+    ]
+  },
+  {
+    "id": "4a9844cfcaeca111a9c4",
+    "date": "2026-03-07",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "West Covina",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was making noise during operation.",
+    "finding": "Technician found the issue during inspection of the drum and blower assembly after opening the back panel.",
+    "work": "Completed repairs to resolve the noise and tested dryer operation and heat output.",
+    "photos": [
+      "/images/jobs/4a9844cf-0.jpg"
+    ]
+  },
+  {
+    "id": "6ebab9ef1350158c7b06",
+    "date": "2026-03-04",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": "GUD27ESSM1WW",
+    "equipment": "Stacked Washer Dryer",
+    "city": "Baldwin Park",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not draining.",
+    "finding": "Technician found items and debris lodged in the drain system after opening the washer cabinet.",
+    "work": "Cleared the obstruction from the drain path and cleaned out debris found inside the washer housing.",
+    "photos": [
+      "/images/jobs/6ebab9ef-0.jpg"
+    ]
+  },
+  {
+    "id": "21f45536b2c7e4529b06",
+    "date": "2026-03-03",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "West Covina",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Sensor not working.",
+    "finding": "A sensor component had failed and needed replacement.",
+    "work": "Ordered the replacement part, waited for it to arrive, then installed it and completed the repair.",
+    "photos": [
+      "/images/jobs/21f45536-0.jpg"
+    ]
+  },
+  {
+    "id": "dbaee49d19ef8fd7af81",
+    "date": "2026-03-03",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating up.",
+    "finding": "A failed part was identified as the cause of the no-heat issue.",
+    "work": "Ordered the replacement part and installed it to restore heating function.",
+    "photos": [
+      "/images/jobs/dbaee49d-0.jpg"
+    ]
+  },
+  {
+    "id": "fa0113a32001d0544b6b",
+    "date": "2026-02-28",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": "WM3370HVA/00",
+    "equipment": "Front-Load Washer",
+    "city": "La Puente",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer was not draining water.",
+    "finding": "Drain component was found faulty, requiring a replacement part.",
+    "work": "Replaced the faulty drain part and confirmed the washer drained properly afterward.",
+    "photos": [
+      "/images/jobs/fa0113a3-0.jpg"
+    ]
+  },
+  {
+    "id": "67f29fb2f082607cc4ae",
+    "date": "2026-02-27",
+    "published": "2026-12-12",
+    "brand": "Samsung",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "La Puente",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The washer was leaking and not washing properly.",
+    "finding": "The technician identified worn door boot and shock parts needing replacement to stop the leak and restore proper washing.",
+    "work": "Replaced the door boot seal with spring clamp and shock absorbers.",
+    "photos": [
+      "/images/jobs/67f29fb2-0.jpg"
+    ]
+  },
+  {
+    "id": "ed4a93818445a85215a7",
+    "date": "2026-02-27",
+    "published": "2026-12-12",
+    "brand": "Kenmore",
+    "model": "110.79522800",
+    "equipment": "Electric Dryer",
+    "city": "Norwalk",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not operating properly.",
+    "finding": "Found the drive belt worn and frayed, with motor and idler pulley assembly also showing heavy lint buildup.",
+    "work": "Replaced the worn drive belt and cleaned out accumulated lint from the motor and idler pulley area.",
+    "photos": [
+      "/images/jobs/ed4a9381-0.jpg"
+    ]
+  },
+  {
+    "id": "24cbd8464eca37ca9ab3",
+    "date": "2026-02-26",
+    "published": "2026-12-12",
+    "brand": "Whirlpool",
+    "model": null,
+    "equipment": "Electric Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer was not heating up.",
+    "finding": "The heating element assembly had failed.",
+    "work": "Replaced the heating element and reassembled the dryer.",
+    "photos": [
+      "/images/jobs/24cbd846-0.jpg"
+    ]
+  },
+  {
+    "id": "7d76020055de67fef66d",
+    "date": "2026-02-26",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Covina",
+    "state": "CA",
+    "outcome": "part-ordered",
+    "symptom": "Dryer makes noise.",
+    "finding": "Worn drum support rollers were found inside the dryer.",
+    "work": "A drum roller repair kit was ordered to replace the worn rollers.",
+    "photos": [
+      "/images/jobs/7d760200-0.jpg"
+    ]
+  },
+  {
+    "id": "d463b60e4ebf7854273c",
+    "date": "2026-02-25",
+    "published": "2026-12-12",
+    "brand": null,
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "La Puente",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer requested service on the dryer.",
+    "finding": "Found heavy lint buildup on the motor, burner assembly, and gas valve, with corrosion on internal components.",
+    "work": "Cleaned lint and debris from the motor, burner assembly, and surrounding components, and checked heat output.",
+    "photos": [
+      "/images/jobs/d463b60e-0.jpg"
+    ]
+  },
+  {
+    "id": "3569b6d785f7d5ba5cfb",
+    "date": "2026-02-24",
+    "published": "2026-12-12",
+    "brand": "Midea",
+    "model": "MLV45N1BWW",
+    "equipment": "Top-Load Washer",
+    "city": "La Puente",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "The customer reported the washer was not working properly.",
+    "finding": "The control circuit board had failed and needed replacement.",
+    "work": "Replaced the circuit board on the washer.",
+    "photos": [
+      "/images/jobs/3569b6d7-0.jpg"
+    ]
+  },
+  {
+    "id": "77dfa15f4b623276f66e",
+    "date": "2026-02-24",
+    "published": "2026-12-12",
+    "brand": "GE",
+    "model": null,
+    "equipment": "Gas Dryer",
+    "city": "Montebello",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer would not start.",
+    "finding": "Technician found an issue requiring internal component access to restore operation.",
+    "work": "Repaired the dryer so it starts and runs normally.",
+    "photos": [
+      "/images/jobs/77dfa15f-0.jpg"
+    ]
+  },
+  {
+    "id": "4957c3003f367445879e",
+    "date": "2026-02-21",
+    "published": "2026-12-12",
+    "brand": "LG",
+    "model": null,
+    "equipment": "Front-Load Washer",
+    "city": "Avocado Heights",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer would not go into spin cycle.",
+    "finding": "The drain pump had failed.",
+    "work": "Replaced the drain pump.",
+    "photos": [
+      "/images/jobs/4957c300-0.jpg"
+    ]
+  }
+]
