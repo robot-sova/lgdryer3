@@ -8,7 +8,7 @@
     "lastmod": "2026-10-10"
   },
   "/amana-washer-repair/": {
-    "hash": "4a9d87a9d97b5dc4",
+    "hash": "a6d023cd8fcf769b",
     "lastmod": "2026-12-12"
   },
   "/areas/": {
@@ -32,11 +32,11 @@
     "lastmod": "2026-10-10"
   },
   "/areas/lg-dryer-repair-fullerton/": {
-    "hash": "c298e0fff3f5f1e3",
-    "lastmod": "2026-10-10"
+    "hash": "9c3387744d253fec",
+    "lastmod": "2026-12-12"
   },
   "/areas/lg-dryer-repair-huntington-beach/": {
-    "hash": "20367df131b3ad32",
+    "hash": "ee9ea02416af0591",
     "lastmod": "2026-12-12"
   },
   "/areas/lg-dryer-repair-long-beach/": {
@@ -56,7 +56,11 @@
     "lastmod": "2026-10-10"
   },
   "/areas/lg-dryer-repair-pasadena/": {
-    "hash": "08142272d99c5f83",
+    "hash": "f1e39b8fe82e3e23",
+    "lastmod": "2026-12-12"
+  },
+  "/areas/lg-dryer-repair-santa-monica/": {
+    "hash": "73510e50eed56eed",
     "lastmod": "2026-12-12"
   },
   "/areas/lg-dryer-repair-sherman-oaks/": {
@@ -71,21 +75,25 @@
     "hash": "a06077c08ab8ddd6",
     "lastmod": "2026-12-12"
   },
+  "/areas/lg-dryer-repair-west-hollywood/": {
+    "hash": "42d22c4f6489fcff",
+    "lastmod": "2026-12-12"
+  },
   "/areas/lg-dryer-repair-woodland-hills/": {
     "hash": "320d9e95dad4053c",
     "lastmod": "2026-10-10"
   },
   "/blomberg-dryer-repair/": {
-    "hash": "32c6b156211cb26a",
-    "lastmod": "2026-10-10"
+    "hash": "46721d76117db579",
+    "lastmod": "2026-12-12"
   },
   "/book/": {
     "hash": "940e727fad4ae9f4",
     "lastmod": "2026-10-10"
   },
   "/bosch-washer-repair/": {
-    "hash": "f10c7e99a6a8dfbb",
-    "lastmod": "2026-10-10"
+    "hash": "c7ec6b106a03ab55",
+    "lastmod": "2026-12-12"
   },
   "/brands/": {
     "hash": "a287490ca6b767b6",
@@ -127,12 +135,20 @@
     "hash": "67f35695a2f2ff4d",
     "lastmod": "2026-12-12"
   },
+  "/electrolux-dryer-repair/": {
+    "hash": "583921afe0a36dfd",
+    "lastmod": "2026-12-12"
+  },
   "/electrolux-washer-repair/": {
-    "hash": "38077e60ac1f1676",
-    "lastmod": "2026-10-10"
+    "hash": "b2658065de1d890f",
+    "lastmod": "2026-12-12"
+  },
+  "/frigidaire-dryer-repair/": {
+    "hash": "560dd83c6c108c4f",
+    "lastmod": "2026-12-12"
   },
   "/frigidaire-washer-repair/": {
-    "hash": "2b15bd7e9a59dc9f",
+    "hash": "33b8067825fb49dc",
     "lastmod": "2026-12-12"
   },
   "/ge-dryer-repair/": {
@@ -216,11 +232,11 @@
     "lastmod": "2026-10-10"
   },
   "/price-list/lg-dryer-belt-replacement-cost/": {
-    "hash": "193518a58c8439f2",
+    "hash": "74e97b9266db4cb5",
     "lastmod": "2026-12-12"
   },
   "/price-list/lg-dryer-door-lock-replacement-cost/": {
-    "hash": "c4f78a5df2127d78",
+    "hash": "1b39527d84e1970a",
     "lastmod": "2026-12-12"
   },
   "/price-list/lg-dryer-drum-bearing-replacement-cost/": {
@@ -240,11 +256,11 @@
     "lastmod": "2026-12-12"
   },
   "/price-list/lg-dryer-heating-element-replacement-cost/": {
-    "hash": "517906073b061566",
+    "hash": "7d57c5b6d9062b4f",
     "lastmod": "2026-12-12"
   },
   "/price-list/lg-dryer-idler-pulley-replacement-cost/": {
-    "hash": "c54e8904083c2c36",
+    "hash": "5b4910a1a2ae4dbe",
     "lastmod": "2026-12-12"
   },
   "/price-list/lg-dryer-igniter-replacement-cost/": {
@@ -264,7 +280,7 @@
     "lastmod": "2026-10-10"
   },
   "/price-list/lg-dryer-thermal-fuse-replacement-cost/": {
-    "hash": "8833c7421f5fec54",
+    "hash": "a8f1a7ace12085c7",
     "lastmod": "2026-12-12"
   },
   "/property-managers/": {
@@ -276,7 +292,7 @@
     "lastmod": "2026-10-10"
   },
   "/repairs/lg-dryer-belt-replacement/": {
-    "hash": "90472a008b44a193",
+    "hash": "811366fef0e0c737",
     "lastmod": "2026-12-12"
   },
   "/repairs/lg-dryer-drum-bearing-replacement/": {
@@ -296,11 +312,11 @@
     "lastmod": "2026-12-12"
   },
   "/repairs/lg-dryer-heating-element-replacement/": {
-    "hash": "b83b0b165e5f1159",
+    "hash": "20d73b7918e7fd3f",
     "lastmod": "2026-12-12"
   },
   "/repairs/lg-dryer-idler-pulley-replacement/": {
-    "hash": "d53daa67fc9ea11a",
+    "hash": "4e55fc99f3756656",
     "lastmod": "2026-12-12"
   },
   "/repairs/lg-dryer-igniter-replacement/": {
@@ -312,7 +328,7 @@
     "lastmod": "2026-12-12"
   },
   "/repairs/lg-dryer-thermal-fuse-replacement/": {
-    "hash": "177d58e1ba4a3c8c",
+    "hash": "c171f03ef8699222",
     "lastmod": "2026-12-12"
   },
   "/repairs/lg-gas-dryer-repair/": {
@@ -344,7 +360,7 @@
     "lastmod": "2026-12-12"
   },
   "/speed-queen-dryer-repair/": {
-    "hash": "b55bad3c1f1e5eba",
+    "hash": "a4b40bb3e71609bc",
     "lastmod": "2026-12-12"
   },
   "/speed-queen-washer-repair/": {
@@ -368,7 +384,7 @@
     "lastmod": "2026-12-12"
   },
   "/symptoms/lg-dryer-not-drying/": {
-    "hash": "10e4444eb012373c",
+    "hash": "d19ac79a36e9807a",
     "lastmod": "2026-12-12"
   },
   "/symptoms/lg-dryer-not-heating/": {
@@ -384,7 +400,7 @@
     "lastmod": "2026-12-12"
   },
   "/symptoms/lg-dryer-overheating/": {
-    "hash": "936483e83d43d0dd",
+    "hash": "4ca4bbc659b481cc",
     "lastmod": "2026-12-12"
   },
   "/washer-repair/los-angeles-county/": {
@@ -396,11 +412,11 @@
     "lastmod": "2026-12-12"
   },
   "/washer-repair/los-angeles-county/pasadena/": {
-    "hash": "170d08720f41a8fe",
+    "hash": "5d3897abcd0137e4",
     "lastmod": "2026-12-12"
   },
   "/washer-repair/orange-county/": {
-    "hash": "99caa78b907786f7",
+    "hash": "2cf80a5965f0a189",
     "lastmod": "2026-12-12"
   },
   "/washer-repair/riverside-county/": {
@@ -484,11 +500,11 @@
     "lastmod": "2026-10-10"
   },
   "/washer/price-list/lg-washer-control-board-replacement-cost/": {
-    "hash": "55a5a459c1717bc2",
+    "hash": "862d20a8f2add373",
     "lastmod": "2026-12-12"
   },
   "/washer/price-list/lg-washer-door-seal-replacement-cost/": {
-    "hash": "5b0eea7a07f53df8",
+    "hash": "9d01f4970f60c53a",
     "lastmod": "2026-12-12"
   },
   "/washer/price-list/lg-washer-drain-pump-replacement-cost/": {
@@ -512,11 +528,11 @@
     "lastmod": "2026-10-10"
   },
   "/washer/repairs/lg-washer-control-board-replacement/": {
-    "hash": "0f57dccb463e43e6",
+    "hash": "393535e576b1c723",
     "lastmod": "2026-12-12"
   },
   "/washer/repairs/lg-washer-door-boot-seal-replacement/": {
-    "hash": "1ee70251fa8d7af8",
+    "hash": "3e2661bf179310fa",
     "lastmod": "2026-12-12"
   },
   "/washer/repairs/lg-washer-drain-pump-replacement/": {
@@ -532,7 +548,7 @@
     "lastmod": "2026-12-12"
   },
   "/washer/repairs/lg-washer-shock-absorber-replacement/": {
-    "hash": "c8426645805f5696",
+    "hash": "663f90c7c0f5df88",
     "lastmod": "2026-12-12"
   },
   "/washer/repairs/lg-washer-water-inlet-valve-replacement/": {
@@ -556,7 +572,7 @@
     "lastmod": "2026-12-12"
   },
   "/washer/symptoms/lg-washer-not-filling/": {
-    "hash": "c0b5691f83f04103",
+    "hash": "952a4d126f5a207e",
     "lastmod": "2026-12-12"
   },
   "/washer/symptoms/lg-washer-not-spinning/": {
@@ -564,8 +580,8 @@
     "lastmod": "2026-12-12"
   },
   "/washer/symptoms/lg-washer-not-starting/": {
-    "hash": "683ca1b4d07e6846",
-    "lastmod": "2026-10-10"
+    "hash": "0e39ebb8a84a77c2",
+    "lastmod": "2026-12-12"
   },
   "/washer/symptoms/lg-washer-shaking/": {
     "hash": "eaba7cd21aa95661",
