@@ -1,5 +1,22 @@
 [
   {
+    "id": "22d675d46006de15658a",
+    "date": "2026-12-17",
+    "published": "2026-12-17",
+    "brand": "Unimac",
+    "model": "UT075NDN0RBA3W0000",
+    "equipment": "Gas Dryer",
+    "city": "Westchester",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "No specific complaint was described for this visit.",
+    "finding": "The technician found a worn resilient ring, a faulty cooldown timer and start switch, and a drum that needed realignment.",
+    "work": "We recommended replacing the resilient ring, cooldown timer, and start switch, and adjusting the drum.",
+    "photos": [
+      "/images/jobs/22d675d4-0.jpg"
+    ]
+  },
+  {
     "id": "6dc41ec1cdc750ecddd9",
     "date": "2026-12-12",
     "published": "2026-12-12",
