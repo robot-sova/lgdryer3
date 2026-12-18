@@ -1,5 +1,39 @@
 [
   {
+    "id": "e939c3a8d063418d0005",
+    "date": "2026-12-18",
+    "published": "2026-12-18",
+    "brand": "MAYTAG",
+    "model": "MVWB765FW3",
+    "equipment": "Top-Load Washer",
+    "city": "Trabuco Canyon",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer will not run; the lid locks and the center spindle turns but the drum does not, then the machine shuts off after about ten minutes.",
+    "finding": "The drive coupling/rotor and basket drive components showed wear, consistent with the spindle turning without moving the drum.",
+    "work": "We inspected the drive assembly and rotor area to confirm the cause of the drum not turning.",
+    "photos": [
+      "/images/jobs/e939c3a8-0.jpg"
+    ]
+  },
+  {
+    "id": "1a3dcb1eded6a12ea75c",
+    "date": "2026-12-17",
+    "published": "2026-12-18",
+    "brand": "UNIMAC",
+    "model": "UT075NQTB1G2W01",
+    "equipment": "Gas Dryer",
+    "city": "Fountain Valley",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer kept tripping the breaker and shutting off.",
+    "finding": "The contactor in the power box was faulty.",
+    "work": "Repaired the contactor and performed a maintenance cleaning of the power box.",
+    "photos": [
+      "/images/jobs/1a3dcb1e-0.jpg"
+    ]
+  },
+  {
     "id": "22d675d46006de15658a",
     "date": "2026-12-17",
     "published": "2026-12-17",
@@ -1268,21 +1302,6 @@
     "photos": [
       "/images/jobs/b93cd0b2-0.jpg"
     ]
-  },
-  {
-    "id": "450e7f78c468fe6e0538",
-    "date": "2026-09-19",
-    "published": "2026-12-12",
-    "brand": "GE",
-    "model": "GFW550SSN5WW",
-    "equipment": "Front-Load Washer",
-    "city": "Chino",
-    "state": "CA",
-    "outcome": "diagnosed",
-    "symptom": "Door will not open, though the washer spins normally.",
-    "finding": "The main control board and door locker are broken and need replacement.",
-    "work": "We recommended replacing the main control board and door locker.",
-    "photos": []
   },
   {
     "id": "7ab17b0929f0400c560e",
