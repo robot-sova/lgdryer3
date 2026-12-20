@@ -1,5 +1,22 @@
 [
   {
+    "id": "6ea61844f050ccd903ca",
+    "date": "2026-12-20",
+    "published": "2026-12-20",
+    "brand": "GE",
+    "model": "GUD27EESN0WW",
+    "equipment": "Stacked Washer Dryer",
+    "city": "Whittier",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer was leaking from the bottom and gave off a burning smell when it rotated.",
+    "finding": "The main control board showed visible burn damage to its components.",
+    "work": "We recommended replacing the main control board.",
+    "photos": [
+      "/images/jobs/6ea61844-0.jpg"
+    ]
+  },
+  {
     "id": "11b856dd18391d70e9ae",
     "date": "2026-12-19",
     "published": "2026-12-19",
