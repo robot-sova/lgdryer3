@@ -1,5 +1,22 @@
 [
   {
+    "id": "778b1f8d15acbf75d6b3",
+    "date": "2026-12-21",
+    "published": "2026-12-22",
+    "brand": "GE",
+    "model": "GTD42GASJ3WW",
+    "equipment": "Gas Dryer",
+    "city": "Rancho Cucamonga",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Dryer would not start spinning and the belt flipped off.",
+    "finding": "The drive belt had failed and needed replacement.",
+    "work": "Replaced the dryer drive belt.",
+    "photos": [
+      "/images/jobs/778b1f8d-0.jpg"
+    ]
+  },
+  {
     "id": "6ea61844f050ccd903ca",
     "date": "2026-12-20",
     "published": "2026-12-20",
