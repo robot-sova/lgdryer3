@@ -1,118 +1,128 @@
 ---
+// Rewritten 2026-12-24 around real jobs (owner's plan "сверху наш реальный случай"): every price on
+// this page is a paid invoice from Fixar CRM / the HCP archive, every photo is from one of our own
+// service calls (copied from src/data/site-cases.json photos into /images/price-list/roller-jobs/ so
+// the nightly site-cases refresh can't drop them). No invented percentages, part numbers or timings —
+// if a number isn't in a job record, it isn't here. New jobs: add a row to JOBS, newest first.
 import PriceLayout from '../../layouts/PriceLayout.astro';
+
+// Paid totals, roller jobs on LG dryers, 2025-12 … 2026-12. `total` = what the customer paid for the
+// visit, parts + labor. Source: Fixar repair invoices (INV-…) and hcp_archive_jobs.
+const JOBS = [
+  { when: 'December 2026', city: 'San Diego (Sunset Cliffs)', unit: 'LG dryer', work: 'Drum roller replacement', total: 329 },
+  { when: 'December 2026', city: 'La Puente', unit: 'LG dryer', work: 'All 5 rollers: the 4 drum rollers plus the belt tensioner roller', total: 321 },
+  { when: 'November 2026', city: 'Orange', unit: 'LG DLGX9001V gas', work: 'Drum rollers and maintenance, plus a new OEM thermostat ($124.30)', total: 461.3 },
+  { when: 'November 2026', city: 'Hemet', unit: 'LG DLG1102W gas', work: 'Drum rollers and maintenance', total: 337 },
+  { when: 'November 2026', city: 'Temple City', unit: 'LG dryer', work: 'Drum rollers, drum belt and a deep lint cleaning', total: 429 },
+  { when: 'February 2026', city: 'Santa Ana', unit: 'LG stacked dryer', work: 'Rollers and drum glide sleeves', total: 292 },
+  { when: 'December 2025', city: 'San Clemente', unit: 'LG dryer', work: 'Drum rollers (the parts were $28)', total: 298 },
+];
+const money = (n: number) => '$' + (Number.isInteger(n) ? n : n.toFixed(2));
+
+const PHOTOS = [
+  { src: '/images/price-list/roller-jobs/lg-dryer-new-drum-rollers-arcadia.webp', w: 720, h: 960,
+    cap: 'Arcadia: the rear drum panel of an LG dryer with the two new rollers (blue hubs) installed. The two worn ones are on the floor at top left.' },
+  { src: '/images/price-list/roller-jobs/lg-dryer-worn-drum-rollers-covina.webp', w: 721, h: 960,
+    cap: 'Covina: the two rear rollers seen through the open drum. This one was making noise; the rollers were ordered.' },
+  { src: '/images/price-list/roller-jobs/lg-dryer-drum-rollers-exposed-beverly-hills.webp', w: 720, h: 960,
+    cap: 'Beverly Hills, LG DLGX3701W: front panel off, the rear rollers sit just under the drum. $450 for the full drum support kit.' },
+];
 ---
 
 <PriceLayout
-  title="LG Dryer Drum Roller Replacement Cost | $280–350 | Same Day"
-  description="LG dryer drum roller replacement costs $280–350 in LA. Full set of 4 OEM rollers, same-day service. LA, OC, Ventura. Call (323) 990-7550."
+  title="LG Dryer Drum Roller Replacement Cost | $292–337 on Our Real Jobs"
+  description="What LG dryer drum roller replacement actually cost on our last jobs in Southern California: $292–337, more with a belt or cleaning. Real invoices and photos."
   serviceName="LG Dryer Drum Roller Replacement Cost"
   repairGuide={{label: "How we replace LG drum rollers", slug: "/repairs/lg-dryer-drum-roller-replacement/"}}
-  priceMin="280"
-  priceMax="350"
-  partCost="$40–60"
-  laborCost="$200–240"
-  includes="Full set of 4 OEM LG drum rollers, labor, idler pulley and belt inspection, 90-day warranty. $69 diagnostic fee waived with repair."
+  priceMin="290"
+  priceMax="340"
+  partCost="about $30"
+  laborCost="$260–310"
+  includes="Rollers, labor and a test run. Belt, idler pulley, thermostat or a deep cleaning are extra when they're needed. 90-day warranty."
   newDryerCost="$800–1,500"
-  savings="$500–1,100"
   otherRepairs={[
     {name: "Idler Pulley", price: "$200–260", slug: "/price-list/lg-dryer-idler-pulley-replacement-cost/"},
     {name: "Belt Replacement", price: "$260–320", slug: "/price-list/lg-dryer-belt-replacement-cost/"},
     {name: "Drum Bearing", price: "$320–400", slug: "/price-list/lg-dryer-drum-bearing-replacement-cost/"},
-    {name: "Motor Replacement", price: "$380–480", slug: "/price-list/lg-dryer-motor-replacement-cost/"},
     {name: "Full Repair Cost Guide", price: "$150–480", slug: "/price-list/lg-dryer-repair-cost/"}
   ]}
-  heroImg="/images/price-list/lg-dryer-drum-roller-replacement-cost-hero-new.webp"
-  heroAlt="LG dryer drum roller replacement cost Los Angeles"
-  heroCaption="Drum roller replacement $280–350 — fixes grinding and thumping noise"
+  heroImg="/images/price-list/roller-jobs/lg-dryer-drum-rollers-hemet.webp"
+  heroAlt="LG DLG1102W gas dryer opened up on a service call in Hemet, drum rollers visible at the top"
+  heroCaption="Hemet, November 2026: LG DLG1102W gas dryer with the front off. The two rear drum rollers are at the top of the photo. Rollers and maintenance: $337."
 >
 
 <Fragment slot="intro">
-<p>An LG dryer drum roller replacement costs $280–350 including parts and labor — the full set of four OEM rollers runs $40–60, labor $200–240. Our techs spin and inspect the drum to confirm the rollers are the real source of the noise before quoting, so you don't pay to replace good parts — call (323) 990-7550.</p>
-<p>LG dryer drum roller replacement costs <strong>$280–350 total</strong> in Los Angeles, Orange County, and Ventura County — full set of 4 OEM rollers, labor, and 90-day warranty included. The $69 diagnostic fee is waived when you approve the repair. About half our drum roller calls turn out to be simpler fixes that cost less. This page explains exactly what drives the price and what to check before calling.</p>
+<p>On our last seven LG dryer roller jobs, the customer paid <strong>$292 to $337</strong> when the rollers were the only problem. When the same visit also needed a belt, a deep lint cleaning or a thermostat, the bill went to <strong>$429–461</strong>. Below are the actual invoices and photos from those calls, so you can see what you're likely to pay before you phone us at <a href="tel:3239907550">(323) 990-7550</a>.</p>
+
+<h2>What our last LG roller jobs actually cost</h2>
+<div class="jobs-table-wrap">
+  <table class="jobs-table">
+    <thead><tr><th>When</th><th>Where</th><th>Dryer</th><th>What we did</th><th>Paid</th></tr></thead>
+    <tbody>
+      {JOBS.map((j) => (
+        <tr><td>{j.when}</td><td>{j.city}</td><td>{j.unit}</td><td>{j.work}</td><td class="paid">{money(j.total)}</td></tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="jobs-note">Totals are parts and labor for the whole visit, taken from the invoices. No names or addresses.</p>
 </Fragment>
 
-<h2>What's Included in the $280–350 Price</h2>
-<p>On most LG models the four-roller OEM set is only $40–60, so the $280–350 you pay is mostly the labor our techs put into pulling the drum completely out to reach them — adding the idler pulley while we're inside is just $15–25 more in parts, not another labor charge.</p>
-<p>We replace all four drum rollers as a complete set — not just the one that's making noise. LG dryers have four rollers supporting the drum, and they wear at similar rates. If one is squeaking, the others have the same mileage on them. Replacing only the noisy roller means the others start failing within months — a second service call that costs almost as much as the first. Replacing all four at once costs marginally more in parts but saves you that second labor charge. We explain this on-site before we start.</p>
-<p>The price also includes checking the idler pulley, motor bearings, and drive belt while we have the drum out. These components are fully exposed during roller replacement. On machines 8+ years old in Calabasas and Glendale, we frequently find the idler pulley is also starting to seize. Adding the pulley at the same visit costs $15–25 extra in parts with no additional labor. Much cheaper than a return call.</p>
+<h2>Why the price is mostly labor</h2>
+<p>The rollers themselves are cheap: on the San Clemente job the parts came to $28. What you pay for is getting to them. On an LG dryer the rear rollers sit under the back of the drum, so the front panel, the belt and the drum all come out first, then everything goes back together and gets a test run. That is the same amount of work whether one roller is bad or all four are, which is why we replace the set.</p>
+<p>The bill grows only when we find something else while the drum is out. In our jobs that was a stretched drum belt with heavy lint (Temple City, $429), a failed thermostat (Orange, $124.30 of the $461.30), and once a full drum support kit with rollers, belt and pulley ($450 in Beverly Hills). We tell you what we found and the price before we replace anything extra.</p>
 
-<h2>How Much Does It Cost to Replace Drum Rollers on an LG Dryer?</h2>
-<p><strong>$280–350 total</strong> for most LG models. Breakdown:</p>
-<p><strong>OEM drum roller set (4 rollers):</strong> $40–60. LG DLEX and DLGX front-loading models use tri-roller assemblies; older DLE series use simpler dual-roller configurations. Common part numbers: AGM75510755 (most DLGX/DLEX) and 4581EL2002H (older DLE/DLG). The DLEX3900 series and similar premium models use assemblies that run $55–75 for the set. We confirm the correct set before arrival.</p>
-<p><strong>Labor:</strong> $200–240. This covers front panel removal, belt removal, complete drum removal, roller replacement, belt re-routing with correct tension, reassembly, and a full test cycle. Roller replacement takes 60–90 minutes on most LG models. Tight laundry closet installations in Santa Monica condos or stacked configurations in Pasadena add 15–20 minutes.</p>
-<p><strong>Rollers plus idler pulley together:</strong> $300–380 total — the incremental cost of adding the pulley is minimal since we're already inside the machine.</p>
+<h2>What it looked like inside</h2>
+<div class="job-photos">
+  {PHOTOS.map((p) => (
+    <figure>
+      <img src={p.src} alt={p.cap} width={p.w} height={p.h} loading="lazy" decoding="async" />
+      <figcaption>{p.cap}</figcaption>
+    </figure>
+  ))}
+</div>
 
-<h2>Is It Worth Replacing LG Dryer Rollers?</h2>
-<p>Almost always yes. At $280–350, drum roller replacement costs less than 25% of a new comparable LG dryer ($800–1,500). For premium DLGX models that originally cost $1,200–1,800, the repair represents just 15–20% of replacement cost while keeping the unit's advanced features and sensor drying. A quality roller replacement extends dryer life by 5–8 years on a machine that's otherwise in good shape.</p>
-<p>The calculation gets harder on machines 12+ years old where we find multiple components failing alongside the rollers. If the <a href="/repairs/lg-dryer-heating-element-replacement/">heating element</a> is also marginal and the <a href="/repairs/lg-dryer-thermal-fuse-replacement/">thermal fuse</a> has already blown once, the combined repair starts approaching new dryer territory. We'll walk you through the math on-site before we start — we're not pushing a combined repair that doesn't make financial sense.</p>
-<p>For dryers under 8 years old with rollers as the primary issue — from Burbank to Moorpark to Irvine — repair is almost always the obvious choice.</p>
+<h2>How customers described it when they called</h2>
+<p>These are the complaints from the jobs above, in the customer's terms:</p>
+<ul>
+  <li><strong>Squeaking that kept getting louder.</strong> The Orange customer thought it was the belt. It was the rollers.</li>
+  <li><strong>Loud screeching, grinding and scraping as soon as the drum spun</strong>, with the drum hard to turn by hand and sometimes catching (Hemet). A roller that is worn enough lets the drum drag.</li>
+  <li><strong>Vibrating harder than usual and rattling</strong> (Temple City). Rollers and belt were both worn.</li>
+  <li><strong>Just "noise"</strong> (Beverly Hills, Covina, Arcadia). The most common way these calls start.</li>
+</ul>
+<p>Quick check you can do yourself: unplug the dryer, open the door and turn the drum slowly by hand. If it grinds, catches, or feels heavier at one point of the turn, the rollers are the likely cause. A squeal that keeps time with the drum points the same way. A squeal that keeps going when the drum is stopped is more often the idler pulley or the motor.</p>
 
-<h2>How Do I Know If My LG Dryer Rollers Are Bad?</h2>
-<p><strong>Squeaking or squealing</strong> that starts when the dryer runs and gets louder as it warms up. The sound is rhythmic — tied to drum rotation speed. You can sometimes quiet it briefly by pressing lightly on the drum through the door opening while it runs.</p>
-<p><strong>Thumping</strong> that's consistent and may settle after a few minutes. Usually means a roller has developed a flat spot from sitting idle. The flat spot causes one thump per rotation until the roller warms up. On older machines the thump never fully goes away as the flat spot deepens.</p>
-<p><strong>Drum rotation feels uneven.</strong> Open the door and spin the drum slowly by hand. Smooth with steady resistance is normal. Grinding, catching, or resistance that's heavier at specific points means roller wear.</p>
-<p><strong>Clothes bunching on one side</strong> instead of tumbling evenly — worn rollers can cause the drum to wobble slightly, disrupting the tumbling pattern.</p>
-<p>About 50% of drum roller calls we get across LA County, Orange County, and Ventura County turn out to be simpler than expected — loose connections, alignment issues, or a foreign object lodged against the drum — that resolve without parts replacement. We always diagnose before recommending parts.</p>
+<h2>Repair or replace?</h2>
+<p>At roughly $300–340, a roller job is a fraction of a new LG dryer ($800–1,500 for a comparable model). If rollers are the only problem, repairing is the better deal. The math changes when the drum is already damaged or the dryer has several other failing parts. If that's what we find, we'll say so and give you the number before any work starts.</p>
 
-<h2>LG Dryer Models We Service</h2>
-<p>We replace drum rollers on all LG dryer models — DLGX series, DLEX series, DLE, DLG, and LG Signature. Gas and electric. We carry the most common roller sets on the truck. Give us your model number when you call and we'll confirm what we'll have on arrival.</p>
+<p>Related: <a href="/repairs/lg-dryer-drum-roller-replacement/">How we replace LG drum rollers</a> · <a href="/symptoms/lg-dryer-making-noise/">LG dryer making noise</a> · <a href="/price-list/lg-dryer-idler-pulley-replacement-cost/">Idler pulley cost</a> · <a href="/price-list/lg-dryer-belt-replacement-cost/">Belt replacement cost</a></p>
 
-<h2>Los Angeles County, Orange County, Ventura County — Same Pricing</h2>
-<p>No surcharges for Orange County or Ventura County. Beverly Hills, Pasadena, Burbank, Glendale, Long Beach, Torrance, Santa Monica, Calabasas, Malibu in LA County. Irvine, Newport Beach, Laguna Beach, Mission Viejo, Yorba Linda, Laguna Niguel in Orange County. Thousand Oaks, Moorpark, Westlake Village, Camarillo, Simi Valley, Newbury Park in Ventura County.</p>
-<p>Monday through Saturday 8am–8pm. Same-day service, most areas 2–4 hours from your call.</p>
-<p>Related: <a href="/repairs/lg-dryer-drum-roller-replacement/">Full Drum Roller Replacement Guide</a> · <a href="/price-list/lg-dryer-idler-pulley-replacement-cost/">Idler Pulley Cost</a> · <a href="/price-list/lg-dryer-belt-replacement-cost/">Belt Replacement Cost</a> · <a href="/symptoms/lg-dryer-making-noise/">LG Dryer Making Noise</a></p>
+<h2>Questions</h2>
 
-<h2>Questions About LG Dryer Drum Roller Replacement Cost</h2>
+<h3>How much does it cost to replace the drum rollers on an LG dryer?</h3>
+<p>On our recent jobs, $292–337 when the rollers were the only problem, parts and labor included. With a belt, a deep cleaning or a thermostat on the same visit it was $429–461.</p>
 
-<h3>How much does it cost to replace drum rollers on an LG dryer?</h3>
-<p>$280–350 total in Los Angeles, Orange County, and Ventura County — full set of 4 OEM rollers, labor, and 90-day warranty. The $69 diagnostic fee is waived when you approve the repair. Same-day service available.</p>
+<h3>Do you replace all the rollers or just the noisy one?</h3>
+<p>All of them. The labor is the same either way because the drum has to come out regardless, and the rollers have the same miles on them. In La Puente we replaced five: the four drum rollers and the belt tensioner roller.</p>
 
-<h3>Should I repair or replace my LG dryer if the drum rollers are bad?</h3>
-<p>For dryers under 8 years old with rollers as the primary issue, repair is almost always the right call. At $280–350, you're paying less than 25% of new dryer cost while getting 5–8 more years of service. We'll tell you honestly on-site if we find other issues that change that math.</p>
+<h3>Is a squeaking LG dryer always the rollers?</h3>
+<p>No. The idler pulley, the belt and the drum glide sleeves can make similar noises. In Orange the customer expected a belt and it was the rollers. We turn the drum and check before quoting.</p>
 
-<h3>Do you replace all four drum rollers or just the bad ones?</h3>
-<p>We replace the full set of four. All four have the same mileage — replacing only the noisy one means the others fail within months and you're paying for a second service call. The incremental cost of all four vs two is minimal in parts.</p>
+<h3>Do you cover my area?</h3>
+<p>The jobs above were in Los Angeles, Orange, Riverside and San Diego counties. Call <a href="tel:3239907550">(323) 990-7550</a> and we'll tell you when a technician can come.</p>
 
-<h3>How do I know if my LG dryer rollers are bad?</h3>
-<p>Squeaking or squealing tied to drum rotation speed, especially getting louder as the dryer warms up. Rhythmic thumping that settles after a few minutes of running. Drum feels uneven or grinds when you spin it slowly by hand. Clothes bunching on one side instead of tumbling evenly.</p>
-
-<h3>How long does LG dryer drum roller replacement take?</h3>
-<p>60–90 minutes on-site for most LG models. The drum comes out completely. We check idler pulley, motor bearings, and belt condition while inside and run a full test cycle before leaving.</p>
-
-<h3>Can you come today?</h3>
-<p>Yes — call (323) 990-7550. Same-day service across Los Angeles County, Orange County, and Ventura County, typically 2–4 hours from your call.</p>
-
-<h3>Does LG dryer drum roller replacement come with a warranty?</h3>
-<p>Yes — every LG Dryer Repair drum roller job includes a 90-day warranty on both parts and labor. We replace the full set of four OEM rollers, and the $69 diagnostic fee is waived when you approve the repair. We're licensed with the Bureau of Household Goods and Services (#49573).</p>
-
-<h3>Will replacing the drum rollers stop the grinding and thumping noise?</h3>
-<p>Yes, when worn rollers are the actual source — which we confirm by spinning the drum by hand before quoting. Grinding, squealing tied to drum speed, and rhythmic thumping are classic roller wear. We also check the idler pulley and belt while the drum is out, since a worn pulley can make a similar noise.</p>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "LG Dryer Drum Roller Replacement",
-  "provider": {
-    "@id": "https://washeranddryer.repair/#business"
-  },
-  "areaServed": [
-    "Los Angeles County",
-    "Orange County",
-    "Ventura County"
-  ],
-  "description": "LG dryer drum roller replacement. Full set of 4 OEM rollers. $280–350 total, same-day service across LA, Orange County and Ventura County.",
-  "offers": {
-    "@type": "Offer",
-    "priceSpecification": {
-      "@type": "PriceSpecification",
-      "minPrice": "280",
-      "maxPrice": "350",
-      "priceCurrency": "USD"
-    }
-  }
-}
-</script>
+<style>
+  .jobs-table-wrap { overflow-x: auto; margin: 8px 0 6px; }
+  .jobs-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .jobs-table th, .jobs-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #1a2b45; vertical-align: top; }
+  .jobs-table th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #6ab0ff; }
+  .jobs-table td.paid { font-weight: 700; color: #7fd6a0; white-space: nowrap; }
+  .jobs-note { font-size: 13px; color: #8a96a8; margin: 0 0 18px; }
+  .job-photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; margin: 10px 0 18px; }
+  .job-photos figure { margin: 0; }
+  .job-photos img { width: 100%; height: auto; display: block; border-radius: 10px; }
+  .job-photos figcaption { font-size: 13px; color: #8a96a8; margin-top: 6px; line-height: 1.4; }
+</style>
 
 <script type="application/ld+json">
 {
@@ -121,43 +131,18 @@ import PriceLayout from '../../layouts/PriceLayout.astro';
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much does it cost to replace drum rollers on an LG dryer?",
-      "acceptedAnswer": {"@type": "Answer", "text": "$280–350 total — full set of 4 OEM rollers, labor, and 90-day warranty. The $69 diagnostic fee is waived when you approve the repair. Same-day service in LA County, Orange County, and Ventura County."}
+      "name": "How much does it cost to replace the drum rollers on an LG dryer?",
+      "acceptedAnswer": {"@type": "Answer", "text": "On our recent jobs, $292–337 when the rollers were the only problem, parts and labor included. With a belt, a deep cleaning or a thermostat on the same visit it was $429–461."}
     },
     {
       "@type": "Question",
-      "name": "Should I repair or replace my LG dryer if the drum rollers are bad?",
-      "acceptedAnswer": {"@type": "Answer", "text": "For dryers under 8 years old with rollers as the primary issue, repair is almost always the right call. At $280–350, you're paying less than 25% of new dryer cost while getting 5–8 more years of service."}
+      "name": "Do you replace all the rollers or just the noisy one?",
+      "acceptedAnswer": {"@type": "Answer", "text": "All of them. The labor is the same either way because the drum has to come out regardless, and the rollers have the same miles on them."}
     },
     {
       "@type": "Question",
-      "name": "How do I know if my LG dryer rollers are bad?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Squeaking or squealing tied to drum rotation, especially getting louder as the dryer warms up. Rhythmic thumping that settles after a few minutes. Drum feels uneven or grinds when you spin it by hand. Clothes bunching on one side instead of tumbling evenly."}
-    },
-    {
-      "@type": "Question",
-      "name": "Do you replace all four drum rollers or just the bad ones?",
-      "acceptedAnswer": {"@type": "Answer", "text": "We replace the full set of four. All four have the same mileage — replacing only the noisy one means the others fail within months requiring a second service call."}
-    },
-    {
-      "@type": "Question",
-      "name": "How long does LG dryer drum roller replacement take?",
-      "acceptedAnswer": {"@type": "Answer", "text": "60–90 minutes on-site. The drum comes out completely. We check idler pulley, motor bearings, and belt condition while inside and run a full test cycle before leaving."}
-    },
-    {
-      "@type": "Question",
-      "name": "How can I get an exact price before calling?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Use our free AI Diagnosis tool at washeranddryer.repair — enter your LG model number and symptoms for an instant cost estimate. Or call (323) 990-7550 for a phone quote."}
-    },
-    {
-      "@type": "Question",
-      "name": "Does LG dryer drum roller replacement come with a warranty?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — every LG Dryer Repair drum roller job includes a 90-day warranty on both parts and labor. We replace the full set of four OEM rollers, and the $69 diagnostic fee is waived when you approve the repair. We're licensed with the Bureau of Household Goods and Services (#49573)."}
-    },
-    {
-      "@type": "Question",
-      "name": "Will replacing the drum rollers stop the grinding and thumping noise?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes, when worn rollers are the actual source — which we confirm by spinning the drum by hand before quoting. Grinding, squealing tied to drum speed, and rhythmic thumping are classic roller wear. We also check the idler pulley and belt while the drum is out, since a worn pulley can make a similar noise."}
+      "name": "Is a squeaking LG dryer always the rollers?",
+      "acceptedAnswer": {"@type": "Answer", "text": "No. The idler pulley, the belt and the drum glide sleeves can make similar noises. We turn the drum and check before quoting."}
     }
   ]
 }
