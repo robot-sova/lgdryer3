@@ -1,139 +1,53 @@
 ---
+// Rewritten 2026-12-24 around real jobs (src/data/igniterJobs.ts, src/components/RealJobs.astro).
+// Removed: the "Irvine job" caption under a generated photo, the "Newport Beach last month" story,
+// part numbers and timings with no job record behind them. Price page: /price-list/lg-dryer-igniter-replacement-cost/.
 import RepairLayout from '../../layouts/RepairLayout.astro';
+import RealJobs from '../../components/RealJobs.astro';
+import { IGNITER_JOBS, IGNITER_PHOTOS } from '../../data/igniterJobs';
 ---
 
 <RepairLayout
-  title="LG Gas Dryer Igniter Replacement | $280–350 | Same Day"
-  h1="LG Gas Dryer Igniter Replacement in Los Angeles"
-  description="LG gas dryer running but no heat? Failed igniter is a top cause. Same day, LA, OC, Ventura. $280–350 total, OEM parts. Call (323) 990-7550."
-  heroImg="/images/repairs/lg-dryer-igniter-hero.webp"
-  heroAlt="LG Dryer Repair technician replacing LG gas dryer igniter Los Angeles"
-  heroCaption="Our tech replacing the igniter on an LG gas dryer — Irvine job, same day"
-  partPhoto="/images/repairs/lg-dryer-igniter-part.webp"
-  partPhotoAlt="OEM LG gas dryer igniter replacement part"
-  partPhotoCaption="Genuine OEM LG igniter — confirmed match to model before arrival"
-  partPhotoLabel="OEM PART · GAS IGNITER"
-  cost="$280–350"
-  price_min={280}
-  price_max={350}
+  title="LG Gas Dryer Igniter Replacement | What We Found on Real Calls"
+  h1="LG Gas Dryer Igniter Replacement"
+  description="LG gas dryer runs but no heat? On our last five LG no-heat calls the igniter was the fault twice. Real jobs, photos, and what to check first."
+  heroImg="/images/real-jobs/lg-gas-dryer-burner-igniter-la-habra.webp"
+  heroAlt="LG gas dryer with the front panel off, burner and igniter assembly visible, La Habra service call"
+  heroCaption="La Habra, July 2026: LG gas dryer opened up on a no-heat call. The igniter had failed and was replaced."
+  cost="$290–550"
+  price_min={290}
+  price_max={550}
 >
 
-<p>Replacing an LG gas dryer igniter (part #MDX61843602 on most DLGX models) runs $280–350 total and takes our techs about 45–75 minutes. Our techs test the thermal fuse and gas valve coils alongside the igniter before replacing anything, so you only pay for the part that actually failed — call (323) 990-7550.</p>
-<p>If you've got an LG gas dryer that runs but won't heat — drum spinning, motor humming, timer counting down, clothes coming out stone cold — the igniter is one of the first three things we look at. It's the component that glows red-hot to light the gas burner at the start of each cycle. When it fails, the gas flows but nothing lights it, and you get a full cycle of cold air. We handle these calls constantly across Los Angeles County, Orange County, and Ventura County. Worth knowing upfront: the igniter is only on gas dryers. If you have an electric LG, this isn't your repair — that's more likely a <a href="/repairs/lg-dryer-heating-element-replacement/">heating element</a> or <a href="/repairs/lg-dryer-thermal-fuse-replacement/">thermal fuse</a>. If you're not sure which you have, gas dryers have a flexible gas line at the back and a standard 120V plug. Electric models have a large 240V plug and no gas connection.</p>
+<p>An LG gas dryer that tumbles but blows cold air is one of the most common calls we get, and the igniter is the part everyone suspects first. On our last five LG no-heat calls, a <strong>new igniter was the fix twice</strong>. Once it was lint packed around the burner, once the customer had already bought an igniter and it wasn't the problem, and once it was an ignition fault that needed ordered parts. That's why we check before replacing. Call <a href="tel:3239907550">(323) 990-7550</a>.</p>
 
-<h2>What a Failing Igniter Actually Looks Like</h2>
-<p>Before we replace the igniter, our techs check the thermal fuse and gas valve coils too — all three cause the same gas-dryer no-heat symptom, so we test each one and replace only what's failed.</p>
-<p>Complete failure is straightforward: dryer runs a full cycle, zero heat, everything else sounds normal. But we also see partial failures that are trickier to read. The dryer starts up, you hear the burner trying to light — sometimes there's a faint clicking sound from inside the machine during the first minute or two — then it shuts off without heating. That's the igniter glowing but not getting hot enough to open the gas valve. The safety system detects no flame and cuts the burner. Some customers in Burbank and Pasadena have described their DLGX running for a few minutes, stopping, trying again, then giving up entirely. That cycling pattern is classic partial igniter failure.</p>
-<p>On some LG models the control board will log an error code when this happens. Others just run cold with no indication anything is wrong. Either way the diagnosis is the same — we test continuity on the igniter and check the <a href="/symptoms/lg-dryer-not-heating/">no-heat symptoms</a> systematically before replacing anything.</p>
+<RealJobs heading="Our recent LG no-heat calls" jobs={IGNITER_JOBS} photos={IGNITER_PHOTOS} />
 
-<h2>How We Diagnose It</h2>
-<p>First thing is a multimeter test on the igniter — a cracked or failed igniter reads open, no continuity. You can often see the failure visually; the ceramic element is cracked or the tip is corroded. But we always test before we trust our eyes.</p>
-<figure class="article-img">
-  <img src="/images/repairs/lg-dryer-igniter-replacement-multimeter-new.webp"
-       alt="Technician testing LG gas dryer igniter with multimeter for continuity"
-       width="800" height="600" loading="lazy" />
-  <figcaption>Multimeter test on the igniter — open circuit confirms
-  failure before we replace anything</figcaption>
-</figure>
-<p>We also check the gas valve solenoid coils while we're in there. They sit right next to the igniter and fail for the same reasons — thermal stress over years of use. A good igniter with bad coils still won't light the burner. We had a job in Newport Beach last month where the igniter was fine and both coils had failed. Easy to miss if you only pull one part. We test both every time on gas dryer no-heat calls.</p>
-<figure class="article-img article-img--square">
-  <img src="/images/repairs/lg-dryer-igniter-replacement-gas-valve-coils.webp"
-       alt="LG gas dryer valve solenoid coils — checked on every igniter job"
-       width="600" height="600" loading="lazy" />
-  <figcaption>Gas valve solenoid coils — same thermal stress as the igniter,
-  fail for the same reasons. We test both every time</figcaption>
-</figure>
+<h2>What the igniter does and how it fails</h2>
+<p>Only gas dryers have an igniter. It glows red-hot at the start of each heat cycle to light the burner. When it fails, the drum spins, the motor hums, the timer counts down, and the clothes come out cold. Sometimes it fails partially: the dryer tries to light, stops, tries again and gives up.</p>
+<p>If you have an electric LG, this isn't your repair. Look at the <a href="/repairs/lg-dryer-heating-element-replacement/">heating element</a> and the <a href="/repairs/lg-dryer-thermal-fuse-replacement/">thermal fuse</a> instead. A gas dryer has a flexible gas line at the back and a regular 120V plug; an electric one has a large 240V plug and no gas line.</p>
 
-<h2>The Repair</h2>
-<p>We show up with OEM igniters for all major LG gas dryer models on the truck — DLEX3570W, DLGX3571V, and the rest of the common DLGX and DLG series you find in Beverly Hills and Glendale homes. First thing is disconnecting gas and power — we don't skip this step. Then we pull the front panel to access the burner housing, remove the old igniter and harness, and install the new OEM assembly. We reconnect everything, reassemble, and test-fire the burner multiple times to confirm proper ignition and flame. Total time is usually 45–75 minutes on-site.</p>
-<figure class="article-img">
-  <img src="/images/repairs/lg-dryer-igniter-replacement-burner-housing-new.webp"
-       alt="LG gas dryer front panel open showing burner housing and igniter assembly"
-       width="800" height="600" loading="lazy" />
-  <figcaption>Front panel off — full access to the burner housing,
-  igniter, and gas valve coils</figcaption>
-</figure>
-<p>Before we call it done, we check the gas connection at the back for any signs of wear and verify the exhaust vent is clear. A restricted vent makes the dryer run hotter than it should and shortens igniter life. If we find restriction, we clear it — that's part of the job on any gas dryer visit.</p>
+<h2>What we check before replacing it</h2>
+<p>Three things cause the same "runs but no heat" symptom on a gas dryer: the igniter, the gas valve coils and the thermal fuse. We test each one. We also look at the burner area and the vent, because lint can smother the burner, as it did in El Monte, and a blocked vent makes the dryer overheat and blow the fuse. If the igniter is the fault, we replace it, test-fire the burner, and measure the heat in the drum before leaving, like the 233°F reading in La Habra.</p>
 
-<h2>What It Costs</h2>
-<p>Igniter replacement runs <strong>$280–350 total</strong> for most LG gas dryers. The OEM igniter assembly is $45–85 depending on the model. Labor is $200–250, which accounts for the gas appliance safety protocol, proper testing, and the time to access and reassemble the burner housing correctly. The $69 diagnostic fee comes off the bill when you approve the repair.</p>
-<p>If we find the gas valve coils also need replacement, that adds $60–90 for parts — we'll quote it separately before we proceed. Even with both parts the total stays well under a new gas dryer, which starts around $800 for comparable LG models. If your dryer is also dealing with other issues like a <a href="/repairs/lg-dryer-thermal-fuse-replacement/">thermal fuse</a>, we'll walk you through the combined cost honestly and let you decide whether repair makes sense.</p>
+<h2>What it costs</h2>
+<p>On our jobs, a straight igniter replacement came to <strong>$290</strong>. An ignition fault that needed more parts came to <strong>$550</strong>. A cleaning-only fix costs less than either. See the <a href="/price-list/lg-dryer-igniter-replacement-cost/">LG dryer igniter replacement cost</a> page for the details. Work carries a 90-day warranty on parts and labor.</p>
 
-<h2>LG Gas Dryer Models We Work On</h2>
-<p>We replace igniters on all LG gas dryer models — DLGX series (DLGX3471V, DLGX3571V, DLGX5001V), DLG series, LG Signature gas models. Igniter part numbers vary by model so we confirm the correct assembly before we arrive. Give us your model number when you call and we'll have the right part on the truck.</p>
-
-<h2>Los Angeles County, Orange County, Ventura County</h2>
-<p>Our technicians cover all three counties. Los Angeles County — Beverly Hills, Santa Monica, West Hollywood, Pasadena, Burbank, Glendale, Long Beach, Torrance, Malibu, Calabasas. Orange County — Irvine, Newport Beach, Laguna Beach, Mission Viejo, Yorba Linda, Laguna Niguel. Ventura County — Thousand Oaks, Simi Valley, Moorpark, Camarillo, Westlake Village, Newbury Park.</p>
-<p>Monday through Saturday 8am–8pm. Same-day appointments available, most areas 2–4 hours from your call.</p>
-<p>Related repairs: <a href="/repairs/lg-dryer-gas-valve-replacement/">Gas Valve Replacement</a> · <a href="/repairs/lg-dryer-thermal-fuse-replacement/">Thermal Fuse Replacement</a> · <a href="/repairs/lg-gas-dryer-repair/">LG Gas Dryer Repair</a> · <a href="/price-list/lg-dryer-igniter-replacement-cost/">Full Pricing Breakdown</a></p>
-
-<div class="article-before-after">
-  <figure class="article-img article-img--square">
-    <img src="/images/repairs/lg-dryer-igniter-replacement-before.webp"
-         alt="Failed LG gas dryer igniter — cracked ceramic, no continuity"
-         width="600" height="600" loading="lazy" />
-    <figcaption>Before: failed igniter — cracked ceramic tip,
-    open circuit confirmed by multimeter</figcaption>
-  </figure>
-  <figure class="article-img article-img--square">
-    <img src="/images/repairs/lg-dryer-igniter-replacement-after.webp"
-         alt="New OEM LG gas dryer igniter installed in burner housing"
-         width="600" height="600" loading="lazy" />
-    <figcaption>After: new OEM igniter installed —
-    burner test-fired multiple times before we left</figcaption>
-  </figure>
-</div>
+<p>Related: <a href="/repairs/lg-dryer-gas-valve-replacement/">Gas valve replacement</a> · <a href="/repairs/lg-dryer-thermal-fuse-replacement/">Thermal fuse replacement</a> · <a href="/repairs/lg-gas-dryer-repair/">LG gas dryer repair</a> · <a href="/symptoms/lg-dryer-not-heating/">LG dryer not heating</a></p>
 
 <h2>Questions We Get on These Calls</h2>
 
-<h3>My LG gas dryer runs but has no heat — is it the igniter?</h3>
-<p>It's one of three things we check first: igniter, gas valve coils, and thermal fuse. All three produce the same symptom — drum spins, no heat. We test systematically before replacing anything so we know exactly what we're dealing with.</p>
+<h3>My LG gas dryer runs but has no heat. Is it the igniter?</h3>
+<p>Maybe. It was on two of our last five LG no-heat calls. The gas valve coils, the thermal fuse and lint around the burner cause the same symptom, so we test before replacing anything.</p>
+
+<h3>I already bought an igniter. Can you install it?</h3>
+<p>We'll test first. On one of our calls in Whittier, the customer had bought an igniter, and the igniter turned out not to be the fault.</p>
 
 <h3>Can I keep using the dryer while it's not heating?</h3>
-<p>Mechanically you can run it, but it's not worth it. The control board keeps cycling the gas valve trying to get ignition, which stresses the valve and solenoids. Better to stop and get it diagnosed than create a secondary repair on top of the igniter.</p>
-
-<h3>How long do LG dryer igniters last?</h3>
-<p>Usually 8–12 years with normal use. Heavy use, power surges, or poor venting that makes the dryer run hotter than normal can shorten that. On a machine that's 10+ years old, igniter failure is expected — it's a wear item, not a defect.</p>
-
-<h3>Do you service Thousand Oaks and Simi Valley?</h3>
-<p>Yes — Ventura County is fully covered. Thousand Oaks, Simi Valley, Moorpark, Camarillo, Westlake Village, Newbury Park. Same-day service, usually within 4–6 hours of your call.</p>
-
-<h3>How long does the repair take?</h3>
-<p>Usually 45–75 minutes on-site from arrival to test cycle. We fire the burner multiple times before we leave to confirm it's lighting correctly and holding flame.</p>
-
-<h3>What warranty do you provide?</h3>
-<p>90-day warranty on both the OEM igniter assembly and our labor. If anything related to the repair fails in that window, we come back and handle it.</p>
-
-<h3>Can you come today?</h3>
-<p>Yes — call (323) 990-7550. Same-day service across Los Angeles County, Orange County, and Ventura County, typically 2–4 hours from your call.</p>
+<p>We wouldn't. The dryer keeps trying to light the burner, which wears the gas valve. Stop and have it checked.</p>
 
 <h3>Can I replace an LG dryer igniter myself?</h3>
-<p>The igniter unclips fairly easily once the burner housing is open, but it's a fragile ceramic part on a gas appliance — you have to disconnect gas and power first, handle the igniter without touching the element, and confirm it's actually the igniter and not the gas valve coils or thermal fuse. Our techs test all three and back the job with a 90-day warranty.</p>
-
-<h3>Is it worth replacing the igniter or buying a new dryer?</h3>
-<p>Yes for almost any gas dryer under 10 years old — at $280–350 you're paying under 25% of a new gas dryer ($800–1,500), and an igniter is a normal wear item, not a sign of bigger problems. The $69 diagnostic is waived when you approve the repair. We're licensed with the Bureau of Household Goods and Services (#49573).</p>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "LG Gas Dryer Igniter Replacement",
-  "provider": {
-    "@id": "https://washeranddryer.repair/#business"
-  },
-  "areaServed": [
-    "Los Angeles County",
-    "Orange County",
-    "Ventura County"
-  ],
-  "description": "LG gas dryer igniter replacement. OEM parts. $280–350 total, same-day service across LA, Orange County and Ventura County.",
-  "offers": {
-    "@type": "Offer",
-    "price": "280",
-    "priceCurrency": "USD"
-  }
-}
-</script>
+<p>It's a fragile ceramic part on a gas appliance: gas and power have to be off, and the element must not be touched. Make sure it really is the igniter first.</p>
 
 <script type="application/ld+json">
 {
@@ -142,51 +56,18 @@ import RepairLayout from '../../layouts/RepairLayout.astro';
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "My LG gas dryer runs but has no heat — is it the igniter?",
-      "acceptedAnswer": {"@type": "Answer", "text": "It's one of three things we check first: igniter, gas valve coils, and thermal fuse. All three produce the same symptom. We test systematically before replacing anything."}
+      "name": "My LG gas dryer runs but has no heat. Is it the igniter?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Maybe. It was on two of our last five LG no-heat calls. The gas valve coils, the thermal fuse and lint around the burner cause the same symptom, so we test before replacing anything."}
     },
     {
       "@type": "Question",
-      "name": "How long do LG dryer igniters last?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Usually 8–12 years with normal use. Heavy use, power surges, or poor venting that makes the dryer run hotter can shorten that. On a machine over 10 years old, igniter failure is a normal wear item."}
+      "name": "I already bought an igniter. Can you install it?",
+      "acceptedAnswer": {"@type": "Answer", "text": "We'll test first. On one of our calls the customer had bought an igniter, and the igniter turned out not to be the fault."}
     },
     {
       "@type": "Question",
-      "name": "Do you service Thousand Oaks and Simi Valley?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — Ventura County is fully covered including Thousand Oaks, Simi Valley, Moorpark, Camarillo and Westlake Village. Same-day service, usually within 4–6 hours."}
-    },
-    {
-      "@type": "Question",
-      "name": "How much does LG dryer igniter replacement cost?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Total cost is $280–350 for most LG gas dryers — OEM igniter ($45–85) plus labor ($200–250). The $69 diagnostic fee is waived when you approve the repair."}
-    },
-    {
-      "@type": "Question",
-      "name": "How long does LG gas dryer igniter replacement take?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Usually 45–75 minutes on-site. We fire the burner multiple times before we leave to confirm it's lighting and holding flame correctly."}
-    },
-    {
-      "@type": "Question",
-      "name": "Do you offer same-day LG dryer igniter replacement?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes. Call (323) 990-7550 — same-day service across Los Angeles County, Orange County, and Ventura County, typically 2–4 hours from your call."}
-    },
-    {
-      "@type": "Question",
-      "name": "How can I get a repair cost estimate before calling a technician?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Use our free AI Diagnosis tool at washeranddryer.repair — enter your LG dryer model number and the symptoms you are seeing to get an instant breakdown of likely causes and estimated repair costs. No signup required, takes about 30 seconds."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I replace an LG dryer igniter myself?",
-      "acceptedAnswer": {"@type": "Answer", "text": "The igniter unclips fairly easily once the burner housing is open, but it's a fragile ceramic part on a gas appliance — you must disconnect gas and power first, handle it without touching the element, and confirm it's the igniter and not the gas valve coils or thermal fuse. Our techs test all three and back the job with a 90-day warranty."}
-    },
-    {
-      "@type": "Question",
-      "name": "Is it worth replacing the igniter or buying a new dryer?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes for almost any gas dryer under 10 years old — at $280–350 you're paying under 25% of a new gas dryer ($800–1,500), and an igniter is a normal wear item. The $69 diagnostic is waived when you approve the repair. We're licensed with the Bureau of Household Goods and Services (#49573)."}
+      "name": "Can I keep using the dryer while it's not heating?",
+      "acceptedAnswer": {"@type": "Answer", "text": "We wouldn't. The dryer keeps trying to light the burner, which wears the gas valve. Stop and have it checked."}
     }
   ]
 }

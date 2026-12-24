@@ -1,0 +1,73 @@
+---
+// "Our real jobs" block for LG guide pages (owner's plan 2026-12-24: the page starts from what we
+// actually saw). Every row is a job record: paid totals from Fixar repair invoices / the HCP archive,
+// photos from our own service calls (/images/real-jobs/). No name, no address. A row without a
+// price in the records shows "-" — never an estimate typed by hand.
+interface Job {
+  when: string;
+  city: string;
+  unit: string;
+  found: string;
+  /** paid total for the visit, parts + labor */
+  paid?: number;
+  /** price agreed / billed, not paid in full yet */
+  quoted?: number;
+}
+interface Photo { src: string; w: number; h: number; cap: string }
+interface Props {
+  heading?: string;
+  jobs: Job[];
+  photos?: Photo[];
+  note?: string;
+}
+const { heading = 'What we found on our own LG calls', jobs, photos = [], note } = Astro.props;
+const money = (n: number) => '$' + (Number.isInteger(n) ? n : n.toFixed(2));
+---
+
+<h2>{heading}</h2>
+<div class="rj-wrap">
+  <table class="rj-table">
+    <thead><tr><th>When</th><th>Where</th><th>Machine</th><th>What we found and did</th><th>Price</th></tr></thead>
+    <tbody>
+      {jobs.map((j) => (
+        <tr>
+          <td>{j.when}</td><td>{j.city}</td><td>{j.unit}</td><td>{j.found}</td>
+          <td class="rj-price">
+            {j.paid != null ? <span class="rj-paid">{money(j.paid)}</span>
+              : j.quoted != null ? <span class="rj-quoted">{money(j.quoted)}<small>billed</small></span>
+              : <span class="rj-none">-</span>}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="rj-note">{note || 'Prices are what the customer paid for the whole visit, parts and labor, from the invoice. "Billed" means the price was agreed and not yet paid in full. No names or addresses.'}</p>
+
+{photos.length > 0 && (
+  <div class="rj-photos">
+    {photos.map((p) => (
+      <figure>
+        <img src={p.src} alt={p.cap} width={p.w} height={p.h} loading="lazy" decoding="async" />
+        <figcaption>{p.cap}</figcaption>
+      </figure>
+    ))}
+  </div>
+)}
+
+<style>
+  .rj-wrap { overflow-x: auto; margin: 8px 0 6px; }
+  .rj-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .rj-table th, .rj-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #1a2b45; vertical-align: top; }
+  .rj-table th { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #6ab0ff; }
+  .rj-price { white-space: nowrap; }
+  .rj-paid { font-weight: 700; color: #7fd6a0; }
+  .rj-quoted { font-weight: 700; color: #f0c27f; }
+  .rj-quoted small { display: block; font-weight: 400; font-size: 11px; color: #8a96a8; }
+  .rj-none { color: #8a96a8; }
+  .rj-note { font-size: 13px; color: #8a96a8; margin: 0 0 18px; }
+  .rj-photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; margin: 10px 0 22px; }
+  .rj-photos figure { margin: 0; }
+  .rj-photos img { width: 100%; height: auto; display: block; border-radius: 10px; }
+  .rj-photos figcaption { font-size: 13px; color: #8a96a8; margin-top: 6px; line-height: 1.4; }
+</style>

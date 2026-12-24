@@ -1,56 +1,65 @@
 ---
+// Rewritten 2026-12-24 around real jobs (src/components/RealJobs.astro). Prices = invoices from the
+// HCP archive / Fixar, photos = our service calls. The old "$250–320" and "60–90 minutes" had no job
+// record behind them and were dropped.
 import SymptomLayout from '../../../layouts/SymptomLayout.astro';
+import RealJobs from '../../../components/RealJobs.astro';
+
+const JOBS = [
+  { when: 'October 2026', city: 'Mid-City (Los Angeles)', unit: 'LG ThinQ stacked washer', found: 'Leaking and stopped working. The door boot was damaged. New boot ordered.', quoted: 695 },
+  { when: 'December 2025', city: 'Buena Park', unit: 'LG front-load washer', found: 'Damage inside the drum and at the door boot. Repaired.' },
+  { when: 'August 2025', city: 'Culver City', unit: 'LG commercial stackable washer', found: 'Leaking at a studio. Replaced the door boot seal, its clamp and the detergent dispenser.', paid: 529 },
+  { when: 'July 2025', city: 'Los Angeles', unit: 'LG front-load washer', found: 'Maintenance visit: residue and grime in the boot folds and drum. The boot was cleaned, not replaced.' },
+];
+const PHOTOS = [
+  { src: '/images/real-jobs/lg-washer-door-boot-fold-los-angeles.webp', w: 900, h: 1200,
+    cap: 'Los Angeles: grime packed into the fold of the boot. This one was cleaned; a torn or hardened boot can only be replaced.' },
+  { src: '/images/real-jobs/lg-thinq-stacked-washer-leak-mid-city.webp', w: 900, h: 1200,
+    cap: 'Mid-City, October 2026: the LG ThinQ stacked unit that was leaking from a damaged door boot.' },
+  { src: '/images/real-jobs/lg-front-load-washer-boot-buena-park.webp', w: 900, h: 1200,
+    cap: 'Buena Park, December 2025: LG front-loader with damage at the boot and drum.' },
+];
 ---
 
 <SymptomLayout
-  heroImg="/images/washer/repairs/lg-washer-door-boot-seal-replacement-hero.webp"
-  heroAlt="LG washer door boot seal replacement Los Angeles"
+  heroImg="/images/real-jobs/lg-washer-door-boot-grime-los-angeles.webp"
+  heroAlt="Technician pulling back the door boot of an LG front-load washer to show grime in the fold"
+  heroCaption="Los Angeles, July 2025: checking the fold of an LG door boot on a service call."
   crumbSectionLabel="Washer"
   crumbSectionHref="/washer/"
   crumbSubLabel="Repairs"
   crumbSubHref="/washer/repairs/"
-  title="LG Washer Door Seal Replacement | $250–320 | Same Day"
-  description="LG front-load washer leaking or moldy door seal? We replace the door boot seal same-day in LA — $250–320, OEM parts, 90-day warranty. Call (323) 990-7550."
-  repairCost="$250–320"
+  title="LG Washer Door Boot Seal Replacement | Real Jobs and Prices"
+  description="LG front-load washer leaking from the door? What door boot replacement cost on our own jobs ($529 and $695), with photos, and when cleaning is enough."
+  repairCost="$529–695"
 >
 
 <h1>LG Washer Door Boot Seal Replacement</h1>
 
-<p>The rubber door boot seal on a front-load LG washer takes a beating — it traps water, grows mold, and eventually tears or leaks onto your floor. We replace the door boot seal same-day across LA, $250–320 with an OEM gasket and a 90-day warranty, and we set it so it actually seals instead of weeping at the bottom. Call (323) 990-7550.</p>
+<p>The rubber door boot on a front-load LG washer traps water, grows mold, and eventually tears and leaks onto the floor. On our recent LG door boot jobs the bill was <strong>$529</strong> (a commercial stackable, where the dispenser and clamp were replaced too) and <strong>$695</strong> (a ThinQ stacked unit). Not every dirty boot needs replacing: on one maintenance visit we cleaned it and left it in. Call <a href="tel:3239907550">(323) 990-7550</a>.</p>
 
-<h2>Signs Your Door Seal Needs Replacing</h2>
-<p>The usual sign is water on the floor at the front of the machine during a wash — our guide to an <a href="/washer/symptoms/lg-washer-leaking/">LG washer leaking water</a> covers how we confirm it's the boot and not a hose. Beyond leaks, look for tears or cracks in the rubber, mold and a musty smell that won't scrub out, or laundry snagging on a torn edge of the gasket. Once the boot is split or hardened, no amount of cleaning brings the seal back.</p>
+<RealJobs heading="Our recent LG door boot calls" jobs={JOBS} photos={PHOTOS} />
 
-<h2>How We Replace the Door Boot Seal</h2>
-<p>Our techs pull the front panel and release the retaining bands — a spring-tensioned clamp at the front and another behind the boot — then work the old gasket out and clean the lip it seats against. We fit the new OEM boot and seat it carefully top and bottom so it grips evenly all the way around. It's about a 60–90 minute job, and the seating is the whole point: a boot that isn't set right weeps at the lower edge.</p>
+<h2>Replace it or clean it?</h2>
+<p>Water on the floor at the front of the machine during a wash is the usual sign of a failed boot. Our guide to an <a href="/washer/symptoms/lg-washer-leaking/">LG washer leaking water</a> covers how we confirm it's the boot and not a hose. A boot that is torn, cracked or hardened has to be replaced; no cleaning brings the seal back. A boot that is only dirty or smells, like the one in the photo, can often be cleaned and kept.</p>
 
-<h2>Cost of Door Seal Replacement</h2>
-<p>Door boot seal replacement runs $250–320 installed with an OEM gasket, and the $69 diagnostic is waived when you approve the repair. For the full breakdown of what drives that price, see our <a href="/washer/price-list/lg-washer-door-seal-replacement-cost/">LG washer door seal replacement cost</a> page.</p>
+<h2>How the replacement is done</h2>
+<p>The front panel comes off and the two retaining bands are released: a spring clamp at the front and another behind the boot. The old boot comes out, the lip it seats on is cleaned, and the new boot is seated evenly all the way around. Seating is the part that matters: a boot that isn't set right weeps at the lower edge. On stacked and commercial units more has to come apart to reach it.</p>
+<p>For the price breakdown, see the <a href="/washer/price-list/lg-washer-door-seal-replacement-cost/">LG washer door seal replacement cost</a> page. The work carries a 90-day warranty on parts and labor.</p>
 
-<h2>Keeping the New Seal Clean</h2>
-<p>A fresh boot lasts far longer with a little care. Leave the door ajar between washes so the rubber dries out instead of trapping water, wipe the fold dry now and then, and use the recommended amount of HE detergent — heavy suds and standing water are what breed the mold that destroys boots early.</p>
-
-<h2>OEM Parts and Warranty</h2>
-<p>We fit OEM door boots, not aftermarket gaskets that fit loosely and leak, and back the work with a 90-day warranty on parts and labor. There's no surcharge for same-day or weekend service.</p>
-
-<p>Leaking from the door? Our techs confirm the source and replace the boot on-site across LA, Orange County, and Ventura County — most are same-day. Call (323) 990-7550; the $69 diagnostic is waived when you approve the repair.</p>
+<h2>Keeping the new boot clean</h2>
+<p>Leave the door ajar between washes so the rubber dries, wipe the fold dry now and then, and use the recommended amount of HE detergent. Heavy suds and standing water are what grow the mold that ruins boots early.</p>
 
 <h2>Frequently Asked Questions — LG Washer Door Seal Replacement</h2>
 
+<h3>How much does LG washer door boot replacement cost?</h3>
+<p>On our recent LG jobs, $529 on a commercial stackable (boot, clamp and dispenser) and $695 on a ThinQ stacked unit. We confirm the price for your model before ordering the part.</p>
+
 <h3>How do I know if my LG washer door seal needs replacing?</h3>
-<p>A failing LG washer door seal leaks water from the front during the cycle, shows tears or cracks in the rubber, or holds mold and odor that won't scrub out. Once the boot is torn or hardened, cleaning won't fix it — it needs replacing.</p>
-
-<h3>How much does LG washer door seal replacement cost?</h3>
-<p>Door boot seal replacement runs $250–320 installed with an OEM gasket. The $69 diagnostic is waived when you approve the repair, and the work has a 90-day warranty. We're licensed with the Bureau of Household Goods and Services (#49573).</p>
-
-<h3>Why does my LG washer door seal keep getting moldy?</h3>
-<p>Front-load seals trap a little water in the folds after every wash, and a closed door plus too much detergent turns that into mold. Leaving the door ajar between washes, wiping the boot dry, and using the right amount of HE detergent slows it down — but a seal that's already grown mold deep in the rubber usually needs replacing.</p>
-
-<h3>How long does it take to replace an LG washer door seal?</h3>
-<p>A door boot seal replacement takes about 60–90 minutes, and we do it same-day in most cases. The time goes into seating the new boot correctly with its retaining bands so it seals instead of leaking at the bottom.</p>
+<p>Water leaking from the front during a cycle, tears or cracks in the rubber, or mold that won't scrub out of the rubber itself. If the boot is only dirty, cleaning may be enough.</p>
 
 <h3>Can I replace the LG washer door seal myself?</h3>
-<p>It's possible but fiddly — the retaining spring bands are under tension and the boot has to be seated perfectly top and bottom or it leaks. Most DIY attempts end up weeping at the lower edge; if it's not sealed right the first time you're back to a wet floor.</p>
+<p>It's possible but fiddly. The retaining bands are under spring tension, and the boot has to be seated perfectly top and bottom or it leaks at the lower edge.</p>
 
 <script type="application/ld+json">
 {
@@ -59,28 +68,18 @@ import SymptomLayout from '../../../layouts/SymptomLayout.astro';
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "How much does LG washer door boot replacement cost?",
+      "acceptedAnswer": {"@type": "Answer", "text": "On our recent LG jobs, $529 on a commercial stackable (boot, clamp and dispenser) and $695 on a ThinQ stacked unit. We confirm the price for your model before ordering the part."}
+    },
+    {
+      "@type": "Question",
       "name": "How do I know if my LG washer door seal needs replacing?",
-      "acceptedAnswer": {"@type": "Answer", "text": "A failing LG washer door seal leaks water from the front during the cycle, shows tears or cracks in the rubber, or holds mold and odor that won't scrub out. Once the boot is torn or hardened, cleaning won't fix it — it needs replacing."}
-    },
-    {
-      "@type": "Question",
-      "name": "How much does LG washer door seal replacement cost?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Door boot seal replacement runs $250–320 installed with an OEM gasket. The $69 diagnostic is waived when you approve the repair, and the work has a 90-day warranty. We're licensed with the Bureau of Household Goods and Services (#49573)."}
-    },
-    {
-      "@type": "Question",
-      "name": "Why does my LG washer door seal keep getting moldy?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Front-load seals trap a little water in the folds after every wash, and a closed door plus too much detergent turns that into mold. Leaving the door ajar between washes, wiping the boot dry, and using the right amount of HE detergent slows it down — but a seal that's already grown mold deep in the rubber usually needs replacing."}
-    },
-    {
-      "@type": "Question",
-      "name": "How long does it take to replace an LG washer door seal?",
-      "acceptedAnswer": {"@type": "Answer", "text": "A door boot seal replacement takes about 60–90 minutes, and we do it same-day in most cases. The time goes into seating the new boot correctly with its retaining bands so it seals instead of leaking at the bottom."}
+      "acceptedAnswer": {"@type": "Answer", "text": "Water leaking from the front during a cycle, tears or cracks in the rubber, or mold that won't scrub out of the rubber itself. If the boot is only dirty, cleaning may be enough."}
     },
     {
       "@type": "Question",
       "name": "Can I replace the LG washer door seal myself?",
-      "acceptedAnswer": {"@type": "Answer", "text": "It's possible but fiddly — the retaining spring bands are under tension and the boot has to be seated perfectly top and bottom or it leaks. Most DIY attempts end up weeping at the lower edge; if it's not sealed right the first time you're back to a wet floor."}
+      "acceptedAnswer": {"@type": "Answer", "text": "It's possible but fiddly. The retaining bands are under spring tension, and the boot has to be seated perfectly top and bottom or it leaks at the lower edge."}
     }
   ]
 }

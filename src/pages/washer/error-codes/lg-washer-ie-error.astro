@@ -1,47 +1,63 @@
 ---
+// 2026-12-24: real-jobs block on top (src/components/RealJobs.astro); frequency claims that no job
+// record backs ("most IE calls...", "rare") removed.
 import SymptomLayout from '../../../layouts/SymptomLayout.astro';
+import RealJobs from '../../../components/RealJobs.astro';
+
+const JOBS = [
+  { when: 'June 2026', city: 'West Covina', unit: 'LG top-load washer', found: 'iE code, no water coming in. Diagnosis pointed to the main control board. New board ordered.', paid: 529 },
+  { when: 'January 2026', city: 'Monrovia', unit: 'LG top-load washer', found: 'Not filling with water. The control board had failed. Board replaced.', paid: 420 },
+  { when: 'December 2025', city: 'Covina', unit: 'LG top-load washer', found: 'Water inlet valve leaking and filling weakly. Valve replaced (the first new valve was defective and was swapped again); fill flow improved.', quoted: 277 },
+];
+const PHOTOS = [
+  { src: '/images/real-jobs/lg-washer-control-board-monrovia.webp', w: 901, h: 1200,
+    cap: 'Monrovia: the washer would not fill. The cause was this control board, not the valve.' },
+];
 ---
 
 <SymptomLayout
-  heroImg="/images/washer/error-codes/lg-washer-ie-error-hero.webp"
-  heroAlt="LG washer ie error Los Angeles"
+  heroImg="/images/real-jobs/lg-top-load-washer-ie-west-covina.webp"
+  heroAlt="LG top-load washer that showed the iE code, West Covina service call"
+  heroCaption="West Covina, June 2026: this LG top-loader showed iE. The diagnosis pointed to the control board."
   crumbSectionLabel="Washer"
   crumbSectionHref="/washer/"
   crumbSubLabel="Error Codes"
   crumbSubHref="/washer/error-codes/"
   title="LG Washer IE Error Code — Fix It Same Day | Los Angeles"
-  description="LG washer IE error = can't fill in time. Usually a closed valve, kinked hose, or clogged inlet screen. How to fix it and repair cost. (323) 990-7550."
-  repairCost="$280–340"
+  description="LG washer IE error means it can't fill in time. What to check yourself, and what it was on our own LG calls: twice the control board, once the valve."
+  repairCost="$277–529"
 >
 
 <h1>LG Washer IE Error Code — Fix It Same Day</h1>
 
-<p>IE on an LG washer means it tried to fill but didn't get enough water in the time it expects. The drum stays empty or barely fills, then the cycle stops. Most IE calls we run in LA trace back to the water supply side — a half-closed valve, a kinked fill hose, or a clogged inlet screen — not the washer itself. Here's how to check the easy stuff yourself and when it's actually the inlet valve. Same-day across LA, Orange County and Ventura. Call (323) 990-7550.</p>
+<p>IE on an LG washer means it tried to fill but didn't get enough water in the time it expects. The drum stays empty or barely fills, then the cycle stops. Start with the free checks below: a half-closed faucet, a kinked hose or a clogged inlet screen. If those are fine, the cause is inside the machine. On our own recent LG calls with this symptom, it was the <strong>control board twice</strong> and the <strong>inlet valve once</strong>. Call <a href="tel:3239907550">(323) 990-7550</a>.</p>
+
+<RealJobs heading="What IE turned out to be on our LG calls" jobs={JOBS} photos={PHOTOS} />
 
 <h2>What the IE Code Means</h2>
 <p>IE is a fill fault. Your LG washer expects to reach its target water level within about eight minutes of starting; when the water comes in too slowly — or doesn't come at all — it gives up and flags IE so it isn't running a wash with no water. The wash and drain hardware is usually fine. The water just isn't getting in fast enough, which points up the supply line far more often than into the machine.</p>
 
 <h2>What Causes an IE Error on an LG Washer</h2>
-<p>In order of how often we find it on a service call:</p>
+<p>The usual suspects, from free to check to expensive:</p>
 <ul>
   <li><strong>A faucet not fully open or low water pressure</strong> — the most common, and the easiest to miss.</li>
   <li><strong>A kinked fill hose</strong> behind the washer.</li>
   <li><strong>Clogged mesh inlet screens</strong> where the hoses thread into the machine — sediment builds up and chokes the flow.</li>
   <li><strong>A worn water inlet valve</strong> whose solenoid no longer opens fully.</li>
   <li><strong>A failing water-level (pressure) sensor</strong> misreading the fill.</li>
-  <li><strong>A control-board glitch</strong> — rare.</li>
+  <li><strong>The control board</strong> — the cause on two of our three recent LG fill calls (table above).</li>
 </ul>
 
 <h2>What You Can Safely Check Yourself First</h2>
 <p>Start with the power off — unplug the washer. Reach behind it and make sure both the hot and cold faucets are turned fully open, then follow the fill hoses and straighten any kinks. Next, shut the water off at the wall, unthread the hoses from the back of the washer, and you'll see a small mesh screen seated in each inlet — pull them, rinse the sediment out, and reseat them. Reconnect, turn the water back on, plug in, and start a cycle. If IE is gone, that was it.</p>
 
 <h2>When It's the Inlet Valve or Sensor (and What We Do)</h2>
-<p>If the supply is good and the screens are clean but IE keeps coming back, it's usually the water inlet valve solenoid not opening fully, or the water-level sensor misreading the fill. Our techs measure the actual fill rate at the valve and test the sensor to tell which it is, then replace the failed part. Water inlet valve replacement runs $280–340 installed; a faulty water-level sensor runs $250–320. The $69 diagnostic is waived when we do the repair.</p>
+<p>If the supply is good and the screens are clean but IE keeps coming back, it's usually the water inlet valve solenoid not opening fully, or the water-level sensor misreading the fill. Our techs measure the actual fill rate at the valve and test the sensor to tell which it is, then replace the failed part. On our jobs, the valve job was billed at $277 and the board came to $420–529. We give you the number before ordering anything.</p>
 
 <h2>IE vs Other LG Codes</h2>
 <p>These point in opposite directions, so it's worth matching the code to what the machine is doing. IE means it won't fill — a water-inlet problem. OE means it won't drain — water stuck in the drum after the wash. UE means the load is unbalanced and it won't spin up. If you're seeing OE or UE rather than IE, the fix is somewhere else entirely.</p>
 
-<p>Got a washer stuck on IE? Our techs run same-day washer fill repairs across LA, Orange County, and Ventura County — most supply and inlet-screen issues are cleared on the spot, and a failed valve is a same-visit swap. Call (323) 990-7550; the $69 diagnostic is waived when you approve the repair.</p>
+<p>Got a washer stuck on IE? Our techs run same-day washer fill repairs across LA, Orange County, and Ventura County — supply and inlet-screen issues are often cleared on the spot; a valve or board may need to be ordered. Call (323) 990-7550; the $69 diagnostic is waived when you approve the repair.</p>
 
 <h2>Frequently Asked Questions — LG Washer IE Error</h2>
 
@@ -49,10 +65,10 @@ import SymptomLayout from '../../../layouts/SymptomLayout.astro';
 <p>IE means the washer couldn't fill with enough water in the time it expects. It's a fill/inlet problem, not a wash or drain fault — usually the water supply, a hose, or the inlet valve rather than a dead machine.</p>
 
 <h3>Can I fix an LG washer IE error myself?</h3>
-<p>Often, yes. Make sure both the hot and cold faucets behind the washer are fully open, check the fill hoses for kinks, then shut the water off and rinse the small mesh screens where the hoses screw into the washer — sediment clogs them. If IE clears after that, you're set; if it returns, the inlet valve likely needs replacing.</p>
+<p>Often, yes. Make sure both the hot and cold faucets behind the washer are fully open, check the fill hoses for kinks, then shut the water off and rinse the small mesh screens where the hoses screw into the washer — sediment clogs them. If IE clears after that, you're set; if it returns, the cause is inside the washer: the inlet valve, the level sensor or the control board.</p>
 
 <h3>How much does it cost to fix an LG washer IE error?</h3>
-<p>If it's a supply issue or a clogged inlet screen, it's a quick service call with the $69 diagnostic waived when we do a repair. If the water inlet valve has failed, replacement runs $280–340 installed; a faulty water-level sensor runs $250–320. We confirm the cost on-site first. We're licensed with the Bureau of Household Goods and Services (#49573).</p>
+<p>If it's the water supply or a clogged inlet screen, you can often fix it yourself for free. On our recent LG calls, a new inlet valve was billed at $277, and a new control board came to $420–529 for the whole visit. We confirm the cost on-site first.</p>
 
 <h3>Why does my LG washer show IE even though the water is on?</h3>
 <p>Low pressure or a partly clogged inlet can starve the fill even with the faucet open. The mesh screens at the valve catch sediment over time and choke the flow, and a weakening inlet-valve solenoid won't open fully. We measure the actual fill rate at the valve to tell a supply problem from a failing part.</p>
@@ -73,12 +89,12 @@ import SymptomLayout from '../../../layouts/SymptomLayout.astro';
     {
       "@type": "Question",
       "name": "Can I fix an LG washer IE error myself?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. Make sure both the hot and cold faucets behind the washer are fully open, check the fill hoses for kinks, then shut the water off and rinse the small mesh screens where the hoses screw into the washer — sediment clogs them. If IE clears after that, you're set; if it returns, the inlet valve likely needs replacing."}
+      "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. Make sure both the hot and cold faucets behind the washer are fully open, check the fill hoses for kinks, then shut the water off and rinse the small mesh screens where the hoses screw into the washer — sediment clogs them. If IE clears after that, you're set; if it returns, the cause is inside the washer: the inlet valve, the level sensor or the control board."}
     },
     {
       "@type": "Question",
       "name": "How much does it cost to fix an LG washer IE error?",
-      "acceptedAnswer": {"@type": "Answer", "text": "If it's a supply issue or a clogged inlet screen, it's a quick service call with the $69 diagnostic waived when we do a repair. If the water inlet valve has failed, replacement runs $280–340 installed; a faulty water-level sensor runs $250–320. We confirm the cost on-site first. We're licensed with the Bureau of Household Goods and Services (#49573)."}
+      "acceptedAnswer": {"@type": "Answer", "text": "If it's the water supply or a clogged inlet screen, you can often fix it yourself for free. On our recent LG calls, a new inlet valve was billed at $277, and a new control board came to $420–529 for the whole visit. We confirm the cost on-site first."}
     },
     {
       "@type": "Question",
