@@ -1,5 +1,39 @@
 [
   {
+    "id": "5558ab3154d112dc7fbb",
+    "date": "2026-12-23",
+    "published": "2026-12-24",
+    "brand": "GE",
+    "model": "GFW550SSN5WW",
+    "equipment": "Front-Load Washer",
+    "city": "West Covina",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer will not start and displays a door-open message even when the door is closed.",
+    "finding": "The main control board and door lock were found to be faulty.",
+    "work": "We recommended replacing the main control board and door lock assembly.",
+    "photos": [
+      "/images/jobs/5558ab31-0.jpg"
+    ]
+  },
+  {
+    "id": "c8da7f127fc0b8ec933a",
+    "date": "2026-12-23",
+    "published": "2026-12-24",
+    "brand": "SAMSUNG",
+    "model": "WF53BB8900ADUS",
+    "equipment": "Front-Load Washer",
+    "city": "Fullerton",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer leaks during the cycle, a problem that had occurred before and returned after the unit was moved.",
+    "finding": "The door boot gasket was torn, allowing water to leak out during the wash cycle.",
+    "work": "Replaced the door boot gasket with an OEM part and installed a stacking kit for the washer and dryer.",
+    "photos": [
+      "/images/jobs/c8da7f12-0.jpg"
+    ]
+  },
+  {
     "id": "778b1f8d15acbf75d6b3",
     "date": "2026-12-21",
     "published": "2026-12-22",
@@ -1232,21 +1266,6 @@
     ]
   },
   {
-    "id": "e882f34cb9e11b5ed017",
-    "date": "2026-10-07",
-    "published": "2026-12-12",
-    "brand": "WHIRLPOOL",
-    "model": "LER4634EQ2",
-    "equipment": "Electric Dryer",
-    "city": "Cypress",
-    "state": "CA",
-    "outcome": "diagnosed",
-    "symptom": "Dryer runs but makes a rattling noise.",
-    "finding": "Worn roller kit, tension pulley, and sliders.",
-    "work": "We recommended replacing the roller kit, tension pulley, and sliders.",
-    "photos": []
-  },
-  {
     "id": "0737a758d164f216324b",
     "date": "2026-10-05",
     "published": "2026-12-12",
@@ -1262,21 +1281,6 @@
     "photos": [
       "/images/jobs/0737a758-0.jpg"
     ]
-  },
-  {
-    "id": "aead5c6dd3490c7d6237",
-    "date": "2026-10-05",
-    "published": "2026-12-12",
-    "brand": "GE",
-    "model": "GUD27GESN0WW",
-    "equipment": "Gas Dryer",
-    "city": "Ontario",
-    "state": "CA",
-    "outcome": "diagnosed",
-    "symptom": "Dryer is not drying clothes.",
-    "finding": "The drive belt is ripped and visible when the door is opened.",
-    "work": "We recommended replacing the drive belt.",
-    "photos": []
   },
   {
     "id": "0494d2e26b1ca40046f9",
