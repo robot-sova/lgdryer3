@@ -66,7 +66,7 @@ export function serviceFaqs(a: Appliance, place: string) {
       q: `What is the most expensive ${a} repair?`,
       a: isWasher
         ? `Tub bearings ($320–420) and control boards ($300–420) are the most expensive common washer repairs. On some front-loaders the bearing is pressed into a sealed tub, and then the whole tub assembly is replaced — that is the case where buying new can make more sense.`
-        : `Drum replacement ($300–550) and motor or control board replacement are the most expensive common dryer repairs. Thermal fuses, belts, rollers and igniters — the most frequent failures — cost much less.`,
+        : `Drum replacement ($300–550) and motor or control board replacement are the most expensive common dryer repairs. Thermal fuses, belts, rollers and igniters — common failures — cost much less.`,
     },
     {
       q: `How soon can a technician come in ${place}?`,

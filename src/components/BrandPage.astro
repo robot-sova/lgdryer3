@@ -84,7 +84,7 @@ const ld = {
 
     {d.codes.length > 0 && <>
       <h2>{brand.name} {appliance} error codes</h2>
-      <p>Codes differ between model years — check the sticker inside the door or lid for the exact list. The most common:</p>
+      <p>Codes differ between models and model years — the exact list is in the owner’s manual for your model number, which is on the sticker inside the door or lid. The most common:</p>
       <table class="county-prices brand-codes">
         <tbody>
           {d.codes.slice(0, 6).map((c) => <tr><td><strong>{c.code}</strong></td><td>{c.meaning}</td></tr>)}

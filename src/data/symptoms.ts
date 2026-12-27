@@ -10,28 +10,28 @@ export const symptoms: Record<string, { name: string; intro: string; faqs: { q: 
   },
   'lg-dryer-not-spinning': {
     name: 'LG Dryer Not Spinning',
-    intro: 'If your LG dryer hums but the drum does not turn, or the dryer will not start at all, the issue is often a broken drive belt, worn drum rollers, or a faulty motor. We diagnose the exact cause and repair it the same day.',
+    intro: 'If the drum of your LG dryer does not turn, or the dryer will not start at all, the issue is often a broken drive belt (LG dryers have a belt switch that stops the motor when the belt breaks), worn drum rollers, or a faulty motor. We diagnose the exact cause and repair it the same day.',
     faqs: [
-      { q: 'Why is my LG dryer not spinning?', a: 'The most common causes are a broken drive belt, worn drum rollers, a seized idler pulley, or a failed drive motor. A broken belt is the most frequent cause.' },
+      { q: 'Why is my LG dryer not spinning?', a: 'The most common causes are a broken drive belt, worn drum rollers, a seized idler pulley, or a failed drive motor. On LG dryers a broken belt also opens the belt switch, so the dryer will not run at all.' },
       { q: 'Can I still use my dryer if the drum is not spinning?', a: 'No. If the drum is not spinning, clothes will not dry and running the motor without drum rotation can cause additional damage.' },
       { q: 'How quickly can you fix a dryer that is not spinning?', a: 'Most not-spinning issues are resolved in under an hour. Belt replacement takes about 30–45 minutes; motor replacement takes 1–2 hours.' },
     ],
   },
   'lg-dryer-not-starting': {
     name: 'LG Dryer Not Starting',
-    intro: 'An LG dryer that will not start can be caused by electrical issues, a faulty door switch, a broken start button, or a failed thermal fuse. Our technicians systematically troubleshoot to find and fix the issue quickly.',
+    intro: 'An LG dryer that will not start can be caused by electrical issues, a faulty door switch, a broken drive belt (the belt switch stops the motor), or an open outlet thermostat. Our technicians systematically troubleshoot to find and fix the issue quickly.',
     faqs: [
-      { q: 'Why won\'t my LG dryer start?', a: 'Check the power supply first—ensure the breaker hasn\'t tripped and the outlet works. If power is fine, common causes include a faulty door switch, blown thermal fuse, broken start switch, or a failed control board.' },
+      { q: 'Why won\'t my LG dryer start?', a: 'Check the power supply first—ensure the breaker hasn\'t tripped and the outlet works. If power is fine, common causes include a faulty door switch, a broken belt (it opens the belt switch), an open outlet thermostat, or a failed control board.' },
       { q: 'My LG dryer has power but won\'t start—what\'s wrong?', a: 'If the display lights up but the dryer won\'t start when you press the button, the issue is likely a faulty door switch, start switch, or control board.' },
       { q: 'How much does it cost to fix an LG dryer that won\'t start?', a: 'Repairs range from $80–$350 depending on the cause. A door switch is inexpensive; a control board is on the higher end.' },
     ],
   },
   'lg-dryer-making-noise': {
     name: 'LG Dryer Making Noise',
-    intro: 'Unusual noises from your LG dryer—thumping, squealing, grinding, or rattling—indicate worn mechanical parts. Identifying the type of noise helps us pinpoint whether it is the drum rollers, belt, bearing, or idler pulley.',
+    intro: 'Unusual noises from your LG dryer—thumping, squealing, grinding, or rattling—indicate worn mechanical parts. Identifying the type of noise helps us pinpoint whether it is the drum rollers, belt, or idler pulley.',
     faqs: [
       { q: 'Why is my LG dryer making a thumping noise?', a: 'Thumping usually indicates worn drum support rollers. As the rollers wear out, the drum wobbles slightly, creating a rhythmic thumping sound.' },
-      { q: 'Why is my LG dryer squealing?', a: 'Squealing is typically caused by a worn idler pulley, worn drum bearing, or a fraying drive belt. The pitch and timing of the squeal help us diagnose the specific part.' },
+      { q: 'Why is my LG dryer squealing?', a: 'Squealing is typically caused by a worn idler pulley, worn drum rollers, or a fraying drive belt. The pitch and timing of the squeal help us diagnose the specific part.' },
       { q: 'Should I stop using my dryer if it is making noise?', a: 'Continuing to use a noisy dryer can cause secondary damage. We recommend scheduling a repair soon to prevent a minor issue from becoming a major one.' },
     ],
   },
@@ -64,11 +64,11 @@ export const symptoms: Record<string, { name: string; intro: string; faqs: { q: 
   },
   'lg-dryer-overheating': {
     name: 'LG Dryer Overheating',
-    intro: 'An overheating LG dryer is a safety concern. Common causes include a clogged vent, a faulty cycling thermostat, or a failed felt seal. Our technicians diagnose the cause and ensure safe operation.',
+    intro: 'An overheating LG dryer is a safety concern. Common causes include a clogged vent, a faulty thermistor or a failed hi-limit thermostat. Our technicians diagnose the cause and ensure safe operation.',
     faqs: [
-      { q: 'Why is my LG dryer getting too hot?', a: 'The most common cause is a clogged exhaust vent restricting airflow. Other causes include a faulty cycling thermostat, worn felt drum seals, or a malfunctioning heating element that does not cycle off.' },
+      { q: 'Why is my LG dryer getting too hot?', a: 'The most common cause is a clogged exhaust vent restricting airflow. Other causes include a faulty thermistor, a failed hi-limit thermostat, or a heater circuit that does not switch off.' },
       { q: 'Is an overheating dryer dangerous?', a: 'Yes. An overheating dryer can damage clothes, warp internal components, and in extreme cases, create a fire hazard. Stop using the dryer and call for service immediately.' },
-      { q: 'How do you fix an overheating LG dryer?', a: 'We clean the vent system, test all thermostats and thermal fuses, inspect the heating element, and check the felt seals. We address all contributing factors to ensure safe operation.' },
+      { q: 'How do you fix an overheating LG dryer?', a: 'We clean the vent system, test the thermistor, the thermostats and the thermal cut-off, and inspect the heating element. We address all contributing factors to ensure safe operation.' },
     ],
   },
 };

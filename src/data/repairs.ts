@@ -1,7 +1,7 @@
 export const repairs: Record<string, { name: string; intro: string; faqs: { q: string; a: string }[] }> = {
   'lg-dryer-heating-element-replacement': {
     name: 'Heating Element Replacement',
-    intro: 'A faulty heating element is the most common cause of an LG dryer not heating properly. Our certified technicians diagnose and replace heating elements with genuine LG parts, restoring your dryer to peak performance.',
+    intro: 'A faulty heating element is a common cause of an electric LG dryer not heating properly. Our certified technicians diagnose and replace heating elements with genuine LG parts, restoring your dryer to peak performance.',
     faqs: [
       { q: 'How do I know if my LG dryer heating element is bad?', a: 'Common signs include the dryer running but not producing heat, clothes taking multiple cycles to dry, or the dryer shutting off prematurely. Our technicians can test the element with a multimeter to confirm.' },
       { q: 'How long does a heating element replacement take?', a: 'Most heating element replacements are completed within 45–60 minutes. We carry common LG heating elements on our service trucks for same-day repair.' },
@@ -10,9 +10,9 @@ export const repairs: Record<string, { name: string; intro: string; faqs: { q: s
   },
   'lg-dryer-thermal-fuse-replacement': {
     name: 'Thermal Fuse Replacement',
-    intro: 'The thermal fuse is a safety device that shuts down your LG dryer if it overheats. When blown, your dryer will not start or will not heat. We replace thermal fuses quickly and check for the root cause of overheating.',
+    intro: 'The thermal fuse (LG calls it the thermal cut-off) is a one-time safety device on the heater housing of an electric LG dryer. When it opens, the dryer runs but does not heat. We replace thermal fuses quickly and check for the root cause of overheating.',
     faqs: [
-      { q: 'What causes a thermal fuse to blow in an LG dryer?', a: 'Restricted airflow from a clogged vent, a faulty cycling thermostat, or a malfunctioning heating element can all cause the thermal fuse to blow.' },
+      { q: 'What causes a thermal fuse to blow in an LG dryer?', a: 'Restricted airflow from a clogged vent, a failed hi-limit thermostat, or a malfunctioning heating element can all cause the thermal fuse to blow.' },
       { q: 'Can I reset a thermal fuse?', a: 'No. Thermal fuses are one-time-use safety devices. Once blown, they must be replaced. We also diagnose why it blew to prevent recurrence.' },
       { q: 'How much does thermal fuse replacement cost?', a: 'Thermal fuse replacement typically costs $100–$200 including parts and labor. The part itself is inexpensive, but proper diagnosis is essential.' },
     ],
@@ -23,14 +23,14 @@ export const repairs: Record<string, { name: string; intro: string; faqs: { q: s
     faqs: [
       { q: 'Why is my LG dryer making a thumping noise?', a: 'A thumping noise usually indicates worn drum support rollers. As the rubber coating wears down, the drum wobbles and creates rhythmic thumping sounds.' },
       { q: 'Should I replace all drum rollers at once?', a: 'Yes. We always replace drum rollers in complete sets. Replacing just one can lead to uneven wear and the noise returning shortly after repair.' },
-      { q: 'How long do LG dryer drum rollers last?', a: 'Drum rollers typically last 10–15 years depending on usage. Heavy use or overloading can shorten their lifespan.' },
+      { q: 'How long do LG dryer drum rollers last?', a: 'There is no fixed interval: rollers wear with use, and heavy use or overloading shortens their life.' },
     ],
   },
   'lg-dryer-igniter-replacement': {
     name: 'Igniter Replacement',
     intro: 'If your LG gas dryer runs but does not heat, a faulty igniter is a likely culprit. The igniter glows to light the gas burner. We carry OEM igniters and can replace them the same day.',
     faqs: [
-      { q: 'How do I know if my LG dryer igniter is bad?', a: 'If the dryer runs but produces no heat, and you can see the igniter glow briefly then go out without lighting the gas, the igniter likely needs replacement.' },
+      { q: 'How do I know if my LG dryer igniter is bad?', a: 'If the dryer runs but produces no heat and the igniter never glows red, the igniter or the flame detector is the suspect. If the igniter glows and then goes out without a flame, LG\'s test procedure points to the gas valve or the gas supply instead.' },
       { q: 'Is a dryer igniter repair urgent?', a: 'While not dangerous, a failed igniter means your dryer cannot dry clothes. We recommend scheduling a repair promptly for convenience.' },
       { q: 'What does igniter replacement cost?', a: 'Igniter replacement typically costs $150–$250 including parts and labor for LG gas dryers.' },
     ],
@@ -46,7 +46,7 @@ export const repairs: Record<string, { name: string; intro: string; faqs: { q: s
   },
   'lg-dryer-drum-bearing-replacement': {
     name: 'Drum Bearing Replacement',
-    intro: 'A worn drum bearing causes a loud squealing or grinding noise, especially when the drum is loaded. We replace the rear drum bearing and shaft to eliminate noise and prevent further damage.',
+    intro: 'A loud squealing or grinding noise from the drum of a full-size LG dryer usually comes from its support rollers: the drum rides on rollers at the front and the rear, not on a rear bearing and shaft. We find the worn parts and replace them to eliminate noise and prevent further damage.',
     faqs: [
       { q: 'What does a bad drum bearing sound like?', a: 'A bad drum bearing produces a high-pitched squealing, scraping, or grinding noise that gets louder with heavier loads. The noise usually comes from the rear of the dryer.' },
       { q: 'Can a bad bearing damage my LG dryer?', a: 'Yes. Continuing to run your dryer with a worn bearing can damage the drum and rear panel, leading to more expensive repairs.' },
@@ -55,11 +55,11 @@ export const repairs: Record<string, { name: string; intro: string; faqs: { q: s
   },
   'lg-dryer-belt-replacement': {
     name: 'Belt Replacement',
-    intro: 'The drive belt wraps around the drum to spin it. A broken or worn belt means the motor runs but the drum does not turn. We replace LG dryer belts quickly with the correct OEM part.',
+    intro: 'The drive belt wraps around the drum to spin it. When the belt breaks or comes off the motor pulley, the belt (idler) switch opens and the dryer will not run. We replace LG dryer belts quickly with the correct OEM part.',
     faqs: [
-      { q: 'How do I know if my dryer belt is broken?', a: 'If the motor runs (you hear humming) but the drum does not spin, the belt is likely broken. Some dryers will not start at all due to a belt switch safety feature.' },
+      { q: 'How do I know if my dryer belt is broken?', a: 'LG dryers have a belt switch on the idler: when the belt breaks or slips off the motor pulley, the drum, the fan and the heat all stop and the dryer will not run. A technician confirms it by checking the switch and the belt.' },
       { q: 'How long does belt replacement take?', a: 'Belt replacement is one of the faster dryer repairs, typically completed in 30–45 minutes.' },
-      { q: 'How often do dryer belts need replacement?', a: 'Dryer belts typically last 5–12 years depending on use. Overloading the dryer can cause premature belt wear.' },
+      { q: 'How often do dryer belts need replacement?', a: 'There is no fixed interval: belts wear with use, and overloading the dryer can cause premature belt wear.' },
     ],
   },
   'lg-dryer-idler-pulley-replacement': {
@@ -75,7 +75,7 @@ export const repairs: Record<string, { name: string; intro: string; faqs: { q: s
     name: 'Gas Valve Replacement',
     intro: 'Gas valve solenoids control gas flow to the burner in your LG gas dryer. Faulty valves can cause intermittent heating—your dryer may heat initially but then stop producing heat mid-cycle.',
     faqs: [
-      { q: 'Why does my LG gas dryer heat then stop?', a: 'This intermittent heating pattern is the hallmark of failing gas valve solenoids. They work when cool but fail as they heat up, cutting off gas flow mid-cycle.' },
+      { q: 'Why does my LG gas dryer heat then stop?', a: 'Failing gas valve coils are one possible cause: the igniter glows, but the valve does not open and the burner does not light. A technician checks the two valve coils, the igniter, the flame detector and the gas supply.' },
       { q: 'Can gas valve problems be dangerous?', a: 'LG dryers have safety mechanisms to prevent gas leaks. However, if you smell gas, turn off the dryer and call us immediately.' },
       { q: 'What does gas valve replacement cost?', a: 'Gas valve solenoid replacement typically costs $150–$275 including parts and labor for LG gas dryers.' },
     ],

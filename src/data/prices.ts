@@ -30,18 +30,18 @@ export const prices: Record<string, { name: string; intro: string; faqs: { q: st
     name: 'Dryer Vent Installation Cost',
     intro: 'Professional dryer vent installation costs $150–$400 depending on the length of the run, materials used, and whether wall or roof penetration is required.',
     faqs: [
-      { q: 'What type of vent material do you use?', a: 'We use rigid or semi-rigid aluminum duct, which is code-compliant and the safest option. We never use vinyl or foil duct.' },
-      { q: 'How long should a dryer vent run be?', a: 'The maximum recommended length is 25 feet for a straight run. Each 90-degree elbow reduces this by 5 feet. Shorter runs improve efficiency and safety.' },
-      { q: 'Do I need a permit for dryer vent installation?', a: 'In most LA-area cities, a simple dryer vent installation does not require a permit. However, if it involves structural modifications, a permit may be needed.' },
+      { q: 'What type of vent material do you use?', a: 'We use rigid metal duct for the run, as the California Mechanical Code requires, and a listed metal transition duct between the dryer and the wall. We never use vinyl or thin foil duct.' },
+      { q: 'How long should a dryer vent run be?', a: 'The California Mechanical Code\'s default limit is 14 feet including two 90-degree elbows, minus 2 feet for each extra elbow, unless the dryer maker\'s instructions allow more. LG\'s installation chart allows up to 65 feet of 4-inch rigid metal duct with no elbows, 47 feet with two and 28 feet with four. Shorter runs improve efficiency and safety.' },
+      { q: 'Do I need a permit for dryer vent installation?', a: 'Permit rules differ from city to city, so check with your local building department before work that opens a wall or roof or runs new duct.' },
     ],
   },
   'lg-dryer-heating-element-replacement-cost': {
     name: 'Heating Element Replacement Cost',
-    intro: 'LG dryer heating element replacement typically costs $150–$300 including parts and labor. The heating element is the most commonly replaced part in electric LG dryers.',
+    intro: 'LG dryer heating element replacement typically costs $150–$300 including parts and labor. The heating element is a commonly replaced part in electric LG dryers.',
     faqs: [
       { q: 'How much does an LG dryer heating element cost?', a: 'The part costs $40–$80 depending on the model. Labor adds $100–$200 for professional installation and testing.' },
       { q: 'Can I replace the heating element myself?', a: 'While technically possible, we recommend professional installation to ensure proper electrical connections and to test for underlying issues that may have caused the failure.' },
-      { q: 'How long does a new heating element last?', a: 'A quality OEM heating element typically lasts 8–15 years with proper dryer vent maintenance.' },
+      { q: 'How long does a new heating element last?', a: 'There is no published service life; a heating element lasts longest when the vent is kept clear.' },
     ],
   },
   'lg-dryer-thermal-fuse-replacement-cost': {
@@ -49,16 +49,16 @@ export const prices: Record<string, { name: string; intro: string; faqs: { q: st
     intro: 'LG dryer thermal fuse replacement typically costs $100–$200 including parts, labor, and diagnosis of the root cause of the fuse blowing.',
     faqs: [
       { q: 'Why is thermal fuse replacement more than just the part cost?', a: 'The fuse itself is inexpensive ($10–$25), but proper diagnosis of why it blew is critical. Without fixing the root cause, the new fuse will blow again.' },
-      { q: 'What usually causes a thermal fuse to blow?', a: 'A clogged dryer vent is the most common cause. A faulty cycling thermostat or heating element that does not cycle off can also cause it.' },
+      { q: 'What usually causes a thermal fuse to blow?', a: 'A clogged dryer vent is the most common cause. A failed hi-limit thermostat or a heater circuit that does not switch off can also cause it.' },
       { q: 'Do you clean the vent as part of thermal fuse replacement?', a: 'We inspect the vent as part of the diagnosis. If the vent is clogged, we recommend professional vent cleaning (available at an additional cost) to prevent recurrence.' },
     ],
   },
   'lg-dryer-gas-valve-replacement-cost': {
     name: 'Gas Valve Replacement Cost',
-    intro: 'LG dryer gas valve solenoid replacement typically costs $150–$275 including parts and labor. This is the most common fix for gas dryers that heat intermittently.',
+    intro: 'LG dryer gas valve solenoid replacement typically costs $150–$275 including parts and labor. It is one of the fixes for a gas dryer that does not heat.',
     faqs: [
-      { q: 'How many gas valve solenoids are there?', a: 'Most LG gas dryers have 2–3 solenoids in the gas valve assembly. We always replace the complete set to prevent repeat failures.' },
-      { q: 'Why does my gas dryer heat then stop?', a: 'Gas valve solenoids weaken over time. They work when cool but fail once they heat up, causing the dryer to lose heat partway through a cycle.' },
+      { q: 'How many gas valve solenoids are there?', a: 'The LG gas valve has two coils, valve 1 and valve 2. We replace them together to prevent repeat failures.' },
+      { q: 'Why does my gas dryer heat then stop?', a: 'A weak gas valve coil is one possible cause: the igniter glows, but the valve does not open and the burner does not relight. The igniter, the flame detector and the gas supply are checked too.' },
       { q: 'Is gas valve replacement safe?', a: 'Yes, when performed by a qualified technician. We test for gas leaks after every gas valve repair and ensure proper operation.' },
     ],
   },
@@ -68,7 +68,7 @@ export const prices: Record<string, { name: string; intro: string; faqs: { q: st
     faqs: [
       { q: 'How much does an LG dryer igniter cost?', a: 'The igniter part costs $30–$60. Professional installation and testing adds the remaining cost.' },
       { q: 'How long does igniter replacement take?', a: 'Igniter replacement typically takes 30–60 minutes. We carry common LG igniters on our service trucks.' },
-      { q: 'How do I know if the igniter is the problem?', a: 'If you can see the igniter glow orange but it never lights the gas, the igniter may be too weak. If it does not glow at all, it has failed completely.' },
+      { q: 'How do I know if the igniter is the problem?', a: 'If the igniter never glows red, the igniter or the flame detector is the suspect. If it glows and then goes out without a flame, LG\'s test procedure points to the gas valve or the gas supply instead.' },
     ],
   },
   'lg-dryer-motor-replacement-cost': {
@@ -112,7 +112,7 @@ export const prices: Record<string, { name: string; intro: string; faqs: { q: st
     intro: 'LG dryer door reversal costs $89–$149 including labor. Most LG dryer doors can be reversed to open from the opposite side for better laundry room layout.',
     faqs: [
       { q: 'Can all LG dryer doors be reversed?', a: 'Most LG dryer models support door reversal. Some newer models with specific door designs may not. We can confirm compatibility for your model.' },
-      { q: 'How long does door reversal take?', a: 'Door reversal typically takes 30–45 minutes. It involves relocating the hinges, door switch, and catch to the opposite side.' },
+      { q: 'How long does door reversal take?', a: 'Door reversal typically takes 30–45 minutes. It involves moving the door hinge and the latch to the opposite side.' },
       { q: 'Will reversing the door void my warranty?', a: 'No. LG designs most dryers to support door reversal. It is a standard service that does not affect the warranty.' },
     ],
   },
