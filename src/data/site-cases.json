@@ -1,5 +1,22 @@
 [
   {
+    "id": "cd388a7a9f2a79c729e4",
+    "date": "2026-12-27",
+    "published": "2026-12-28",
+    "brand": "MAYTAG",
+    "model": "MVW6500MW0",
+    "equipment": "Top-Load Washer",
+    "city": "Riverside",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer buzzes when turned on, does not fill with water, does not run the cycle, and goes straight to done.",
+    "finding": "The shifter assembly had failed.",
+    "work": "Replaced the shifter.",
+    "photos": [
+      "/images/jobs/cd388a7a-0.jpg"
+    ]
+  },
+  {
     "id": "21de55c6eb6b1a578d25",
     "date": "2026-12-27",
     "published": "2026-12-27",
