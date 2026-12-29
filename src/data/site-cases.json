@@ -1,5 +1,39 @@
 [
   {
+    "id": "1735ee4f74478d8d3da9",
+    "date": "2026-12-29",
+    "published": "2026-12-29",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Top-Load Washer",
+    "city": "Fullerton",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Washer would not start.",
+    "finding": "The electronic lid latch had failed and the main control board had corrosion on it.",
+    "work": "Replaced the electronic lid latch and cleaned corrosion from the main control board.",
+    "photos": [
+      "/images/jobs/1735ee4f-0.jpg"
+    ]
+  },
+  {
+    "id": "6678e475923cb6c3be54",
+    "date": "2026-12-28",
+    "published": "2026-12-29",
+    "brand": "SAMSUNG",
+    "model": "WA47CG3500AWA4",
+    "equipment": "Top-Load Washer",
+    "city": "Fullerton",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Washer stopped working; another company found a chewed wire and said the unit needed rewiring.",
+    "finding": "Internal wiring was damaged by rodent chewing, confirming the prior diagnosis.",
+    "work": "We recommended repairing the damaged wiring and testing the washer for proper operation afterward.",
+    "photos": [
+      "/images/jobs/6678e475-0.jpg"
+    ]
+  },
+  {
     "id": "cd388a7a9f2a79c729e4",
     "date": "2026-12-27",
     "published": "2026-12-28",
