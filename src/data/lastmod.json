@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "40d156da77237ffa",
-    "lastmod": "2026-12-29"
+    "hash": "449f46bbb5abb737",
+    "lastmod": "2026-12-30"
   },
   "/about/": {
     "hash": "5016f22b5e00693a",
@@ -120,12 +120,16 @@
     "lastmod": "2026-12-28"
   },
   "/dryer-repair/san-bernardino-county/": {
-    "hash": "5828c1c11621a4df",
-    "lastmod": "2026-12-27"
+    "hash": "036043992653bbaf",
+    "lastmod": "2026-12-30"
   },
   "/dryer-repair/san-bernardino-county/rancho-cucamonga/": {
     "hash": "b858e3fe259bae6d",
     "lastmod": "2026-12-27"
+  },
+  "/dryer-repair/santa-barbara-county/": {
+    "hash": "656180258506659f",
+    "lastmod": "2026-12-30"
   },
   "/dryer-repair/ventura-county/": {
     "hash": "b0ae09e0d5627929",
@@ -336,12 +340,12 @@
     "lastmod": "2026-12-27"
   },
   "/samsung-dryer-error-codes/": {
-    "hash": "5baf455679bd9872",
-    "lastmod": "2026-12-27"
+    "hash": "b77424ac6358d81c",
+    "lastmod": "2026-12-30"
   },
   "/samsung-dryer-repair/": {
-    "hash": "adda752a174d79f1",
-    "lastmod": "2026-12-27"
+    "hash": "b29b3f3e9d96a292",
+    "lastmod": "2026-12-30"
   },
   "/samsung-washer-error-codes/": {
     "hash": "2603a433fa89d235",
@@ -352,8 +356,8 @@
     "lastmod": "2026-12-29"
   },
   "/service-area/": {
-    "hash": "2a2c7ed8e5d5e0aa",
-    "lastmod": "2026-12-29"
+    "hash": "06ae7413ebbe1d5e",
+    "lastmod": "2026-12-30"
   },
   "/speed-queen-dryer-repair/": {
     "hash": "a4b40bb3e71609bc",
@@ -430,6 +434,10 @@
   "/washer-repair/san-bernardino-county/rancho-cucamonga/": {
     "hash": "b7b3ac657c89ca28",
     "lastmod": "2026-12-22"
+  },
+  "/washer-repair/santa-barbara-county/": {
+    "hash": "d378436138d66627",
+    "lastmod": "2026-12-30"
   },
   "/washer-repair/ventura-county/": {
     "hash": "cb292efe5446b4a9",
@@ -556,8 +564,8 @@
     "lastmod": "2026-12-27"
   },
   "/washer/symptoms/lg-washer-leaking/": {
-    "hash": "ef7d7ab0c2534a90",
-    "lastmod": "2026-12-24"
+    "hash": "8dc7d9a206a8618b",
+    "lastmod": "2026-12-30"
   },
   "/washer/symptoms/lg-washer-not-draining/": {
     "hash": "e7d1cec0bc16197c",

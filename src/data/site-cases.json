@@ -1,5 +1,37 @@
 [
   {
+    "id": "15be54a7fdd245b2f63b",
+    "date": "2026-12-30",
+    "published": "2026-12-30",
+    "brand": "LG",
+    "model": "WKG101HVA",
+    "equipment": "Stacked Washer Dryer",
+    "city": "Montecito",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Customer reported that the stackable washer was leaking water about a week earlier.",
+    "finding": "Inspected the washer and found it completely dry inside and out, with no active leak or signs of leakage.",
+    "work": "We recommended monitoring the washer during regular use and contacting us again if the leak recurs.",
+    "photos": []
+  },
+  {
+    "id": "0b4985bfa8bec6d4e7c3",
+    "date": "2026-12-29",
+    "published": "2026-12-30",
+    "brand": "SAMSUNG",
+    "model": "DVG45T6000V/A3",
+    "equipment": "Gas Dryer",
+    "city": "Ontario",
+    "state": "CA",
+    "outcome": "diagnosed",
+    "symptom": "Dryer runs but does not dry clothes and shuts off partway through the cycle.",
+    "finding": "The dryer itself was functioning properly; the vent canal needed cleaning.",
+    "work": "We recommended cleaning the vent canal.",
+    "photos": [
+      "/images/jobs/0b4985bf-0.jpg"
+    ]
+  },
+  {
     "id": "1735ee4f74478d8d3da9",
     "date": "2026-12-29",
     "published": "2026-12-29",
