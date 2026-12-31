@@ -1,5 +1,20 @@
 [
   {
+    "id": "218f8a4064d058a04b93",
+    "date": "2026-12-31",
+    "published": "2026-12-31",
+    "brand": "Maytag",
+    "model": null,
+    "equipment": "Washer",
+    "city": "Westgard Grove",
+    "state": "CA",
+    "outcome": "repaired",
+    "symptom": "Customer reported the washer kept coming out of alignment during the spin cycle on every wash.",
+    "finding": "The suspension rods supporting the tub had failed, allowing the drum to shift out of alignment during spin.",
+    "work": "Replaced the full set of four suspension rods.",
+    "photos": []
+  },
+  {
     "id": "15be54a7fdd245b2f63b",
     "date": "2026-12-30",
     "published": "2026-12-30",
@@ -1050,21 +1065,6 @@
     "photos": [
       "/images/jobs/0dd049e0-0.jpg"
     ]
-  },
-  {
-    "id": "38320a9f44dd44d22c7d",
-    "date": "2026-10-28",
-    "published": "2026-12-12",
-    "brand": null,
-    "model": null,
-    "equipment": "Washer Dryer Combo",
-    "city": "Central La",
-    "state": "CA",
-    "outcome": "repaired",
-    "symptom": "Customer reported the unit was not working.",
-    "finding": "The high limit thermostat had failed.",
-    "work": "Replaced the high limit thermostat.",
-    "photos": []
   },
   {
     "id": "bb6bb25126e4dd34ed1d",
